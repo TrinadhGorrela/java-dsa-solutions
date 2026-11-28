@@ -25,30 +25,30 @@
  */
 class SlidingWindowMaximum {
     public int[] maxSlidingWindow(int[] nums, int k) {
-        Deque<Integer> monotonicDeque = new ArrayDeque<>();
+        Deque<Integer> deque = new ArrayDeque<>();
         List<Integer> list = new ArrayList<>();
 
         for (int i = 0; i < k; i++) {
-            while (!monotonicDeque.isEmpty() && nums[monotonicDeque.getLast()] < nums[i]) {
-                monotonicDeque.removeLast();
+            while (!deque.isEmpty() && nums[deque.getLast()] < nums[i]) {
+                deque.removeLast();
             }
 
-            monotonicDeque.add(i);
+            deque.add(i);
         }
 
-        list.add(nums[monotonicDeque.getFirst()]);
+        list.add(nums[deque.getFirst()]);
 
         for (int i = k; i < nums.length; i++) {
-            while (!monotonicDeque.isEmpty() && nums[monotonicDeque.getLast()] < nums[i]) {
-                monotonicDeque.removeLast();
+            while (!deque.isEmpty() && nums[deque.getLast()] < nums[i]) {
+                deque.removeLast();
             }
 
-            monotonicDeque.add(i);
+            deque.add(i);
 
-            if (monotonicDeque.getFirst() == i - k) {
-                monotonicDeque.removeFirst();
+            if (deque.getFirst() == i - k) {
+                deque.removeFirst();
             }
-            list.add(nums[monotonicDeque.getFirst()]);
+            list.add(nums[deque.getFirst()]);
         }
 
         int[] res = new int[list.size()];

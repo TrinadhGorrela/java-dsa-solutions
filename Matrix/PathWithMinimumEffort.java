@@ -62,7 +62,6 @@ class PathWithMinimumEffort {
                     }
                 }
             }
-
         }
 
         return max;

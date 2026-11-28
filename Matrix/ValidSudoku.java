@@ -29,7 +29,6 @@ class ValidSudoku {
                 } else {
                     intBoard[i][j] = board[i][j] - '0';
                 }
-
             }
         }
 
@@ -44,12 +43,15 @@ class ValidSudoku {
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 num = intBoard[i][j];
+                
                 if (num != 0) {
                     intBoard[i][j] = 0;
                     row = i;
                     col = j;
+
                     if (!isSafe(intBoard, row, col, num))
                         return false;
+
                     intBoard[i][j] = num;
                 }
             }

@@ -38,10 +38,12 @@ class AvailableCapturesForRook {
 
     public int captures(int r, int c, char[][] board) {
         int captureCount = 0;
-        
+
         for (int i = c - 1; i >= 0; i--) {
-            if (board[r][i] == 'B')
+            if (board[r][i] == 'B') {
                 break;
+            }
+
             if (board[r][i] == 'p') {
                 captureCount++;
                 break;
@@ -49,8 +51,10 @@ class AvailableCapturesForRook {
         }
 
         for (int i = c + 1; i < 8; i++) {
-            if (board[r][i] == 'B')
+            if (board[r][i] == 'B') {
                 break;
+            }
+
             if (board[r][i] == 'p') {
                 captureCount++;
                 break;
@@ -58,8 +62,10 @@ class AvailableCapturesForRook {
         }
 
         for (int i = r + 1; i < 8; i++) {
-            if (board[i][c] == 'B')
+            if (board[i][c] == 'B') {
                 break;
+            }
+
             if (board[i][c] == 'p') {
                 captureCount++;
                 break;
@@ -67,8 +73,10 @@ class AvailableCapturesForRook {
         }
 
         for (int i = r - 1; i >= 0; i--) {
-            if (board[i][c] == 'B')
+            if (board[i][c] == 'B') {
                 break;
+            }
+
             if (board[i][c] == 'p') {
                 captureCount++;
                 break;
@@ -76,6 +84,5 @@ class AvailableCapturesForRook {
         }
 
         return captureCount;
-
     }
 }

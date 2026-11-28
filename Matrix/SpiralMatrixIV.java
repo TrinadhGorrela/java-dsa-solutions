@@ -50,10 +50,12 @@ class SpiralMatrixIV {
             for (int i = colBegin; i <= colEnd; i++) {
                 res[rowBegin][i] = head.val;
                 head = head.next;
+
                 if (head == null) {
                     break;
                 }
             }
+
             rowBegin++;
 
             if (head == null) {
@@ -63,10 +65,12 @@ class SpiralMatrixIV {
             for (int j = rowBegin; j <= rowEnd; j++) {
                 res[j][colEnd] = head.val;
                 head = head.next;
+
                 if (head == null) {
                     break;
                 }
             }
+
             colEnd--;
 
             if (head == null) {
@@ -76,10 +80,12 @@ class SpiralMatrixIV {
             for (int k = colEnd; k >= colBegin; k--) {
                 res[rowEnd][k] = head.val;
                 head = head.next;
+
                 if (head == null) {
                     break;
                 }
             }
+
             rowEnd--;
 
             if (head == null) {
@@ -89,10 +95,12 @@ class SpiralMatrixIV {
             for (int s = rowEnd; s >= rowBegin; s--) {
                 res[s][colBegin] = head.val;
                 head = head.next;
+
                 if (head == null) {
                     break;
                 }
             }
+            
             colBegin++;
         }
 

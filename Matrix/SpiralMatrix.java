@@ -29,22 +29,29 @@ class SpiralMatrix {
             for (int i = colBegin; i <= colEnd; i++) {
                 res.add(matrix[rowBegin][i]);
             }
+
             rowBegin++;
+
             for (int j = rowBegin; j <= rowEnd; j++) {
                 res.add(matrix[j][colEnd]);
             }
+
             colEnd--;
+
             if (rowBegin <= rowEnd) {
                 for (int k = colEnd; k >= colBegin; k--) {
                     res.add(matrix[rowEnd][k]);
                 }
             }
+
             rowEnd--;
+
             if (colBegin <= colEnd) {
                 for (int row = rowEnd; row >= rowBegin; row--) {
                     res.add(matrix[row][colBegin]);
                 }
             }
+            
             colBegin++;
         }
         

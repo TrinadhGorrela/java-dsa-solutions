@@ -42,6 +42,7 @@ class FindAllAnagramsInAString {
         for (int i = t.length(); i < s.length(); i++) {
             freqS[s.charAt(i - t.length()) - 'a']--;
             freqS[s.charAt(i) - 'a']++;
+            
             if (Arrays.compare(freqS, freqT) == 0) {
                 res.add(i - t.length() + 1);
             }

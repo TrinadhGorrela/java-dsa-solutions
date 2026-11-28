@@ -31,17 +31,20 @@ class SpiralMatrixII {
             for (int i = colBegin; i <= colEnd; i++) {
                 res[rowBegin][i] = counter++;
             }
+
             rowBegin++;
 
             for (int j = rowBegin; j <= rowEnd; j++) {
                 res[j][colEnd] = counter++;
             }
+
             colEnd--;
 
             if (rowBegin <= rowEnd) {
                 for (int k = colEnd; k >= colBegin; k--) {
                     res[rowEnd][k] = counter++;
                 }
+
                 rowEnd--;
             }
 
@@ -49,6 +52,7 @@ class SpiralMatrixII {
                 for (int s = rowEnd; s >= rowBegin; s--) {
                     res[s][colBegin] = counter++;
                 }
+                
                 colBegin++;
             }
         }

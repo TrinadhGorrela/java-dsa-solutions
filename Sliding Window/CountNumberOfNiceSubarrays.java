@@ -24,6 +24,7 @@
 class CountNumberOfNiceSubarrays {
     public int numberOfSubarrays(int[] nums, int k) {
         int res = atMost(nums, k) - atMost(nums, k - 1);
+        
         return res;
     }
 
