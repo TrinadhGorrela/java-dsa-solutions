@@ -32,6 +32,7 @@ class MaximumLengthSubstringWithTwoOccurrences {
                 map.put(s.charAt(left), map.get(s.charAt(left)) - 1);
                 left++;
             }
+            
             max = Math.max(max, right - left + 1);
         }
         

@@ -23,8 +23,8 @@
  */
 class MinimumWindowSubstring {
     public String minWindow(String s, String t) {
-        int[] freq1 = new int[128];
-        int[] freq2 = new int[128];
+        int[] freqT = new int[128];
+        int[] freqS = new int[128];
 
         int min = Integer.MAX_VALUE;
         int left = 0;
@@ -35,26 +35,27 @@ class MinimumWindowSubstring {
         }
 
         for (int i = 0; i < t.length(); i++) {
-            freq1[t.charAt(i)]++;
+            freqT[t.charAt(i)]++;
         }
 
         for (int right = 0; right < s.length(); right++) {
-            freq2[s.charAt(right)]++;
-            while (isWindowValid(freq1, freq2)) {
+            freqS[s.charAt(right)]++;
+
+            while (isWindowValid(freqT, freqS)) {
                 if (min > right - left + 1) {
                     min = right - left + 1;
                     res = s.substring(left, right + 1);
                 }
-                freq2[s.charAt(left)]--;
+
+                freqS[s.charAt(left)]--;
                 left++;
             }
-
         }
 
         return res;
     }
 
-    public static boolean isWindowValid(int[] arr1, int[] arr2) {
+    public boolean isWindowValid(int[] arr1, int[] arr2) {
         for (int i = 0; i < arr1.length; i++) {
             if (arr1[i] > arr2[i]) {
                 return false;

@@ -27,6 +27,7 @@ class DiagonalTraverse {
                 if (!map.containsKey(i + j)) {
                     map.put(i + j, new ArrayList<>());
                 }
+
                 map.get(i + j).add(mat[i][j]);
             }
         }
@@ -42,6 +43,7 @@ class DiagonalTraverse {
             if (flip) {
                 Collections.reverse(curr);
             }
+            
             for (int j = 0; j < curr.size(); j++) {
                 res[in++] = curr.get(j);
             }

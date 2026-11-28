@@ -72,6 +72,7 @@ class NumberOfClosedIslands {
             int size = queue.size();
             while (size-- != 0) {
                 int[] temp = queue.poll();
+                
                 for (int[] dir : dirs) {
                     int newRow = temp[0] + dir[0];
                     int newCol = temp[1] + dir[1];

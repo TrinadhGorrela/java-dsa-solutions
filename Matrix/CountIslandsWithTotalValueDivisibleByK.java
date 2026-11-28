@@ -32,6 +32,7 @@ class CountIslandsWithTotalValueDivisibleByK {
             for (int j = 0; j < grid[i].length; j++) {
                 if (grid[i][j] != 0 && !visited[i][j]) {
                     long sum = helper(grid, visited, i, j);
+
                     if (sum % k == 0) {
                         counts++;
                     }
@@ -47,12 +48,14 @@ class CountIslandsWithTotalValueDivisibleByK {
         int[][] dirs = {
                 { 0, 1 }, { 1, 0 }, { -1, 0 }, { 0, -1 }
         };
+
         long sum = grid[row][col];
         queue.add(new int[] { row, col });
         visited[row][col] = true;
 
         while (!queue.isEmpty()) {
             int size = queue.size();
+            
             while (size-- != 0) {
                 int[] temp = queue.poll();
 

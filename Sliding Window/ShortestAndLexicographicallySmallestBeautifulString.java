@@ -41,6 +41,7 @@ class ShortestAndLexicographicallySmallestBeautifulString {
                     min = right - left + 1;
                 } else if (min == right - left + 1) {
                     String temp = s.substring(left, right + 1);
+
                     if (res.compareTo(temp) > 0) {
                         res = temp;
                     }
@@ -49,6 +50,7 @@ class ShortestAndLexicographicallySmallestBeautifulString {
                 if (s.charAt(left) == '1') {
                     count--;
                 }
+                
                 left++;
             }
         }

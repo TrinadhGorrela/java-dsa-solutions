@@ -35,6 +35,7 @@ class MaxConsecutiveOnesIII {
                 if (nums[left] == 0) {
                     count--;
                 }
+                
                 left++;
             }
             

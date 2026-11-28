@@ -34,9 +34,11 @@ class LongestSubstringWithAtMostKDistinctCharacters {
 
             while (freq.size() > k) {
                 freq.put(s.charAt(left), freq.get(s.charAt(left)) - 1);
+
                 if (freq.get(s.charAt(left)) == 0) {
                     freq.remove(s.charAt(left));
                 }
+                
                 left++;
             }
 

@@ -32,6 +32,7 @@ class LongestSubstringWithoutRepeatingCharacters {
                 set.remove(s.charAt(left));
                 left++;
             }
+            
             set.add(s.charAt(right));
             max = Math.max(max, right - left + 1);
         }
