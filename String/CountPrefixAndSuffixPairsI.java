@@ -31,11 +31,14 @@ class CountPrefixAndSuffixPairsI {
             for (int j = i + 1; j < words.length; j++) {
                 String s = words[i];
                 String t = words[j];
+
                 if (s.length() > t.length()) {
                     continue;
                 }
+
                 String front = t.substring(0, s.length());
                 String back = t.substring(t.length() - s.length(), t.length());
+                
                 if (front.equals(s) && back.equals(s)) {
                     res++;
                 }

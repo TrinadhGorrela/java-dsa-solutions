@@ -20,15 +20,15 @@
  */
 class RemoveElement {
     public int removeElement(int[] nums, int val) {
-        int writeIndex = 0;
+        int in = 0;
 
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] != val) {
-                nums[writeIndex] = nums[i];
-                writeIndex++;
+                nums[in] = nums[i];
+                in++;
             }
         }
         
-        return writeIndex;
+        return in;
     }
 }

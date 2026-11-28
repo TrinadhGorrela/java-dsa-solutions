@@ -26,12 +26,14 @@ class DefuseTheBomb {
         int[] result = new int[length];
         prefix[0] = code[0];
 
-        if (k == 0)
+        if (k == 0) {
             return result;
+        }
 
         for (int i = 1; i < 2 * length; i++) {
             prefix[i] = code[i % length] + prefix[i - 1];
         }
+
         if (k > 0) {
             for (int i = 0; i < length; i++) {
                 result[i] = prefix[i + k] - prefix[i];
@@ -39,10 +41,9 @@ class DefuseTheBomb {
         } else {
             for (int i = length; i < 2 * length; i++) {
                 result[i - length] = prefix[i - 1] - prefix[i + k - 1];
-
             }
         }
-        
+
         return result;
     }
 }

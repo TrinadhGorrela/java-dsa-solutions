@@ -20,33 +20,35 @@
  * array with extreme int values
  */
 class FourSum {
-   public static List<List<Integer>> fourSum(int[] nums, int target) {
-		if (nums == null || nums.length < 4)
-			return new ArrayList<>();
+    public static List<List<Integer>> fourSum(int[] nums, int target) {
+        if (nums == null || nums.length < 4) {
+            return new ArrayList<>();
+        }
 
-		Arrays.sort(nums);
-		Set<List<Integer>> res = new HashSet<>();
-		
-		for (int i = 0; i < nums.length; i++) {
-			for (int j = i+1; j < nums.length; j++) {
-				int left = j + 1;
-				int right = nums.length - 1;
+        Set<List<Integer>> res = new HashSet<>();
+        Arrays.sort(nums);
 
-				while (left < right) {
-					long sum = (long)nums[i] + nums[j] + nums[left] + nums[right];
+        for (int i = 0; i < nums.length; i++) {
+            for (int j = i + 1; j < nums.length; j++) {
+                int left = j + 1;
+                int right = nums.length - 1;
 
-					if (sum == target) {
-						res.add(Arrays.asList(nums[i], nums[j], nums[left], nums[right]));
-						left++;
-						right--;
-					} else if (sum < target) {
-						left++;
-					} else
-						right--;
-				}
-			}
-		}
+                while (left < right) {
+                    long sum = (long) nums[i] + nums[j] + nums[left] + nums[right];
 
-		return new ArrayList<>(res);
-	}
+                    if (sum == target) {
+                        res.add(Arrays.asList(nums[i], nums[j], nums[left], nums[right]));
+                        left++;
+                        right--;
+                    } else if (sum < target) {
+                        left++;
+                    } else {
+                        right--;
+                    }
+                }
+            }
+        }
+
+        return new ArrayList<>(res);
+    }
 }

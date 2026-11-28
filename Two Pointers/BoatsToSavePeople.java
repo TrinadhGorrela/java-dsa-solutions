@@ -27,6 +27,7 @@ class BoatsToSavePeople {
 
         while (left <= right) {
             int sum = people[left] + people[right];
+            
             if (sum > limit) {
                 res++;
                 right--;

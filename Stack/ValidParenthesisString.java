@@ -36,6 +36,7 @@ class ValidParenthesisString {
 
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
+
             if (c == '(') {
                 open.push(i);
             } else if (c == '*') {
@@ -57,6 +58,7 @@ class ValidParenthesisString {
             if (star.isEmpty() || star.peek() < open.peek()) {
                 return false;
             }
+            
             star.pop();
             open.pop();
         }

@@ -60,6 +60,7 @@ class BraceExpansionII {
 
         res.addAll(helper(list));
         Collections.sort(res);
+
         return res;
     }
 
@@ -78,6 +79,7 @@ class BraceExpansionII {
                 curr.add("");
             } else {
                 Set<String> nxtCurr = new HashSet<>();
+
                 for (String s : list.get(i)) {
                     for (String t : curr) {
                         String temp = t + s;
@@ -89,6 +91,7 @@ class BraceExpansionII {
                 curr.addAll(nxtCurr);
             }
         }
+        
         res.addAll(curr);
 
         return res;

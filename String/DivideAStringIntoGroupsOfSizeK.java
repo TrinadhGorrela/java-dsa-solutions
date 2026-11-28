@@ -20,7 +20,7 @@
  */
 class DivideAStringIntoGroupsOfSizeK {
     public String[] divideString(String s, int k, char fill) {
-        int index = 0;
+        int in = 0;
         int size = (s.length() + k - 1) / k;
         String[] arr = new String[size];
 
@@ -31,13 +31,13 @@ class DivideAStringIntoGroupsOfSizeK {
                 sub = s.substring(i, i + k);
             } else {
                 sub = s.substring(i);
+
                 while (sub.length() < k) {
                     sub = sub + fill;
                 }
             }
 
-            arr[index] = sub;
-            index++;
+            arr[in++] = sub;
         }
 
         return arr;

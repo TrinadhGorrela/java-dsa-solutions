@@ -43,7 +43,6 @@ class ScoreOfParentheses {
                 } else {
                     stack.push((innerScore * 2) + outerScore);
                 }
-
             }
         }
 

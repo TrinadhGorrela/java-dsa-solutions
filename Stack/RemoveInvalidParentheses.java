@@ -37,6 +37,7 @@ class RemoveInvalidParentheses {
         while (!queue.isEmpty()) {
             int size = queue.size();
             boolean found = false;
+            
             while (size-- != 0) {
                 String curr = queue.poll();
 

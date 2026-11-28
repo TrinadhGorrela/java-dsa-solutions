@@ -28,6 +28,7 @@ class BaseballGame {
             } else if (operations[i].equals("+")) {
                 int temp1 = stack.pop();
                 int temp2 = stack.pop();
+                
                 stack.add(temp2);
                 stack.add(temp1);
                 stack.add(temp1 + temp2);

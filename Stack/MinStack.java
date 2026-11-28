@@ -30,6 +30,7 @@ class MinStack {
 
     public void push(int value) {
         input.push(value);
+
         if (min.isEmpty() || min.peek() >= value) {
             min.push(value);
         }
@@ -39,6 +40,7 @@ class MinStack {
         if (input.peek().equals(min.peek())) {
             min.pop();
         }
+        
         input.pop();
     }
 

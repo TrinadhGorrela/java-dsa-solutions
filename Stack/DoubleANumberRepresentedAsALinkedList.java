@@ -53,6 +53,7 @@ class DoubleANumberRepresentedAsALinkedList {
                 carry = 0;
                 dummy.next = new ListNode(sum);
             }
+            
             dummy = dummy.next;
         }
 

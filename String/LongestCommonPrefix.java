@@ -23,6 +23,7 @@ class LongestCommonPrefix {
 
         for (int i = 1; i < strs.length; i++) {
             String t = strs[i];
+            
             while (!t.startsWith(prefix)) {
                 prefix = prefix.substring(0, prefix.length() - 1);
             }

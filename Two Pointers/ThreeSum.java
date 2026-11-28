@@ -22,8 +22,9 @@
  */
 class ThreeSum {
     public List<List<Integer>> threeSum(int[] nums) {
-        if (nums == null || nums.length < 3)
+        if (nums == null || nums.length < 3) {
             return new ArrayList<>();
+        }
 
         Set<List<Integer>> res = new HashSet<>();
         Arrays.sort(nums);
@@ -46,7 +47,7 @@ class ThreeSum {
                 }
             }
         }
-        
+
         return new ArrayList<>(res);
     }
 }

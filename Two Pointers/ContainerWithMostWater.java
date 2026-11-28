@@ -22,17 +22,19 @@ class ContainerWithMostWater {
     public int maxArea(int[] height) {
         int left = 0;
         int right = height.length - 1;
-        int maxAreaValue = 0, area = 0;
+        int max = 0;
 
         while (left < right) {
-            area = Math.min(height[left], height[right]) * (right - left);
-            maxAreaValue = Math.max(maxAreaValue, area);
-            if (height[left] < height[right])
+            int area = Math.min(height[left], height[right]) * (right - left);
+            max = Math.max(max, area);
+
+            if (height[left] < height[right]) {
                 left++;
-            else
+            } else {
                 right--;
+            }
         }
-        
-        return maxAreaValue;
+
+        return max;
     }
 }
