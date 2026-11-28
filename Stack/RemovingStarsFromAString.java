@@ -24,6 +24,7 @@ class RemovingStarsFromAString {
 
         for (int i = 0; i < length; i++) {
             ch = s.charAt(i);
+            
             if (ch == '*') {
                 if (stb.length() > 0) {
                     stb.deleteCharAt(stb.length() - 1);

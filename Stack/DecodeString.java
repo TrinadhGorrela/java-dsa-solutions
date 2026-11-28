@@ -32,12 +32,14 @@ class DecodeString {
             if (s.charAt(i) == ']') {
                 stack.pop();
                 StringBuilder temp = new StringBuilder();
+
                 while (!stack.isEmpty() && stack.peek() != '[') {
                     temp.append(stack.pop());
                 }
 
                 stack.pop();
                 StringBuilder numTemp = new StringBuilder();
+                
                 while (!stack.isEmpty() && Character.isDigit(stack.peek())) {
                     numTemp.append(stack.pop());
                 }

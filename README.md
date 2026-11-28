@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-556%20%7C%20552%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-557%20%7C%20553%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Easy-196-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-312-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-313-FCB833?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hard-48-EB5C5C?style=for-the-badge"/>
 </p>
 
@@ -52,8 +52,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **556** (552 Java + 4 SQL) |
-| Difficulty | 🟢 196 Easy · 🟡 312 Medium · 🔴 48 Hard |
+| **Total solutions** | **557** (553 Java + 4 SQL) |
+| Difficulty | 🟢 196 Easy · 🟡 313 Medium · 🔴 48 Hard |
 | Patterns covered | **27** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
@@ -65,7 +65,7 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Dynamic Programming | 74 | 4 | 57 | 13 |
 | Math | 52 | 37 | 15 | 0 |
 | Array | 47 | 33 | 14 | 0 |
-| Greedy | 42 | 7 | 29 | 6 |
+| Greedy | 43 | 7 | 30 | 6 |
 | Tree | 32 | 13 | 17 | 2 |
 | Hash Table | 30 | 20 | 9 | 1 |
 | Linked List | 29 | 8 | 20 | 1 |
@@ -89,9 +89,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Game Theory | 2 | 0 | 2 | 0 |
 | Binary Indexed Tree | 1 | 0 | 0 | 1 |
 | Combinatorics | 1 | 0 | 1 | 0 |
-| **Total (Java)** | **552** | **193** | **311** | **48** |
+| **Total (Java)** | **553** | **193** | **312** | **48** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **556** | **196** | **312** | **48** |
+| **Grand total** | **557** | **196** | **313** | **48** |
 
 ## Conventions used throughout
 
@@ -117,7 +117,7 @@ java-dsa-solutions/
 ├── Dynamic Programming/ ── 74
 ├── Game Theory/         ── 2
 ├── Graph/               ── 20
-├── Greedy/              ── 42
+├── Greedy/              ── 43
 ├── Hash Table/          ── 30
 ├── Heap/                ── 10
 ├── Intervals/           ── 3

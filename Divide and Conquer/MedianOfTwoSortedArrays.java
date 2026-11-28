@@ -43,11 +43,11 @@ class MedianOfTwoSortedArrays {
         }
 
         int total = res.length;
-        
-        if (total % 2 != 0) {
-            return res[total / 2];
-        } else {
+
+        if (total % 2 == 0) {
             return (double) (res[total / 2 - 1] + res[total / 2]) / 2;
         }
+
+        return res[total / 2];
     }
 }

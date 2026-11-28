@@ -31,10 +31,12 @@ class CountPartitionsWithEvenSumDifference {
         for (int i = 0; i < nums.length - 1; i++) {
             leftSum = leftSum + nums[i];
             rightSum = (int) (total - leftSum);
-            if ((leftSum - rightSum) % 2 == 0)
+
+            if ((leftSum - rightSum) % 2 == 0) {
                 partitionCount++;
+            }
         }
-        
+
         return partitionCount;
     }
 }

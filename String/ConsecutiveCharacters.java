@@ -33,6 +33,7 @@ class ConsecutiveCharacters {
                 left = right;
             }
         }
+        
         max = Math.max(max, count);
         
         return max;

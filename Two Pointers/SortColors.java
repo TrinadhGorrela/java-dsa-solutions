@@ -30,6 +30,7 @@ class SortColors {
                 int temp = nums[mid];
                 nums[mid] = nums[left];
                 nums[left] = temp;
+                
                 left++;
                 mid++;
             } else if (nums[mid] == 1) {

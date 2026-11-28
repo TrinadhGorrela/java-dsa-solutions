@@ -21,35 +21,38 @@
  */
 class ReverseVowelsOfAString {
     public String reverseVowels(String s) {
-		char[] chars = s.toCharArray();
-		int left = 0;
-		int right = chars.length - 1;
+        char[] chars = s.toCharArray();
+        int left = 0;
+        int right = chars.length - 1;
 
-		while (left < right) {
-			if (!isVowel(chars[left])) {
-				left++;
-			}
-			if (!isVowel(chars[right])) {
-				right--;;
-			}
-			if(isVowel(chars[left]) && isVowel(chars[right])) {
-				char temp=chars[left];
-				chars[left]=chars[right];
-				chars[right]=temp;
-				left++;
-				right--;
-			}
-		}
+        while (left < right) {
+            if (!isVowel(chars[left])) {
+                left++;
+            }
 
-		return new String(chars);
-	}
+            if (!isVowel(chars[right])) {
+                right--;
+            }
 
-	public static boolean isVowel(char c) {
-		if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' || c=='A' || c=='E' || c=='I' || c=='O' || c=='U') {
-			return true;
-		}
+            if (isVowel(chars[left]) && isVowel(chars[right])) {
+                char temp = chars[left];
+                chars[left] = chars[right];
+                chars[right] = temp;
 
-		return false;
-	}
-    
+                left++;
+                right--;
+            }
+        }
+
+        return new String(chars);
+    }
+
+    public static boolean isVowel(char c) {
+        if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u'
+                || c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U') {
+            return true;
+        }
+
+        return false;
+    }
 }

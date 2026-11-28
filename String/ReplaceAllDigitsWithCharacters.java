@@ -19,20 +19,12 @@
  */
 class ReplaceAllDigitsWithCharacters {
     public String replaceDigits(String s) {
-        StringBuilder res = new StringBuilder();
+        char[] arr = s.toCharArray();
 
-        for (int i = 0; i < s.length(); i += 2) {
-            char letter = s.charAt(i);
-            if (i + 1 < s.length()) {
-                char digitChar = s.charAt(i + 1);
-                int digit = digitChar - '0';
-                res.append(letter);
-                res.append((char) (letter + digit));
-            } else {
-                res.append(letter);
-            }
+        for (int i = 1; i < arr.length; i += 2) {
+            arr[i] = (char) (arr[i - 1] + (arr[i] - '0'));
         }
-        
-        return res.toString();
+
+        return new String(arr);
     }
 }

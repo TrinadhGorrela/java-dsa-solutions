@@ -39,11 +39,13 @@ class LetterCombinationsOfAPhoneNumber {
         for (int i = 0; i < digits.length(); i++) {
             List<String> temp = new ArrayList<>();
             String curr = map.get(digits.charAt(i));
+
             for (int j = 0; j < res.size(); j++) {
                 for (int k = 0; k < curr.length(); k++) {
                     temp.add(res.get(j) + curr.charAt(k));
                 }
             }
+            
             res = temp;
         }
         

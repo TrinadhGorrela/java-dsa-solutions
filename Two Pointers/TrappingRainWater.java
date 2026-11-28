@@ -32,15 +32,19 @@ class TrappingRainWater {
         while (left < right) {
             if (height[left] <= height[right]) {
                 leftMax = Math.max(leftMax, height[left]);
+                
                 if (height[left] < leftMax) {
                     water += leftMax - height[left];
                 }
+
                 left++;
             } else {
                 rightMax = Math.max(rightMax, height[right]);
+
                 if (height[right] < rightMax) {
                     water += rightMax - height[right];
                 }
+
                 right--;
             }
         }

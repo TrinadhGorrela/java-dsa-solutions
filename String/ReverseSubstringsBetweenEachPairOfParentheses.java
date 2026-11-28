@@ -39,6 +39,7 @@ class ReverseSubstringsBetweenEachPairOfParentheses {
             if (c == '(') {
                 stack.push(i);
             }
+
             if (c == ')') {
                 int j = stack.pop();
                 pair[i] = j;
@@ -50,8 +51,10 @@ class ReverseSubstringsBetweenEachPairOfParentheses {
 
         int curr = 0;
         int dir = 1;
+
         while (curr < s.length()) {
             char c = s.charAt(curr);
+
             if (c == '(' || c == ')') {
                 curr = pair[curr];
                 dir *= -1;
@@ -64,7 +67,6 @@ class ReverseSubstringsBetweenEachPairOfParentheses {
             } else {
                 curr--;
             }
-
         }
 
         return res.toString();

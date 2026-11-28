@@ -23,20 +23,21 @@ class ReverseStringII {
     public static String reverseStr(String s, int k) {
         char[] chars = s.toCharArray();
 
-        for (int i = 0; i < s.length(); i = i + 2 * k) {
+        for (int i = 0; i < s.length(); i += 2 * k) {
             swap(chars, i, Math.min(i + k - 1, s.length() - 1));
         }
 
         return new String(chars);
     }
 
-    public static void swap(char[] chars, int st, int en) {
-        while (st < en) {
-            char temp = chars[st];
-            chars[st] = chars[en];
-            chars[en] = temp;
-            st++;
-            en--;
+    public static void swap(char[] chars, int left, int right) {
+        while (left < right) {
+            char temp = chars[left];
+            chars[left] = chars[right];
+            chars[right] = temp;
+            
+            left++;
+            right--;
         }
     }
 }

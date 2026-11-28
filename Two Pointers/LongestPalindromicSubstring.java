@@ -22,7 +22,7 @@
  */
 class LongestPalindromicSubstring {
 
-    public static int helper(int left, int right, String s) {
+    public int helper(int left, int right, String s) {
         while (left >= 0 && right < s.length() && s.charAt(left) == s.charAt(right)) {
             left--;
             right++;
@@ -39,6 +39,7 @@ class LongestPalindromicSubstring {
             int len1 = helper(i, i, s);
             int len2 = helper(i, i + 1, s);
             int len = Math.max(len1, len2);
+
             if (len > end - st) {
                 st = i - (len - 1) / 2;
                 end = i + len / 2;

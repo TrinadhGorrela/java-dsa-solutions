@@ -20,14 +20,17 @@
  */
 class MoveZeroes {
     public void moveZeroes(int[] nums) {
-        int writeIndex = 0, temp;
-        
+        int in = 0;
+
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] != 0) {
-                temp = nums[i];
-                nums[i] = nums[writeIndex];
-                nums[writeIndex] = temp;
-                writeIndex++;
+                nums[in] = nums[i];
+
+                if (in != i) {
+                    nums[i] = 0;
+                }
+                
+                in++;
             }
         }
     }

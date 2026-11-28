@@ -21,15 +21,15 @@
  */
 class RemoveDuplicatesFromSortedArray {
     public int removeDuplicates(int[] nums) {
-        int writeIndex = 1;
+        int in = 1;
 
         for (int i = 1; i < nums.length; i++) {
             if (nums[i] != nums[i - 1]) {
-                nums[writeIndex] = nums[i];
-                writeIndex++;
+                nums[in] = nums[i];
+                in++;
             }
         }
         
-        return writeIndex;
+        return in;
     }
 }

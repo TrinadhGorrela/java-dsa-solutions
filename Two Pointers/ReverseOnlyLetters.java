@@ -19,7 +19,7 @@
  * handled by Character.isLetter()
  */
 class ReverseOnlyLetters {
-    public static String reverseOnlyLetters(String s) {
+    public String reverseOnlyLetters(String s) {
         char[] arr = s.toCharArray();
         int left = 0, right = s.length() - 1;
 
@@ -29,9 +29,11 @@ class ReverseOnlyLetters {
                 left++;
                 right--;
             }
+
             if (!Character.isLetter(arr[left])) {
                 left++;
             }
+
             if (!Character.isLetter(arr[right])) {
                 right--;
             }
@@ -40,7 +42,7 @@ class ReverseOnlyLetters {
         return new String(arr);
     }
 
-    public static void swap(char[] arr, int left, int right) {
+    public void swap(char[] arr, int left, int right) {
         char temp = arr[left];
         arr[left] = arr[right];
         arr[right] = temp;

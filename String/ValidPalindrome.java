@@ -20,10 +20,21 @@
  */
 class ValidPalindrome {
     public boolean isPalindrome(String s) {
-        String lowercase = s.toLowerCase();
-        String cleaned = lowercase.replaceAll("[^a-z0-9]", "");
-        String reversed = new StringBuilder(cleaned).reverse().toString();
-        
-        return cleaned.equals(reversed);
+        String t = s.toLowerCase();
+        t = t.replaceAll("[^a-z0-9]", "");
+
+        int left = 0;
+        int right = t.length() - 1;
+
+        while (left < right) {
+            if (t.charAt(left) != t.charAt(right)) {
+                return false;
+            }
+            
+            left++;
+            right--;
+        }
+
+        return true;
     }
 }
