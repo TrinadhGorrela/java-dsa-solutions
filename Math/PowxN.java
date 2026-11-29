@@ -21,18 +21,20 @@
 class PowxN {
     public double myPow(double x, int n) {
         double res = 1;
-        long N = n;
+        long exp = n;
 
         if (n < 0) {
             x = 1 / x;
-            N = -N;
+            exp = -exp;
         }
-        while (N > 0) {
-            if (N % 2 == 1) {
+
+        while (exp > 0) {
+            if (exp % 2 == 1) {
                 res = res * x;
             }
+            
             x = x * x;
-            N = N / 2;
+            exp = exp / 2;
         }
         
         return res;

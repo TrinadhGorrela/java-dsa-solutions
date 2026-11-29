@@ -26,6 +26,7 @@ class CapacityToShipPackagesWithinDDays {
 
         for (int i = 0; i < weights.length; i++) {
             currentLoad += weights[i];
+
             if (currentLoad > capacity) {
                 currentLoad = weights[i];
                 daysNeeded++;
@@ -47,6 +48,7 @@ class CapacityToShipPackagesWithinDDays {
 
         while (left <= right) {
             int mid = left + (right - left) / 2;
+            
             if (isValid(weights, days, mid)) {
                 minCapacity = Math.min(minCapacity, mid);
                 right = mid - 1;

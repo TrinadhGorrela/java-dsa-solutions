@@ -19,17 +19,14 @@
  */
 class PowerOfFour {
     public boolean isPowerOfFour(int n) {
-        int power = 1;
-        boolean isPower = false;
-
-        for (int i = 0; i < power; i++) {
-            if (power == n) {
-                isPower = true;
-                break;
-            }
-            power = power * 4;
+        if (n <= 0) {
+            return false;
         }
-        
-        return isPower;
+
+        while (n % 4 == 0) {
+            n /= 4;
+        }
+
+        return n == 1;
     }
 }

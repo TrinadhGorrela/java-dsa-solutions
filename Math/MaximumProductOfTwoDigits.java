@@ -25,12 +25,14 @@ class MaximumProductOfTwoDigits {
 
         while (n != 0) {
             int digit = n % 10;
+
             if (max <= digit) {
                 secondMax = max;
                 max = digit;
             } else if (secondMax < digit && max != digit) {
                 secondMax = digit;
             }
+            
             n /= 10;
         }
         

@@ -36,7 +36,6 @@ class FindPeakElement {
             } else {
                 right = mid;
             }
-
         }
 
         return left;

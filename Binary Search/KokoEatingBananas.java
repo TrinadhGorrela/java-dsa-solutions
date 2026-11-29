@@ -23,10 +23,8 @@ class KokoEatingBananas {
         int left = 1;
         int right = 0;
 
-        for (int i : piles) {
-            if (right < i) {
-                right = i;
-            }
+        for (int pile : piles) {
+            right = Math.max(pile, right);
         }
 
         int res = 0;
@@ -34,6 +32,7 @@ class KokoEatingBananas {
         while (left <= right) {
             int mid = left + (right - left) / 2;
             long hoursNeeded = computeHours(piles, mid);
+
             if (hoursNeeded <= h) {
                 res = mid;
                 right = mid - 1;
@@ -46,17 +45,18 @@ class KokoEatingBananas {
     }
 
     public static long computeHours(int[] piles, int speed) {
-        long totalHours = 0;
-        
+        long total = 0;
+
         for (int i = 0; i < piles.length; i++) {
-            int fullHours = piles[i] / speed;
+            int time = piles[i] / speed;
+
             if (piles[i] % speed == 0) {
-                totalHours += fullHours;
+                total += time;
             } else {
-                totalHours += fullHours + 1;
+                total += time + 1;
             }
         }
 
-        return totalHours;
+        return total;
     }
 }

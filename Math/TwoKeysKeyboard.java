@@ -30,6 +30,7 @@ class TwoKeysKeyboard {
                 steps += divisor;
                 n /= divisor;
             }
+            
             divisor++;
         }
         

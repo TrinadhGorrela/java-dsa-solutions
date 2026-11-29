@@ -58,6 +58,7 @@ class FindTheSmallestDivisorGivenAThreshold {
 
     public static int sumCalc(int[] nums, int n) {
         int sum = 0;
+        
         for (int i : nums) {
             sum += Math.ceil((double) i / n);
         }

@@ -22,20 +22,22 @@
  */
 class WaterBottlesII {
     public int maxBottlesDrunk(int numBottles, int numExchange) {
-        int fullBottles = numBottles, empty = 0, bottlesDrunk = 0;
+        int fullBottles = numBottles;
+        int empty = 0;
+        int bottlesDrunk = 0;
 
         while (fullBottles > 0) {
-            empty = empty + fullBottles;
-            bottlesDrunk = bottlesDrunk + fullBottles;
+            empty += fullBottles;
+            bottlesDrunk += fullBottles;
             fullBottles = 0;
 
             while (empty >= numExchange) {
-                empty = empty - numExchange;
+                empty -= numExchange;
                 fullBottles++;
                 numExchange++;
             }
         }
-        
+
         return bottlesDrunk;
     }
 }

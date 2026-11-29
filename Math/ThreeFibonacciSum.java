@@ -35,6 +35,7 @@ class ThreeFibonacciSum {
 
         while (curr < n) {
             int nxt = prev + curr;
+            
             if (prev + curr + nxt == n) {
                 return true;
             }

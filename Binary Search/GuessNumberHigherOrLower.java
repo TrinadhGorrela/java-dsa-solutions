@@ -16,6 +16,7 @@
  * Edge Cases Handled: n = 1 (returned immediately), picked number at boundary
  * (1 or n), picked number is the initial midpoint
  */
+
 /** 
  * Forward declaration of guess API.
  * @param  num   your guess

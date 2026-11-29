@@ -33,6 +33,7 @@ class FindFirstAndLastPositionOfElementInSortedArray {
 
             if (nums[mid] == target) {
                 foundIndex = mid;
+                
                 if (isLeft) {
                     right = mid - 1;
                 } else {

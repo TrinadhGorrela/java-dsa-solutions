@@ -24,12 +24,13 @@ class PerfectNumber {
         for (int i = 1; i <= Math.sqrt(num); i++) {
             if (num % i == 0) {
                 divisorSum = divisorSum + i;
+
                 if (num / i != i && num / i != num) {
                     divisorSum = divisorSum + num / i;
                 }
             }
         }
 
-        return divisorSum == num ? true : false;
+        return divisorSum == num;
     }
 }

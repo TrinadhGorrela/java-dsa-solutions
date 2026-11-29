@@ -27,9 +27,11 @@ class GrayCode {
 
         for (int i = 1; i <= n; i++) {
             int size = res.size();
+
             for (int j = size - 1; j >= 0; j--) {
                 res.add(res.get(j) + bit);
             }
+            
             bit <<= 1;
         }
         

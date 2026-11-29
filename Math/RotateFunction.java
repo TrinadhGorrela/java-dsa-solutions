@@ -35,7 +35,6 @@ class RotateFunction {
         for (int i = 1; i < n; i++) {
             prev = prev + sum - (long) n * nums[n - i];
             max = Math.max(max, prev);
-
         }
 
         return (int) max;

@@ -21,8 +21,8 @@ class SumOfDigitsInBaseK {
 
         while (n > 0) {
             int last = n % k;
-            sum = sum + last;
-            n = n / k;
+            sum += last;
+            n /= k;
         }
         
         return sum;

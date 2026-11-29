@@ -37,9 +37,11 @@ class ConcatenateNonZeroDigitsAndMultiplyBySumI {
 
         while (reversedNum != 0) {
             long digit = reversedNum % 10;
+
             if (digit != 0) {
                 num = num * 10 + digit;
             }
+            
             reversedNum /= 10;
         }
         
