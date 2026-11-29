@@ -27,16 +27,20 @@ class RotatedDigits {
         for (int i = 1; i <= n; i++) {
             boolean valid = false;
             int temp = i;
+
             while (temp != 0) {
                 int last = temp % 10;
+                
                 if (last == 2 || last == 5 || last == 6 || last == 9) {
                     valid = true;
                 } else if (last == 3 || last == 4 || last == 7) {
                     valid = false;
                     break;
                 }
+
                 temp /= 10;
             }
+
             if (valid) {
                 res++;
             }

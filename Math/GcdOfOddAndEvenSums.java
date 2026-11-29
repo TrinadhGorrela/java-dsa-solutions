@@ -24,13 +24,13 @@ class GcdOfOddAndEvenSums {
         return gcd(sumEven, sumOdd);
     }
 
-    public static int gcd(int a, int b) {
-        while (b != 0) {
-            int temp = b;
-            b = a % b;
-            a = temp;
+    public static int gcd(int s, int t) {
+        while (t != 0) {
+            int temp = t;
+            t = s % t;
+            s = temp;
         }
-        
-        return a;
+
+        return s;
     }
 }

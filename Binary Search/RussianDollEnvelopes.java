@@ -46,7 +46,6 @@ class RussianDollEnvelopes {
             } else {
                 tails[in] = height;
             }
-
         }
 
         return size;

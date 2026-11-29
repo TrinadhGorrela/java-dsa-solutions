@@ -33,6 +33,7 @@ class ConstructUniformParityArrayII {
                 if (smallOdd > i) {
                     smallOdd = i;
                 }
+                
                 oddCount++;
             }
         }

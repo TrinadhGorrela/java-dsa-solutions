@@ -19,17 +19,14 @@
  */
 class PowerOfThree {
     public boolean isPowerOfThree(int n) {
-        int power = 1;
-        boolean isPower = false;
-
-        for (int i = 0; i < power; i++) {
-            if (power == n) {
-                isPower = true;
-                break;
-            }
-            power = power * 3;
+        if (n <= 0) {
+            return false;
         }
-        
-        return isPower;
+
+        while (n % 3 == 0) {
+            n /= 3;
+        }
+
+        return n == 1;
     }
 }

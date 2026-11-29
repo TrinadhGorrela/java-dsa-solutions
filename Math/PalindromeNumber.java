@@ -19,24 +19,19 @@
  */
 class PalindromeNumber {
     public boolean isPalindrome(int x) {
-        int digit;
-        int reversed = 0;
-        int original = x;
-
-        if (x > -1) {
-            while (x != 0) {
-                digit = x % 10;
-                reversed = reversed * 10 + digit;
-                x = x / 10;
-            }
-
-            if (original == reversed) {
-                return true;
-            } else {
-                return false;
-            }
-        } else {
+        if (x < -1) {
             return false;
         }
+
+        int rev = 0;
+        int temp = x;
+
+        while (temp != 0) {
+            int last = temp % 10;
+            rev = rev * 10 + last;
+            temp /= 10;
+        }
+
+        return x == rev;
     }
 }

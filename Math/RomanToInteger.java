@@ -33,6 +33,7 @@ class RomanToInteger {
         for (int i = s.length() - 2; i >= 0; i--) {
             int cur = map.get(s.charAt(i));
             int next = map.get(s.charAt(i + 1));
+            
             if (cur < next) {
                 result = result - cur;
             } else {

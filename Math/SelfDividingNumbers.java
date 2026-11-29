@@ -37,11 +37,13 @@ class SelfDividingNumbers {
         
         while (num != 0) {
             int last = num % 10;
+
             if (last == 0) {
                 return false;
             } else if (last != 0 && original % last != 0) {
                 return false;
             }
+            
             num /= 10;
         }
 

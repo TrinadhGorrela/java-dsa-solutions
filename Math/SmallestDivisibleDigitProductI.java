@@ -23,9 +23,11 @@ class SmallestDivisibleDigitProductI {
     public int smallestNumber(int n, int t) {
         while (true) {
             int digitProduct = multiply(n);
+            
             if (digitProduct % t == 0) {
                 return n;
             }
+
             n++;
         }
     }

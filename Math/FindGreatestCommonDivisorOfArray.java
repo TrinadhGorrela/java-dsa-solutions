@@ -28,6 +28,7 @@ class FindGreatestCommonDivisorOfArray {
             if (small > nums[i]) {
                 small = nums[i];
             }
+            
             if (large < nums[i]) {
                 large = nums[i];
             }

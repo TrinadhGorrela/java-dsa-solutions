@@ -17,6 +17,7 @@
  * Edge Cases Handled: n = 1, first version is bad (start never advances past
  * 1), last version is first bad, all versions good
  */
+
 /* The isBadVersion API is defined in the parent class VersionControl.
       boolean isBadVersion(int version); */
 
@@ -27,6 +28,7 @@ public class FirstBadVersion extends VersionControl {
 
         while (start < end) {
             int mid = start + (end - start) / 2;
+
             if (isBadVersion(mid)) {
                 end = mid;
             } else {
