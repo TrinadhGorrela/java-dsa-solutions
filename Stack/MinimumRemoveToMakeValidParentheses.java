@@ -46,6 +46,7 @@ class MinimumRemoveToMakeValidParentheses {
 
         while (!stack.isEmpty()) {
             char c = stack.pop();
+            
             if (c == '(' && open != 0) {
                 open--;
             } else {

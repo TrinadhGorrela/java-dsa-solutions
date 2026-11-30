@@ -31,6 +31,7 @@ class SingleNumberII {
                 if ((nums[i] & mask) == 1) {
                     bits[j]++;
                 }
+                
                 nums[i] >>= 1;
             }
         }

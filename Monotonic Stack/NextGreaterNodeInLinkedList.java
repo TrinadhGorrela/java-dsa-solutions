@@ -55,6 +55,7 @@ class NextGreaterNodeInLinkedList {
             } else {
                 res[in--] = stack.peek();
             }
+            
             stack.push(list.get(i));
         }
 

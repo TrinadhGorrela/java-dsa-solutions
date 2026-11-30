@@ -41,6 +41,7 @@ class MinimumNumberOfDaysToMakeMBouquets {
 
         while (left <= right) {
             int mid = left + (right - left) / 2;
+            
             if (days(bloomDay, mid, k) >= m) {
                 res = mid;
                 right = mid - 1;

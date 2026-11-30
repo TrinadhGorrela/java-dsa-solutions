@@ -30,9 +30,11 @@ class SumOfAllSubsetXorTotals {
 
         for (List<Integer> list : res) {
             int subsetXor = 0;
+            
             for (int i : list) {
                 subsetXor ^= i;
             }
+
             ans += subsetXor;
         }
 
