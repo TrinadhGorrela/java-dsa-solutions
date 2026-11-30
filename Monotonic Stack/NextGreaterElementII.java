@@ -35,6 +35,7 @@ class NextGreaterElementII {
             } else {
                 res[i % n] = stack.peek();
             }
+            
             stack.push(nums[i % n]);
         }
         

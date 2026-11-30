@@ -26,6 +26,7 @@ class LongestSubsequenceWithNonZeroBitwiseXor {
 
         for (int i : nums) {
             xorSum ^= i;
+            
             if (i == 0) {
                 zeros++;
             }
