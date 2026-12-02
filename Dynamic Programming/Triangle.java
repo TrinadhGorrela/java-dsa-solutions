@@ -36,6 +36,7 @@ class Triangle {
                 curr[j] = Math.min(prev[j] + triangle.get(i).get(j),
                         prev[j + 1] + triangle.get(i).get(j));
             }
+            
             prev = curr;
         }
 

@@ -38,6 +38,7 @@ class LargestDivisibleSubset {
 
         for (int i = 1; i < nums.length; i++) {
             hash[i] = i;
+            
             for (int j = 0; j < i; j++) {
                 if (nums[i] % nums[j] == 0 && dp[i] < dp[j] + 1) {
                     dp[i] = dp[j] + 1;
