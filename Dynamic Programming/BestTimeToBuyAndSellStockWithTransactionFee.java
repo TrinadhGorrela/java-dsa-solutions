@@ -25,6 +25,7 @@ class BestTimeToBuyAndSellStockWithTransactionFee {
 
         for (int i = prices.length - 1; i >= 0; i--) {
             int[] curr = new int[2];
+            
             for (int buy = 0; buy <= 1; buy++) {
                 if (buy == 1) {
                     curr[buy] = Math.max(-prices[i] - fee + ahead[0], ahead[1]);
