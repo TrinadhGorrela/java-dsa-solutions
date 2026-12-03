@@ -26,42 +26,29 @@ class ValidPalindromeII {
     public boolean validPalindrome(String s) {
         int left = 0;
         int right = s.length() - 1;
-        boolean isValid = true;
 
         while (left < right) {
             if (s.charAt(left) != s.charAt(right)) {
-                int tempLeft = left + 1;
-                int tempRight = right;
+                return isPalindromeRange(s, left + 1, right) || isPalindromeRange(s, left, right - 1);
+            }
+            
+            left++;
+            right--;
+        }
 
-                while (tempLeft < tempRight) {
-                    if (s.charAt(tempLeft) != s.charAt(tempRight)) {
-                        tempLeft = left;
-                        tempRight = right - 1;
+        return true;
+    }
 
-                        while (tempLeft < tempRight) {
-                            if (s.charAt(tempLeft) != s.charAt(tempRight)) {
-                                isValid = false;
-                                break;
-                            }
-
-                            tempLeft++;
-                            tempRight--;
-                        }
-
-                        break;
-                    }
-
-                    tempLeft++;
-                    tempRight--;
-                }
-
-                break;
+    private boolean isPalindromeRange(String s, int left, int right) {
+        while (left < right) {
+            if (s.charAt(left) != s.charAt(right)) {
+                return false;
             }
 
             left++;
             right--;
         }
 
-        return isValid;
+        return true;
     }
 }
