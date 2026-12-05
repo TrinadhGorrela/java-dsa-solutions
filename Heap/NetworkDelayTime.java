@@ -57,6 +57,7 @@ class NetworkDelayTime {
 
         while (!queue.isEmpty()) {
             int size = queue.size();
+            
             while (size-- != 0) {
                 int[] temp = queue.poll();
 
@@ -67,9 +68,7 @@ class NetworkDelayTime {
                         queue.add(new int[] { neighbor.dest, newWt });
                         dis[neighbor.dest] = newWt;
                     }
-
                 }
-
             }
         }
 

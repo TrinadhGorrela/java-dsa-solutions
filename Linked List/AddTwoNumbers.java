@@ -35,6 +35,7 @@ class AddTwoNumbers {
 
         while (l1 != null && l2 != null) {
             int sum = l1.val + l2.val + carry;
+
             if (sum <= 9) {
                 res.next = new ListNode(sum);
                 carry = 0;
@@ -42,6 +43,7 @@ class AddTwoNumbers {
                 carry = sum / 10;
                 res.next = new ListNode(sum % 10);
             }
+
             l1 = l1.next;
             l2 = l2.next;
             res = res.next;
@@ -49,6 +51,7 @@ class AddTwoNumbers {
 
         while (l1 != null) {
             int sum = l1.val + carry;
+
             if (sum <= 9) {
                 res.next = new ListNode(sum);
                 carry = 0;
@@ -56,12 +59,14 @@ class AddTwoNumbers {
                 carry = sum / 10;
                 res.next = new ListNode(sum % 10);
             }
+
             l1 = l1.next;
             res = res.next;
         }
 
         while (l2 != null) {
             int sum = l2.val + carry;
+
             if (sum <= 9) {
                 res.next = new ListNode(sum);
                 carry = 0;
@@ -69,6 +74,7 @@ class AddTwoNumbers {
                 carry = sum / 10;
                 res.next = new ListNode(sum % 10);
             }
+            
             l2 = l2.next;
             res = res.next;
         }

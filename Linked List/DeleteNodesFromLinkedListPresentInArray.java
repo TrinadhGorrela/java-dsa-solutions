@@ -46,6 +46,7 @@ class DeleteNodesFromLinkedListPresentInArray {
 
         while (dummy != null) {
             ListNode next = dummy.next;
+            
             if (set.contains(dummy.val)) {
                 prev.next = next;
 
@@ -55,7 +56,6 @@ class DeleteNodesFromLinkedListPresentInArray {
             }
 
             dummy = dummy.next;
-
         }
 
         return res.next;

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-568%20%7C%20564%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-570%20%7C%20566%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Easy-198-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-320-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-322-FCB833?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hard-50-EB5C5C?style=for-the-badge"/>
 </p>
 
@@ -52,9 +52,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **568** (564 Java + 4 SQL) |
-| Difficulty | 🟢 198 Easy · 🟡 320 Medium · 🔴 50 Hard |
-| Patterns covered | **28** |
+| **Total solutions** | **570** (566 Java + 4 SQL) |
+| Difficulty | 🟢 198 Easy · 🟡 322 Medium · 🔴 50 Hard |
+| Patterns covered | **29** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
 
@@ -77,7 +77,7 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Graph | 20 | 3 | 15 | 2 |
 | String | 20 | 17 | 3 | 0 |
 | Backtracking | 19 | 0 | 15 | 4 |
-| Stack | 18 | 4 | 11 | 3 |
+| Stack | 19 | 4 | 12 | 3 |
 | Bit Manipulation | 11 | 6 | 5 | 0 |
 | Heap | 11 | 1 | 8 | 2 |
 | Monotonic Stack | 8 | 0 | 7 | 1 |
@@ -90,9 +90,10 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Binary Indexed Tree | 1 | 0 | 0 | 1 |
 | Combinatorics | 1 | 0 | 1 | 0 |
 | Design | 1 | 0 | 1 | 0 |
-| **Total (Java)** | **564** | **195** | **319** | **50** |
+| Queue | 1 | 0 | 1 | 0 |
+| **Total (Java)** | **566** | **195** | **321** | **50** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **568** | **198** | **320** | **50** |
+| **Grand total** | **570** | **198** | **322** | **50** |
 
 ## Conventions used throughout
 
@@ -128,9 +129,10 @@ java-dsa-solutions/
 ├── Matrix/              ── 21
 ├── Monotonic Stack/     ── 8
 ├── Prefix Sum/          ── 23
+├── Queue/               ── 1
 ├── Segment Tree/        ── 4
 ├── Sliding Window/      ── 23
-├── Stack/               ── 18
+├── Stack/               ── 19
 ├── String/              ── 20
 ├── Topological Sort/    ── 3
 ├── Tree/                ── 32

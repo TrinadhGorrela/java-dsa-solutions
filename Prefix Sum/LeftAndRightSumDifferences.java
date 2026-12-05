@@ -29,6 +29,7 @@ class LeftAndRightSumDifferences {
         for (int i = 0; i <= n; i++) {
             leftSum[i] += sum1;
             sum1 += nums[i];
+            
             rightSum[n - i] += sum2;
             sum2 += nums[n - i];
         }

@@ -66,7 +66,6 @@ class SumOfSortableIntegers {
             if (valid) {
                 res += k;
             }
-
         }
 
         return res;

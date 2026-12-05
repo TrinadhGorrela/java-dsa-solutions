@@ -39,6 +39,7 @@ class ApplyOperationsOnArrayToMaximizeSumOfSquares {
                 num >>= 1;
             }
         }
+        
         long total = 0;
 
         for (int i = 0; i < k; i++) {

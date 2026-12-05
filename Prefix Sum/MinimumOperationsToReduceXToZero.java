@@ -52,6 +52,7 @@ class MinimumOperationsToReduceXToZero {
 
         for (int i = 0; i < suffix.length; i++) {
             int need = x - suffix[i];
+            
             if (map.containsKey(need)) {
                 min = Math.min(min, i + map.get(need));
             }

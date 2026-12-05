@@ -30,6 +30,7 @@ class KClosestPointsToOrigin {
             int[] point = points[i];
             double distance = Math.sqrt((point[0] * point[0]) + (point[1] * point[1]));
             queue.offer(new double[] { distance, point[0], point[1] });
+            
             if (queue.size() > k) {
                 queue.poll();
             }

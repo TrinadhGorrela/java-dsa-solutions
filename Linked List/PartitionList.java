@@ -40,6 +40,7 @@ class PartitionList {
         while (head != null) {
             ListNode next = head.next;
             head.next = null;
+
             if (head.val < x) {
                 small.next = head;
                 small = small.next;
@@ -47,6 +48,7 @@ class PartitionList {
                 large.next = head;
                 large = large.next;
             }
+            
             head = next;
         }
 

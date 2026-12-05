@@ -31,6 +31,7 @@ class SingleThreadedCpu {
 
             return Integer.compare(a[1], b[1]);
         });
+        
         int[] res = new int[tasks.length];
 
         for (int i = 0; i < tasks.length; i++) {

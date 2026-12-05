@@ -50,6 +50,7 @@ public class PlusOneLinkedList {
             if (dummy.val < 9) {
                 lastNine = dummy;
             }
+            
             dummy = dummy.next;
         }
 

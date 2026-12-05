@@ -60,6 +60,7 @@ class RotateList {
         }
 
         prev.next = null;
+        
         return head;
     }
 }

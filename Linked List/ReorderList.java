@@ -43,6 +43,7 @@ class ReorderList {
         ListNode prev = null;
         ListNode curr = slow.next;
         slow.next = null;
+        
         while (curr != null) {
             ListNode next = curr.next;
             curr.next = prev;

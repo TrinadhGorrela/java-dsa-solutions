@@ -35,6 +35,7 @@ class CountPrimes {
         }
 
         int count = 0;
+        
         for (int i = 2; i < isComposite.length; i++) {
             if (!isComposite[i]) {
                 count++;

@@ -45,6 +45,7 @@ class FindTheMinimumAndMaximumNumberOfNodesBetweenCriticalPoints {
 
         while (curr.next != null) {
             ListNode next = curr.next;
+
             if ((prev.val < curr.val && curr.val > next.val) || (prev.val > curr.val && curr.val < next.val)) {
                 if (first == 0) {
                     first = position;
@@ -57,6 +58,7 @@ class FindTheMinimumAndMaximumNumberOfNodesBetweenCriticalPoints {
                     max = currPos - first;
                     min = Math.min(min, currPos - prevPos);
                 }
+                
                 nodes++;
             }
 

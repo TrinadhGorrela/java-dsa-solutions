@@ -28,6 +28,7 @@ class OnesAndZeroes {
         for (String s : strs) {
             int zeros = 0;
             int ones = 0;
+            
             for (int i = 0; i < s.length(); i++) {
                 if (s.charAt(i) == '0') {
                     zeros++;
