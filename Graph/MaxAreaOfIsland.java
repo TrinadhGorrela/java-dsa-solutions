@@ -51,6 +51,7 @@ class MaxAreaOfIsland {
 
         while (!queue.isEmpty()) {
             int size = queue.size();
+
             while (size != 0) {
                 int[] temp = queue.poll();
                 int i = temp[0];
@@ -67,6 +68,7 @@ class MaxAreaOfIsland {
                         res++;
                     }
                 }
+                
                 size--;
             }
         }

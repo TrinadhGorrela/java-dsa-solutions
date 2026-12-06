@@ -30,6 +30,7 @@ class KeysAndRooms {
 
         while (!queue.isEmpty()) {
             int size = queue.size();
+            
             while (size != 0) {
                 int curr = queue.poll();
 

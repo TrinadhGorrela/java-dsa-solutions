@@ -53,6 +53,7 @@ class ShortestPathInBinaryMatrix {
                         queue.offer(new int[] { i, j });
                     }
                 }
+                
                 size--;
             }
         }

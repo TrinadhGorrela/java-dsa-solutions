@@ -39,10 +39,12 @@ class LongestConsecutiveSequence {
             if (!set.contains(num - 1)) {
                 int temp = num;
                 int count = 0;
+
                 while (set.contains(temp)) {
                     temp++;
                     count++;
                 }
+                
                 max = Math.max(max, count);
             }
         }

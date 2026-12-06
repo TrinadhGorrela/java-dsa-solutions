@@ -64,8 +64,10 @@ class MinimumMovesToCleanTheClassroom {
 
         while (!queue.isEmpty()) {
             int size = queue.size();
+
             while (size-- != 0) {
                 int[] curr = queue.poll();
+
                 if (allLitter == curr[3]) {
                     return move;
                 }
@@ -102,6 +104,7 @@ class MinimumMovesToCleanTheClassroom {
                     }
                 }
             }
+            
             move++;
         }
 

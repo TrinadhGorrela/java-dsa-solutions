@@ -48,10 +48,13 @@ class NumberOfIslands {
 
         while (!queue.isEmpty()) {
             int size = queue.size();
+
             while (size != 0) {
                 int[] temp = queue.poll();
+
                 int i = temp[0];
                 int j = temp[1];
+                
                 for (int[] dir : dirs) {
                     int newI = i + dir[0];
                     int newJ = j + dir[1];
@@ -62,6 +65,7 @@ class NumberOfIslands {
                         queue.offer(new int[] { newI, newJ });
                     }
                 }
+
                 size--;
             }
         }

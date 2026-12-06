@@ -43,6 +43,7 @@ class FloodFill {
 
         while (!queue.isEmpty()) {
             int size = queue.size();
+
             while (size-- != 0) {
                 int[] curr = queue.poll();
                 int i = curr[0];
@@ -57,9 +58,7 @@ class FloodFill {
                         queue.offer(new int[] { newI, newJ });
                         image[newI][newJ] = color;
                     }
-
                 }
-
             }
         }
     }

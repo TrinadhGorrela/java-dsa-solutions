@@ -33,7 +33,6 @@ class SudokuSolver {
                 } else {
                     intBoard[i][j] = board[i][j] - '0';
                 }
-
             }
         }
 
@@ -72,8 +71,10 @@ class SudokuSolver {
         for (int num = 1; num <= 9; num++) {
             if (isValid(board, row, col, num)) {
                 board[row][col] = num;
+
                 if (solve(board))
                     return true;
+                
                 board[row][col] = 0;
             }
         }

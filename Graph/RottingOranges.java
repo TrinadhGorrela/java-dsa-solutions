@@ -51,6 +51,7 @@ class RottingOranges {
         while (!queue.isEmpty()) {
             int size = queue.size();
             boolean isRot = false;
+            
             while (size != 0) {
                 int[] arr = queue.poll();
                 int i = arr[0];
