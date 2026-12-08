@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-571%20%7C%20567%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-572%20%7C%20568%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Easy-198-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-323-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-324-FCB833?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hard-50-EB5C5C?style=for-the-badge"/>
 </p>
 
@@ -52,8 +52,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **571** (567 Java + 4 SQL) |
-| Difficulty | 🟢 198 Easy · 🟡 323 Medium · 🔴 50 Hard |
+| **Total solutions** | **572** (568 Java + 4 SQL) |
+| Difficulty | 🟢 198 Easy · 🟡 324 Medium · 🔴 50 Hard |
 | Patterns covered | **29** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
@@ -71,7 +71,7 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Linked List | 29 | 8 | 20 | 1 |
 | Two Pointers | 29 | 14 | 13 | 2 |
 | Binary Search | 28 | 8 | 17 | 3 |
-| Prefix Sum | 23 | 10 | 13 | 0 |
+| Prefix Sum | 24 | 10 | 14 | 0 |
 | Sliding Window | 23 | 5 | 16 | 2 |
 | Matrix | 21 | 4 | 16 | 1 |
 | Graph | 20 | 3 | 15 | 2 |
@@ -91,9 +91,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Combinatorics | 1 | 0 | 1 | 0 |
 | Design | 1 | 0 | 1 | 0 |
 | Queue | 1 | 0 | 1 | 0 |
-| **Total (Java)** | **567** | **195** | **322** | **50** |
+| **Total (Java)** | **568** | **195** | **323** | **50** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **571** | **198** | **323** | **50** |
+| **Grand total** | **572** | **198** | **324** | **50** |
 
 ## Conventions used throughout
 
@@ -128,7 +128,7 @@ java-dsa-solutions/
 ├── Math/                ── 52
 ├── Matrix/              ── 21
 ├── Monotonic Stack/     ── 8
-├── Prefix Sum/          ── 23
+├── Prefix Sum/          ── 24
 ├── Queue/               ── 1
 ├── Segment Tree/        ── 4
 ├── Sliding Window/      ── 23
