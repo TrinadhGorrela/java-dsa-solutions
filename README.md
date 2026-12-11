@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-575%20%7C%20571%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-576%20%7C%20572%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Easy-198-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-327-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-328-FCB833?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hard-50-EB5C5C?style=for-the-badge"/>
 </p>
 
@@ -52,8 +52,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **575** (571 Java + 4 SQL) |
-| Difficulty | 🟢 198 Easy · 🟡 327 Medium · 🔴 50 Hard |
+| **Total solutions** | **576** (572 Java + 4 SQL) |
+| Difficulty | 🟢 198 Easy · 🟡 328 Medium · 🔴 50 Hard |
 | Patterns covered | **29** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
@@ -68,9 +68,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Greedy | 45 | 7 | 32 | 6 |
 | Tree | 32 | 13 | 17 | 2 |
 | Hash Table | 31 | 20 | 10 | 1 |
+| Two Pointers | 30 | 14 | 14 | 2 |
 | Binary Search | 29 | 8 | 18 | 3 |
 | Linked List | 29 | 8 | 20 | 1 |
-| Two Pointers | 29 | 14 | 13 | 2 |
 | Prefix Sum | 24 | 10 | 14 | 0 |
 | Sliding Window | 23 | 5 | 16 | 2 |
 | Matrix | 21 | 4 | 16 | 1 |
@@ -91,9 +91,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Combinatorics | 1 | 0 | 1 | 0 |
 | Design | 1 | 0 | 1 | 0 |
 | Queue | 1 | 0 | 1 | 0 |
-| **Total (Java)** | **571** | **195** | **326** | **50** |
+| **Total (Java)** | **572** | **195** | **327** | **50** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **575** | **198** | **327** | **50** |
+| **Grand total** | **576** | **198** | **328** | **50** |
 
 ## Conventions used throughout
 
@@ -136,7 +136,7 @@ java-dsa-solutions/
 ├── String/              ── 20
 ├── Topological Sort/    ── 3
 ├── Tree/                ── 32
-├── Two Pointers/        ── 29
+├── Two Pointers/        ── 30
 └── Union Find/          ── 5
 ```
 
