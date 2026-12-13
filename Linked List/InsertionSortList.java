@@ -5,20 +5,18 @@
  *
  * Pattern: Insertion Sort (In-Place Linked List Rewiring)
  *
- * Key insight: Detach each node from the unsorted remainder and splice it into
- * a dummy-headed sorted prefix by scanning for the first node with a value >=
- * it. Because only next pointers are rewired, the list is sorted without
- * copying node values.
+ * Key insight: Detach each node from the unsorted remainder and splice it into a dummy-headed
+ * sorted prefix by scanning for the first node with a value >= it. Because only next pointers are
+ * rewired, the list is sorted without copying node values.
  *
- * Time Complexity: O(N^2) - Each node may scan the entire growing sorted prefix
- * (an already-ascending list is the worst case); reverse-sorted input is O(N).
+ * Time Complexity: O(N^2) - Each node may scan the entire growing sorted prefix (an
+ * already-ascending list is the worst case); reverse-sorted input is O(N).
  *
- * Space Complexity: O(1) - Sorting is done in place using a dummy node and a
- * few pointer variables.
+ * Space Complexity: O(1) - Sorting is done in place using a dummy node and a few pointer variables.
  *
- * Edge Cases Handled: null head (returns immediately), single node (loop never
- * runs), duplicate values (strict < comparison keeps equal elements adjacent),
- * already-sorted and reverse-sorted lists
+ * Edge Cases Handled: null head (returns immediately), single node (loop never runs), duplicate
+ * values (strict < comparison keeps equal elements adjacent), already-sorted and reverse-sorted
+ * lists
  */
 /**
  * Definition for singly-linked list.

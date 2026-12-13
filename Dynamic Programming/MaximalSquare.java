@@ -5,19 +5,17 @@
  *
  * Pattern: Dynamic Programming (2D Grid)
  *
- * Key insight: dp[i][j] holds the side length of the largest all-'1' square
- * ending at (i, j); it is 1 + min(up, left, diagonal) because a square can only
- * grow if all three smaller squares exist. The answer is the largest side
- * length squared.
+ * Key insight: dp[i][j] holds the side length of the largest all-'1' square ending at (i, j); it is
+ * 1 + min(up, left, diagonal) because a square can only grow if all three smaller squares exist.
+ * The answer is the largest side length squared.
  *
  * Time Complexity: O(M * N) - Every cell is visited exactly once.
  *
- * Space Complexity: O(M * N) - A full DP table the size of the matrix is
- * allocated.
+ * Space Complexity: O(M * N) - A full DP table the size of the matrix is allocated.
  *
- * Edge Cases Handled: single row or single column (first row/column seeded
- * directly), all-zero matrix (returns 0), squares touching the borders, matrix
- * containing only '1's; empty matrix is NOT handled (matrix[0] would throw)
+ * Edge Cases Handled: single row or single column (first row/column seeded directly), all-zero
+ * matrix (returns 0), squares touching the borders, matrix containing only '1's; empty matrix is
+ * NOT handled (matrix[0] would throw)
  */
 class MaximalSquare {
     public int maximalSquare(char[][] matrix) {

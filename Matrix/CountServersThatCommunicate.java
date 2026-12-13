@@ -1,25 +1,24 @@
 /**
  * 1267. Count Servers that Communicate
- * Difficulty: Medium | Tags: Array, Depth-First Search, Breadth-First Search,
- * Union-Find, Matrix, Counting
+ * Difficulty: Medium | Tags: Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix,
+ * Counting
  * https://leetcode.com/problems/count-servers-that-communicate/
  *
  * Pattern: Row/Column Counting
  *
- * Key insight: A server communicates iff its row or column contains at least
- * one other server, so precomputing per-row and per-column counts turns each
- * cell check into an O(1) test and avoids any graph traversal.
+ * Key insight: A server communicates iff its row or column contains at least one other server, so
+ * precomputing per-row and per-column counts turns each cell check into an O(1) test and avoids any
+ * graph traversal.
  *
- * Time Complexity: O(M * N) - Two passes over the matrix; counting and
- * qualifying each cell are constant-time operations.
+ * Time Complexity: O(M * N) - Two passes over the matrix; counting and qualifying each cell are
+ * constant-time operations.
  *
- * Space Complexity: O(M + N) - Two auxiliary arrays, one per row and one per
- * column, independent of the number of servers.
+ * Space Complexity: O(M + N) - Two auxiliary arrays, one per row and one per column, independent of
+ * the number of servers.
  *
- * Edge Cases Handled: isolated servers with no row/column peer, all-empty grids
- * (returns 0), single-row or single-column boards, and multiple servers sharing
- * a row or column. Assumes a non-empty, rectangular grid because grid[0].length
- * is read eagerly.
+ * Edge Cases Handled: isolated servers with no row/column peer, all-empty grids (returns 0),
+ * single-row or single-column boards, and multiple servers sharing a row or column. Assumes a
+ * non-empty, rectangular grid because grid[0].length is read eagerly.
  */
 class CountServersThatCommunicate {
     public int countServers(int[][] grid) {

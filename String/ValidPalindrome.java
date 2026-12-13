@@ -3,20 +3,18 @@
  * Difficulty: Easy | Tags: Two Pointers, String
  * https://leetcode.com/problems/valid-palindrome/
  *
- * Pattern: Sanitize + Compare with Reverse
+ * Pattern: Sanitize + Two Pointers
  *
- * Key insight: Leverage StringBuilder.reverse() as a one-liner palindrome check
- * after normalizing case and stripping non-alnum chars via regex, trading a
- * short auxiliary string for simplicity.
+ * Key insight: Normalize case and strip non-alphanumeric chars, then compare characters from both
+ * ends moving inward.
  *
- * Time Complexity: O(N) - Regex replace, toLowerCase, and reverse each scan the
- * string once
+ * Time Complexity: O(N) - Regex replace, toLowerCase, and the two-pointer scan each take linear
+ * time
  *
- * Space Complexity: O(N) - Three intermediate char buffers (lowercase, cleaned,
- * reversed)
+ * Space Complexity: O(N) - Intermediate sanitized string
  *
- * Edge Cases Handled: Empty/all-whitespace input, all punctuation, mixed-case
- * letters, digits mixed with letters, single-character string
+ * Edge Cases Handled: Empty/all-whitespace input, all punctuation, mixed-case letters, digits mixed
+ * with letters, single-character string
  */
 class ValidPalindrome {
     public boolean isPalindrome(String s) {

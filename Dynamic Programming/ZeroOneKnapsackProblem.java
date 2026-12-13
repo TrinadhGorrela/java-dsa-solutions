@@ -5,23 +5,20 @@
  *
  * Pattern: Dynamic Programming (2D 0-1 Knapsack)
  *
- * Key insight: dp[i][j] holds the best value from the first i items within
- * capacity j, and item i is either skipped (dp[i-1][j]) or taken (val[i-1] +
- * dp[i-1][j - wt[i-1]]); because the take-branch reads the PREVIOUS row, an
- * item can never be selected more than once.
+ * Key insight: dp[i][j] holds the best value from the first i items within capacity j, and item i
+ * is either skipped (dp[i-1][j]) or taken (val[i-1] + dp[i-1][j - wt[i-1]]); because the
+ * take-branch reads the PREVIOUS row, an item can never be selected more than once.
  *
- * Time Complexity: O(N * W) - The (N+1) x (W+1) table is filled once, with N =
- * val.length items and W = capacity
+ * Time Complexity: O(N * W) - The (N+1) x (W+1) table is filled once, with N = val.length items and
+ * W = capacity
  *
- * Space Complexity: O(N * W) - The full 2D table of item-count by capacity is
- * materialized
+ * Space Complexity: O(N * W) - The full 2D table of item-count by capacity is materialized
  *
- * Edge Cases Handled: capacity 0 (answer 0), items heavier than the capacity
- * (skipped via the wt > j branch), empty item array (the table collapses to a
- * single row and the answer is 0), each item usable at most once (guaranteed by
- * the previous-row transitions), an item whose weight exactly equals the
- * remaining capacity (taken in full), negative item values (never chosen, since
- * skipping is always an alternative).
+ * Edge Cases Handled: capacity 0 (answer 0), items heavier than the capacity (skipped via the wt >
+ * j branch), empty item array (the table collapses to a single row and the answer is 0), each item
+ * usable at most once (guaranteed by the previous-row transitions), an item whose weight exactly
+ * equals the remaining capacity (taken in full), negative item values (never chosen, since skipping
+ * is always an alternative).
  */
 class ZeroOneKnapsackProblem {
     public int knapsack(int w, int val[], int wt[]) {

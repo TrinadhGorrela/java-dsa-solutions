@@ -5,19 +5,19 @@
  *
  * Pattern: In-place Negation Marking
  *
- * Key insight: Use the array as its own hash set: for each value v, negate
- * nums[|v|-1] to mark that the number |v| has been seen; after the pass, any
- * unmarked (positive) index i indicates that i+1 is missing.
+ * Key insight: Use the array as its own hash set: for each value v, negate nums[|v|-1] to mark that
+ * the number |v| has been seen; after the pass, any unmarked (positive) index i indicates that i+1
+ * is missing.
  *
- * Time Complexity: O(N) - Two linear passes: one to mark by negation, one to
- * collect positive indices
+ * Time Complexity: O(N) - Two linear passes: one to mark by negation, one to collect positive
+ * indices
  *
- * Space Complexity: O(1) - All marking is done in-place on the input array;
- * only the output list uses extra space
+ * Space Complexity: O(1) - All marking is done in-place on the input array; only the output list
+ * uses extra space
  *
- * Edge Cases Handled: no missing numbers (all indices negated), duplicates
- * (absolute value ensures re-negation is skipped), already-negative values from
- * prior marks (Math.abs prevents double-negation)
+ * Edge Cases Handled: no missing numbers (all indices negated), duplicates (absolute value ensures
+ * re-negation is skipped), already-negative values from prior marks (Math.abs prevents
+ * double-negation)
  */
 class FindAllNumbersDisappearedInAnArray {
     public List<Integer> findDisappearedNumbers(int[] nums) {
@@ -32,8 +32,9 @@ class FindAllNumbersDisappearedInAnArray {
         }
 
         for (int i = 0; i < nums.length; i++) {
-            if (nums[i] > 0)
+            if (nums[i] > 0) {
                 missingNumbers.add(i + 1);
+            }
         }
 
         return missingNumbers;

@@ -5,22 +5,19 @@
  *
  * Pattern: Dynamic Programming (1D Bottom-Up)
  *
- * Key insight: Every prefix of length i decodes either by taking digit i alone
- * (valid 1-9, adding dp[i-1]) or by pairing it with digit i-1 as a two-digit
- * number (valid 10-26, adding dp[i-2]). Because a '0' can only be decoded as
- * the second digit of 10 or 20, the single-digit branch is skipped for zeros
- * while the pair branch still validates them.
+ * Key insight: Every prefix of length i decodes either by taking digit i alone (valid 1-9, adding
+ * dp[i-1]) or by pairing it with digit i-1 as a two-digit number (valid 10-26, adding dp[i-2]).
+ * Because a '0' can only be decoded as the second digit of 10 or 20, the single-digit branch is
+ * skipped for zeros while the pair branch still validates them.
  *
- * Time Complexity: O(N) - Single pass over the string with O(1) work per
- * position; the two-character substring parseInt is constant length.
+ * Time Complexity: O(N) - Single pass over the string with O(1) work per position; the
+ * two-character substring parseInt is constant length.
  *
- * Space Complexity: O(N) - The dp array stores one running count per prefix
- * length.
+ * Space Complexity: O(N) - The dp array stores one running count per prefix length.
  *
- * Edge Cases Handled: Leading zero returns 0; embedded zeros contribute only
- * through valid 10/20 pairs; two-digit values outside 10-26 are rejected;
- * single-character input is covered by the dp[1] base case; note an empty
- * string is NOT handled and would throw at s.charAt(0).
+ * Edge Cases Handled: Leading zero returns 0; embedded zeros contribute only through valid 10/20
+ * pairs; two-digit values outside 10-26 are rejected; single-character input is covered by the
+ * dp[1] base case; note an empty string is NOT handled and would throw at s.charAt(0).
  */
 class DecodeWays {
     public int numDecodings(String s) {

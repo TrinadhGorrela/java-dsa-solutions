@@ -5,21 +5,19 @@
  *
  * Pattern: Dynamic Programming (Top-Down Memoization)
  *
- * Key insight: Every element in a segment is replaced by that segment's
- * maximum, so a segment contributes length * max regardless of internal order;
- * trying all first-segment lengths 1..k while extending a running max covers
- * every split, and memoizing by start index ensures each suffix is solved once.
+ * Key insight: Every element in a segment is replaced by that segment's maximum, so a segment
+ * contributes length * max regardless of internal order; trying all first-segment lengths 1..k
+ * while extending a running max covers every split, and memoizing by start index ensures each
+ * suffix is solved once.
  *
- * Time Complexity: O(N * K) - Up to N start indices, each trying min(k, N -
- * start) segment lengths.
+ * Time Complexity: O(N * K) - Up to N start indices, each trying min(k, N - start) segment lengths.
  *
- * Space Complexity: O(N) - The dp memo array holds N entries and the recursion
- * stack can reach depth N.
+ * Space Complexity: O(N) - The dp memo array holds N entries and the recursion stack can reach
+ * depth N.
  *
- * Edge Cases Handled: empty array (base case returns 0), single element, k
- * larger than the array (Math.min clamps the segment end), all-equal or
- * already-optimal input; only safe for non-negative values, and recursion depth
- * can reach N.
+ * Edge Cases Handled: empty array (base case returns 0), single element, k larger than the array
+ * (Math.min clamps the segment end), all-equal or already-optimal input; only safe for non-negative
+ * values, and recursion depth can reach N.
  */
 class PartitionArrayForMaximumSum {
     public int maxSumAfterPartitioning(int[] arr, int k) {

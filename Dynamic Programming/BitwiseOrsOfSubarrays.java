@@ -5,25 +5,21 @@
  *
  * Pattern: Dynamic Programming over Subarrays with Bitwise OR (Value-Set DP)
  *
- * Key insight: Because a bit, once set in OR, never clears and there are at
- * most 32 bits total, the set of distinct OR-values of all subarrays ending at
- * index i has size <= 32. By keeping a set of OR values from subarrays ending
- * at i-1 and generating curr = {arr[i]} union {x | arr[i] | x}, we can
- * accumulate all distinct OR values across all subarrays in O(NB) total.
+ * Key insight: Because a bit, once set in OR, never clears and there are at most 32 bits total, the
+ * set of distinct OR-values of all subarrays ending at index i has size <= 32. By keeping a set of
+ * OR values from subarrays ending at i-1 and generating curr = {arr[i]} union {x | arr[i] | x}, we
+ * can accumulate all distinct OR values across all subarrays in O(NB) total.
  *
- * Time Complexity: O(NB) - For each of the N elements we do bitwise OR and
- * HashSet insertions over at most B distinct OR values per index, where B <=
- * 32.
+ * Time Complexity: O(NB) - For each of the N elements we do bitwise OR and HashSet insertions over
+ * at most B distinct OR values per index, where B <= 32.
  *
- * Space Complexity: O(NB) - Uses HashSets (prev, curr, total) to store distinct
- * OR values; the total number of distinct OR entries across all subarrays is at
- * most N*32 in the worst case.
+ * Space Complexity: O(NB) - Uses HashSets (prev, curr, total) to store distinct OR values; the
+ * total number of distinct OR entries across all subarrays is at most N*32 in the worst case.
  *
- * Edge Cases Handled: single element arrays; arrays with all identical values
- * (OR remains constant); duplicate OR values produced by different subarrays
- * (deduplicated via HashSets). No explicit null/empty checks (assumes valid
- * array per constraints); negative integers are not specially handled (relies
- * on Java int bitwise OR behavior).
+ * Edge Cases Handled: single element arrays; arrays with all identical values (OR remains
+ * constant); duplicate OR values produced by different subarrays (deduplicated via HashSets). No
+ * explicit null/empty checks (assumes valid array per constraints); negative integers are not
+ * specially handled (relies on Java int bitwise OR behavior).
  */
 class BitwiseOrsOfSubarrays {
     public int subarrayBitwiseORs(int[] arr) {

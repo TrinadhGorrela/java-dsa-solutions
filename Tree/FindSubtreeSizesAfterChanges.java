@@ -1,27 +1,24 @@
 /**
  * 3331. Find Subtree Sizes After Changes
- * Difficulty: Medium | Tags: Array, Hash Table, String, Tree, Depth-First
- * Search
+ * Difficulty: Medium | Tags: Array, Hash Table, String, Tree, Depth-First Search
  * https://leetcode.com/problems/find-subtree-sizes-after-changes/
  *
  * Pattern: Tree DFS (Ancestor Rewiring Pass + Subtree-Size Pass)
  *
- * Key insight: Only the nearest ancestor sharing a node's character can change
- * its parent, so a DFS remembers the last-seen node per letter and restores the
- * previous owner on exit. That rewires the tree in place, after which a second
- * post-order DFS sums subtree sizes bottom-up.
+ * Key insight: Only the nearest ancestor sharing a node's character can change its parent, so a DFS
+ * remembers the last-seen node per letter and restores the previous owner on exit. That rewires the
+ * tree in place, after which a second post-order DFS sums subtree sizes bottom-up.
  *
- * Time Complexity: O(N) - Each DFS visits every node and edge once with O(1)
- * letter-table lookups; N is the node count.
+ * Time Complexity: O(N) - Each DFS visits every node and edge once with O(1) letter-table lookups;
+ * N is the node count.
  *
- * Space Complexity: O(N) - Two adjacency lists, the cloned parent array, the
- * answer array, and the recursion stack on a skewed tree all scale with N.
+ * Space Complexity: O(N) - Two adjacency lists, the cloned parent array, the answer array, and the
+ * recursion stack on a skewed tree all scale with N.
  *
- * Edge Cases Handled: single-node tree (no rewiring, size 1); root with no
- * matching ancestor; repeated labels on one root-to-leaf path (rewire to
- * nearest ancestor); the same label in different branches (backtracking
- * restores the correct ancestor); all labels distinct (tree unchanged); nearest
- * same-label ancestor is the direct parent. Input is assumed to be a valid
+ * Edge Cases Handled: single-node tree (no rewiring, size 1); root with no matching ancestor;
+ * repeated labels on one root-to-leaf path (rewire to nearest ancestor); the same label in
+ * different branches (backtracking restores the correct ancestor); all labels distinct (tree
+ * unchanged); nearest same-label ancestor is the direct parent. Input is assumed to be a valid
  * rooted tree with lowercase 'a'-'z' labels.
  */
 class FindSubtreeSizesAfterChanges {

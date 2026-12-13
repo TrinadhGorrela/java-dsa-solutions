@@ -5,21 +5,17 @@
  *
  * Pattern: Hash Table (Value-to-Index Mapping) + Simulation
  *
- * Key insight: Store each value's current index in a HashMap, so every replace
- * operation is O(1); because values are unique, updating nums at the mapped
- * index and moving the value's entry to its new value keeps the map consistent
- * in a single pass.
+ * Key insight: Store each value's current index in a HashMap, so every replace operation is O(1);
+ * because values are unique, updating nums at the mapped index and moving the value's entry to its
+ * new value keeps the map consistent in a single pass.
  *
- * Time Complexity: O(N + M) - One pass to index N numbers, then O(1) per each
- * of the M operations
+ * Time Complexity: O(N + M) - One pass to index N numbers, then O(1) per each of the M operations
  *
- * Space Complexity: O(N) - The HashMap stores one value-to-index entry for each
- * input element
+ * Space Complexity: O(N) - The HashMap stores one value-to-index entry for each input element
  *
- * Edge Cases Handled: single element, zero operations (returns input
- * unchanged), and repeated values never collide since inputs are unique; only
- * safe for valid operations where the replaced value exists, otherwise map.get
- * returns null and indexing would throw
+ * Edge Cases Handled: single element, zero operations (returns input unchanged), and repeated
+ * values never collide since inputs are unique; only safe for valid operations where the replaced
+ * value exists, otherwise map.get returns null and indexing would throw
  */
 class ReplaceElementsInAnArray {
     public int[] arrayChange(int[] nums, int[][] operations) {

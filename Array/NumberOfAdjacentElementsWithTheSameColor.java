@@ -1,27 +1,23 @@
 /**
  * 2672. Number of Adjacent Elements With the Same Color
  * Difficulty: Medium | Tags: Array
- * https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color
- * /
+ * https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color/
  *
  * Pattern: Incremental Counting (Adjacency Maintenance)
  *
- * Key insight: Track only the running number of equal adjacent color pairs and
- * update it locally on each recolor; because a position only touches its two
- * neighbors, removing the old color's contributions before adding the new
- * color's keeps the count correct in O(1) per query.
+ * Key insight: Track only the running number of equal adjacent color pairs and update it locally on
+ * each recolor; because a position only touches its two neighbors, removing the old color's
+ * contributions before adding the new color's keeps the count correct in O(1) per query.
  *
- * Time Complexity: O(N + Q) - Initializes an N-length color array once, then
- * each of the Q queries updates at most two neighbors in constant time.
+ * Time Complexity: O(N + Q) - Initializes an N-length color array once, then each of the Q queries
+ * updates at most two neighbors in constant time.
  *
- * Space Complexity: O(N) - Stores the color of all N positions plus a Q-length
- * result array.
+ * Space Complexity: O(N) - Stores the color of all N positions plus a Q-length result array.
  *
- * Edge Cases Handled: positions at the boundaries 0 and n - 1 (neighbor checks
- * guarded by in > 0 and in < n - 1), n = 1 where no neighbors exist, recoloring
- * a position with its existing color (old pairs removed then re-added),
- * initially uncolored positions (0 sentinel), and empty or single-element query
- * lists.
+ * Edge Cases Handled: positions at the boundaries 0 and n - 1 (neighbor checks guarded by in > 0
+ * and in < n - 1), n = 1 where no neighbors exist, recoloring a position with its existing color
+ * (old pairs removed then re-added), initially uncolored positions (0 sentinel), and empty or
+ * single-element query lists.
  */
 class NumberOfAdjacentElementsWithTheSameColor {
     public int[] colorTheArray(int n, int[][] queries) {

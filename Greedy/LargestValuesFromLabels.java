@@ -5,23 +5,20 @@
  *
  * Pattern: Greedy + Max-Heap (Priority Queue with Per-Label Counting)
  *
- * Key insight: Scanning items in descending value is optimal because swapping a
- * higher-value admissible item into any chosen set can only increase the total,
- * so the first numWanted items respecting each label's useLimit form the best
- * selection. The heap maintains that best-first order while the map enforces
- * the per-label cap.
+ * Key insight: Scanning items in descending value is optimal because swapping a higher-value
+ * admissible item into any chosen set can only increase the total, so the first numWanted items
+ * respecting each label's useLimit form the best selection. The heap maintains that best-first
+ * order while the map enforces the per-label cap.
  *
- * Time Complexity: O(N log N) - Each of the N items is inserted into and
- * removed from the binary heap once (log N per operation); hash-map lookups are
- * O(1) on average.
+ * Time Complexity: O(N log N) - Each of the N items is inserted into and removed from the binary
+ * heap once (log N per operation); hash-map lookups are O(1) on average.
  *
- * Space Complexity: O(N) - The heap holds N [value, label] pairs and the
- * label-count map can hold up to N distinct labels.
+ * Space Complexity: O(N) - The heap holds N [value, label] pairs and the label-count map can hold
+ * up to N distinct labels.
  *
- * Edge Cases Handled: Empty arrays, numWanted = 0 or useLimit = 0 (returns 0),
- * more candidates than numWanted (early stop), one label shared by every item
- * (cap enforced), repeated values (tie order is harmless), and fewer admissible
- * items than numWanted.
+ * Edge Cases Handled: Empty arrays, numWanted = 0 or useLimit = 0 (returns 0), more candidates than
+ * numWanted (early stop), one label shared by every item (cap enforced), repeated values (tie order
+ * is harmless), and fewer admissible items than numWanted.
  */
 class LargestValuesFromLabels {
     public int largestValsFromLabels(int[] values, int[] labels, int numWanted, int useLimit) {

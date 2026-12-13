@@ -5,21 +5,18 @@
  *
  * Pattern: Stack (Adjacent Matching Simulation)
  *
- * Key insight: A stack models cancellable neighbors: scan left to right and pop
- * when the current char is alphabet-adjacent to the top (difference of 1, or 25
- * for 'a'-'z' wrap). Because each character is pushed and popped at most once,
- * this greedy local cancellation produces the final reduced string in linear
- * time.
+ * Key insight: A stack models cancellable neighbors: scan left to right and pop when the current
+ * char is alphabet-adjacent to the top (difference of 1, or 25 for 'a'-'z' wrap). Because each
+ * character is pushed and popped at most once, this greedy local cancellation produces the final
+ * reduced string in linear time.
  *
- * Time Complexity: O(N) - Each character is pushed and popped from the stack at
- * most once.
+ * Time Complexity: O(N) - Each character is pushed and popped from the stack at most once.
  *
- * Space Complexity: O(N) - Stack and output builder can hold up to all
- * characters in the worst case.
+ * Space Complexity: O(N) - Stack and output builder can hold up to all characters in the worst
+ * case.
  *
- * Edge Cases Handled: Single-character input, wrap-around adjacency ('a' and
- * 'z'), full cancellation to empty string, no-removal case; assumes non-empty
- * input (accesses charAt(0))
+ * Edge Cases Handled: Single-character input, wrap-around adjacency ('a' and 'z'), full
+ * cancellation to empty string, no-removal case; assumes non-empty input (accesses charAt(0))
  */
 class ResultingStringAfterAdjacentRemovals {
     public String resultingString(String s) {

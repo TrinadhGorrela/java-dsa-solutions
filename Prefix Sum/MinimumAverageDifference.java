@@ -5,21 +5,19 @@
  *
  * Pattern: Prefix Sum (Prefix Array + Total-Sum Partition Scan)
  *
- * Key insight: Precomputing prefix sums and the total sum makes each split's
- * left/right average computable in O(1), so one linear scan suffices to find
- * the minimum absolute difference; using strict '>' on updates preserves the
- * smallest index when differences tie.
+ * Key insight: Precomputing prefix sums and the total sum makes each split's left/right average
+ * computable in O(1), so one linear scan suffices to find the minimum absolute difference; using
+ * strict '>' on updates preserves the smallest index when differences tie.
  *
- * Time Complexity: O(N) - One pass builds prefix sums and a second pass
- * evaluates every split index.
+ * Time Complexity: O(N) - One pass builds prefix sums and a second pass evaluates every split
+ * index.
  *
- * Space Complexity: O(N) - Stores a prefix sum array of length n + 1 alongside
- * constant extra variables.
+ * Space Complexity: O(N) - Stores a prefix sum array of length n + 1 alongside constant extra
+ * variables.
  *
- * Edge Cases Handled: single element (no right partition), last index (right
- * average treated as 0), tie in minimum difference (keeps earliest index),
- * large cumulative sums (uses long to prevent integer overflow), all-zero
- * values.
+ * Edge Cases Handled: single element (no right partition), last index (right average treated as 0),
+ * tie in minimum difference (keeps earliest index), large cumulative sums (uses long to prevent
+ * integer overflow), all-zero values.
  */
 class MinimumAverageDifference {
     public int minimumAverageDifference(int[] nums) {

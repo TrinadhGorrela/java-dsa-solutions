@@ -3,24 +3,20 @@
  * Difficulty: Hard | Tags: Array, Dynamic Programming
  * https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/
  *
- * Pattern: Space-Optimized Bottom-Up DP (State Machine: Hold/Not-Hold x k
- * Transaction Caps)
+ * Pattern: Space-Optimized Bottom-Up DP (State Machine: Hold/Not-Hold x k Transaction Caps)
  *
- * Key insight: Generalizes Stock II by making the transaction dimension a
- * k-sized array - each sell decrements the cap index, so the DP naturally
- * enforces "at most k transactions" while only the next day's row is ever
- * needed.
+ * Key insight: Generalizes Stock II by making the transaction dimension a k-sized array - each sell
+ * decrements the cap index, so the DP naturally enforces "at most k transactions" while only the
+ * next day's row is ever needed.
  *
- * Time Complexity: O(N * k) - Backward pass over N days with a 2 x (k+1) state
- * table updated per day
+ * Time Complexity: O(N * k) - Backward pass over N days with a 2 x (k+1) state table updated per
+ * day
  *
- * Space Complexity: O(k) - Only the ahead row of size 2 x (k+1) is kept between
- * iterations
+ * Space Complexity: O(k) - Only the ahead row of size 2 x (k+1) is kept between iterations
  *
- * Edge Cases Handled: k = 0 (returns 0, cap loop never executes), empty or
- * single-day prices (loop skipped, returns 0), flat/declining prices (profit
- * stays 0), large k larger than N/2 (still correct, just not special-cased into
- * the O(N) greedy path)
+ * Edge Cases Handled: k = 0 (returns 0, cap loop never executes), empty or single-day prices (loop
+ * skipped, returns 0), flat/declining prices (profit stays 0), large k larger than N/2 (still
+ * correct, just not special-cased into the O(N) greedy path)
  */
 class BestTimeToBuyAndSellStockIV {
     public int maxProfit(int k, int[] prices) {

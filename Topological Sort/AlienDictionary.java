@@ -1,30 +1,27 @@
 /**
  * 269. Alien Dictionary
- * Difficulty: Hard | Tags: Array, String, Depth-First Search, Breadth-First
- * Search, Graph Theory, Topological Sort, Directed Acyclic Graph
+ * Difficulty: Hard | Tags: Array, String, Depth-First Search, Breadth-First Search, Graph Theory,
+ * Topological Sort, Directed Acyclic Graph
  * https://leetcode.com/problems/alien-dictionary/
  *
  * Pattern: Topological Sort (DFS with Cycle Detection)
  *
- * Key insight: The alien alphabet is a topological ordering of a character
- * graph built by comparing adjacent words: the first differing character gives
- * a directed edge (earlier -> later). A DFS post-order pushes a node only after
- * all its successors are processed, so reversing the stack yields a valid
- * order, and a back edge found during the same recursion reveals a
- * contradictory (cyclic) ordering.
+ * Key insight: The alien alphabet is a topological ordering of a character graph built by comparing
+ * adjacent words: the first differing character gives a directed edge (earlier -> later). A DFS
+ * post-order pushes a node only after all its successors are processed, so reversing the stack
+ * yields a valid order, and a back edge found during the same recursion reveals a contradictory
+ * (cyclic) ordering.
  *
- * Time Complexity: O(C + V + E) - O(C) scans every character across all words
- * to build edges (C = total input length), plus O(V + E) for the DFS over at
- * most V <= 26 characters and E edges.
+ * Time Complexity: O(C + V + E) - O(C) scans every character across all words to build edges (C =
+ * total input length), plus O(V + E) for the DFS over at most V <= 26 characters and E edges.
  *
- * Space Complexity: O(V + E) - Adjacency list, visited/recursion-path arrays,
- * and the output stack all scale with the character graph (V <= 26).
+ * Space Complexity: O(V + E) - Adjacency list, visited/recursion-path arrays, and the output stack
+ * all scale with the character graph (V <= 26).
  *
- * Edge Cases Handled: invalid prefix ordering (a longer word placed before its
- * own prefix returns ""), cyclic/contradictory constraints (returns ""),
- * single-word input, equal adjacent words, disconnected graphs and isolated
- * characters, duplicate letters handled via a set; assumes lowercase 'a'-'z'
- * only.
+ * Edge Cases Handled: invalid prefix ordering (a longer word placed before its own prefix returns
+ * ""), cyclic/contradictory constraints (returns ""), single-word input, equal adjacent words,
+ * disconnected graphs and isolated characters, duplicate letters handled via a set; assumes
+ * lowercase 'a'-'z' only.
  */
 class AlienDictionary {
     public String alienOrder(String[] words) {

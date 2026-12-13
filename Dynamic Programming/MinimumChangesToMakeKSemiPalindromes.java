@@ -3,25 +3,21 @@
  * Difficulty: Hard | Tags: Two Pointers, String, Dynamic Programming
  * https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/
  *
- * Pattern: Memoized DP (Optimal Partitioning) + Two Pointers (Periodic
- * Matching)
+ * Pattern: Memoized DP (Optimal Partitioning) + Two Pointers (Periodic Matching)
  *
- * Key insight: A semi-palindrome has period d dividing its length, so its
- * minimum edit cost depends only on the endpoints and can be precomputed by
- * trying each divisor. The remaining task is optimal partitioning into K parts
- * of length at least 2 using those precomputed costs.
+ * Key insight: A semi-palindrome has period d dividing its length, so its minimum edit cost depends
+ * only on the endpoints and can be precomputed by trying each divisor. The remaining task is
+ * optimal partitioning into K parts of length at least 2 using those precomputed costs.
  *
- * Time Complexity: O(N^3 log N) - O(N^2) substrings each scan O(length) periods
- * with O(length) matching work (sum of length x divisors is O(N^2 log N));
- * memoized splitting adds O(N^2 * K), K <= N/2.
+ * Time Complexity: O(N^3 log N) - O(N^2) substrings each scan O(length) periods with O(length)
+ * matching work (sum of length x divisors is O(N^2 log N)); memoized splitting adds O(N^2 * K), K
+ * <= N/2.
  *
- * Space Complexity: O(N^2) - Stores the N x N cost table and an N x (K+1) memo
- * table.
+ * Space Complexity: O(N^2) - Stores the N x N cost table and an N x (K+1) memo table.
  *
- * Edge Cases Handled: K = 1 (cost of the whole string), minimum-length parts
- * when N = 2K, already-semi-palindromic and repeated-character strings; assumes
- * N >= 2K and non-null input, and single-character parts are never evaluated
- * (would yield the MAX_VALUE sentinel).
+ * Edge Cases Handled: K = 1 (cost of the whole string), minimum-length parts when N = 2K,
+ * already-semi-palindromic and repeated-character strings; assumes N >= 2K and non-null input, and
+ * single-character parts are never evaluated (would yield the MAX_VALUE sentinel).
  */
 class MinimumChangesToMakeKSemiPalindromes {
     public int minimumChanges(String s, int k) {

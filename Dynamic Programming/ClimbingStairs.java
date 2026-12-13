@@ -5,9 +5,8 @@
  *
  * Pattern: Bottom-up 1D DP, Fibonacci recurrence
  *
- * Key insight: ways[i] = ways[i-1] + ways[i-2] because from step i you could
- * have arrived via a 1-step or 2-step jump, making this exactly the Fibonacci
- * sequence shifted by one.
+ * Key insight: ways[i] = ways[i-1] + ways[i-2] because from step i you could have arrived via a
+ * 1-step or 2-step jump, making this exactly the Fibonacci sequence shifted by one.
  *
  * Time Complexity: O(n) - Single loop from 3 to n
  *
@@ -17,8 +16,9 @@
  */
 class ClimbingStairs {
     public int climbStairs(int n) {
-        if (n <= 1)
+        if (n <= 1) {
             return 1;
+        }
 
         int[] dp = new int[n + 1];
         dp[1] = 1;

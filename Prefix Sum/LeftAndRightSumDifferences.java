@@ -5,19 +5,17 @@
  *
  * Pattern: Bidirectional Prefix Sum
  *
- * Key insight: Compute the left prefix sum and right suffix sum simultaneously
- * in one pass (left fills forward, right fills backward using mirrored
- * indices), then take the absolute difference per index.
+ * Key insight: Compute the left prefix sum and right suffix sum simultaneously in one pass (left
+ * fills forward, right fills backward using mirrored indices), then take the absolute difference
+ * per index.
  *
- * Time Complexity: O(N) - One pass to build both sum arrays, one pass to
- * compute absolute differences
+ * Time Complexity: O(N) - One pass to build both sum arrays, one pass to compute absolute
+ * differences
  *
- * Space Complexity: O(N) - Three auxiliary arrays: leftSum, rightSum, and
- * result, each of length N
+ * Space Complexity: O(N) - Three auxiliary arrays: leftSum, rightSum, and result, each of length N
  *
- * Edge Cases Handled: single element (both sums are 0, result 0), leftmost
- * index (empty left sum), rightmost index (empty right sum), negative values
- * handled by manual absolute difference
+ * Edge Cases Handled: single element (both sums are 0, result 0), leftmost index (empty left sum),
+ * rightmost index (empty right sum), negative values handled by manual absolute difference
  */
 class LeftAndRightSumDifferences {
     public int[] leftRightDifference(int[] nums) {
@@ -35,10 +33,11 @@ class LeftAndRightSumDifferences {
         }
 
         for (int i = 0; i <= n; i++) {
-            if (rightSum[i] - leftSum[i] > 0)
+            if (rightSum[i] - leftSum[i] > 0) {
                 res[i] = rightSum[i] - leftSum[i];
-            else
+            } else {
                 res[i] = leftSum[i] - rightSum[i];
+            }
         }
         
         return res;

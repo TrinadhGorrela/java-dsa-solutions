@@ -1,29 +1,25 @@
 /**
  * 1606. Find Servers That Handled Most Number of Requests
- * Difficulty: Hard | Tags: Array, Heap (Priority Queue), Simulation, Ordered
- * Set
- * https://leetcode.com/problems/find-servers-that-handled-most-number-of-reques
- * ts/
+ * Difficulty: Hard | Tags: Array, Heap (Priority Queue), Simulation, Ordered Set
+ * https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/
  *
  * Pattern: Greedy Assignment + Min-Heap (Release Times) + Ordered Set (TreeSet)
  *
- * Key insight: A TreeSet of free servers lets `ceiling(i % k)` pick the
- * smallest eligible server in O(log K), wrapping to `first()` when none
- * qualifies, while a min-heap keyed by finish time releases servers exactly
- * when they become free. Because every request touches each structure at most
- * once, the simulation stays near-linear in the number of requests.
+ * Key insight: A TreeSet of free servers lets `ceiling(i % k)` pick the smallest eligible server in
+ * O(log K), wrapping to `first()` when none qualifies, while a min-heap keyed by finish time
+ * releases servers exactly when they become free. Because every request touches each structure at
+ * most once, the simulation stays near-linear in the number of requests.
  *
- * Time Complexity: O(N log K) - Each of the N requests performs a constant
- * number of O(log K) TreeSet and priority-queue operations, where K is the
- * server count.
+ * Time Complexity: O(N log K) - Each of the N requests performs a constant number of O(log K)
+ * TreeSet and priority-queue operations, where K is the server count.
  *
- * Space Complexity: O(K) - The free-server set, busy heap, and per-server
- * counter each hold at most K entries.
+ * Space Complexity: O(K) - The free-server set, busy heap, and per-server counter each hold at most
+ * K entries.
  *
- * Edge Cases Handled: all servers busy (request skipped via `continue`), no
- * eligible server at or after `i % k` (wrap to `available.first()`), server
- * finishing exactly at the next arrival (`<=` comparison), single server (K =
- * 1), and ties for the maximum count (all such indices are returned).
+ * Edge Cases Handled: all servers busy (request skipped via `continue`), no eligible server at or
+ * after `i % k` (wrap to `available.first()`), server finishing exactly at the next arrival (`<=`
+ * comparison), single server (K = 1), and ties for the maximum count (all such indices are
+ * returned).
  */
 class FindServersThatHandledMostNumberOfRequests {
     public List<Integer> busiestServers(int k, int[] arrival, int[] load) {

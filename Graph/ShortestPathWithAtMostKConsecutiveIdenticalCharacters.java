@@ -1,30 +1,25 @@
 /**
  * 3970. Shortest Path With At Most K Consecutive Identical Characters
- * Difficulty: Medium | Tags: String, Graph Theory, Heap (Priority Queue),
- * Shortest Path
- * https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identi
- * cal-characters/
+ * Difficulty: Medium | Tags: String, Graph Theory, Heap (Priority Queue), Shortest Path
+ * https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/
  *
- * Pattern: Dijkstra's Algorithm + State Augmentation (Node + Consecutive-Label
- * Run Length)
+ * Pattern: Dijkstra's Algorithm + State Augmentation (Node + Consecutive-Label Run Length)
  *
- * Key insight: Distance-to-node alone is insufficient here, because a longer
- * current run of identical labels may be unusable later; tracking (node,
- * current consecutive identical count) as the state restores optimal
- * substructure. Dijkstra then pops states in increasing distance, so the first
- * state reaching node n-1 is the global shortest path.
+ * Key insight: Distance-to-node alone is insufficient here, because a longer current run of
+ * identical labels may be unusable later; tracking (node, current consecutive identical count) as
+ * the state restores optimal substructure. Dijkstra then pops states in increasing distance, so the
+ * first state reaching node n-1 is the global shortest path.
  *
- * Time Complexity: O(E * K log(V * K)) - Each edge is relaxed for each of the K
- * run-length states, with priority-queue operations over V*K states.
+ * Time Complexity: O(E * K log(V * K)) - Each edge is relaxed for each of the K run-length states,
+ * with priority-queue operations over V*K states.
  *
- * Space Complexity: O(V * K + E) - The distance table holds V*(K+1) entries and
- * the adjacency list stores E directed edges.
+ * Space Complexity: O(V * K + E) - The distance table holds V*(K+1) entries and the adjacency list
+ * stores E directed edges.
  *
- * Edge Cases Handled: unreachable target (returns -1), single-node graph
- * (returns 0 from the start state), runs longer than K are pruned, non-matching
- * labels reset the run to 1; k < 1 is not safe because dis[u][1] and the
- * initial count assume at least one allowed consecutive character, and edges
- * are treated as directed since only u -> v is added.
+ * Edge Cases Handled: unreachable target (returns -1), single-node graph (returns 0 from the start
+ * state), runs longer than K are pruned, non-matching labels reset the run to 1; k < 1 is not safe
+ * because dis[u][1] and the initial count assume at least one allowed consecutive character, and
+ * edges are treated as directed since only u -> v is added.
  */
 class ShortestPathWithAtMostKConsecutiveIdenticalCharacters {
     public int shortestPath(int n, int[][] edges, String labels, int k) {

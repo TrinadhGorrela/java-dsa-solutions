@@ -5,22 +5,20 @@
  *
  * Pattern: Bit Manipulation (Bitwise AND of Misplaced Elements)
  *
- * Key insight: A bit can be set in k only if every element that must move has
- * that bit set, since all swapped values must satisfy a & b == k. Therefore the
- * maximum feasible k is the bitwise AND of all values not already at their
- * correct index; any larger mask would require a bit that some misplaced value
- * lacks.
+ * Key insight: A bit can be set in k only if every element that must move has that bit set, since
+ * all swapped values must satisfy a & b == k. Therefore the maximum feasible k is the bitwise AND
+ * of all values not already at their correct index; any larger mask would require a bit that some
+ * misplaced value lacks.
  *
- * Time Complexity: O(N) - Single pass over the permutation, doing one bitwise
- * AND per misplaced element
+ * Time Complexity: O(N) - Single pass over the permutation, doing one bitwise AND per misplaced
+ * element
  *
  * Space Complexity: O(1) - Only a single accumulator variable is used
  *
- * Edge Cases Handled: already-sorted permutation (no misplaced elements, -1
- * sentinel maps to 0), single element (sorted, returns 0), misplaced value 0
- * (AND with 0 correctly yields k = 0), all values reversed/producing no common
- * bits (returns 0); relies on the guaranteed valid permutation and non-null
- * input
+ * Edge Cases Handled: already-sorted permutation (no misplaced elements, -1 sentinel maps to 0),
+ * single element (sorted, returns 0), misplaced value 0 (AND with 0 correctly yields k = 0), all
+ * values reversed/producing no common bits (returns 0); relies on the guaranteed valid permutation
+ * and non-null input
  */
 class MaximumKToSortAPermutation {
     public int sortPermutation(int[] nums) {

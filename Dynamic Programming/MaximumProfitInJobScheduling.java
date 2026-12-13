@@ -3,24 +3,21 @@
  * Difficulty: Hard | Tags: Array, Binary Search, Dynamic Programming, Sorting
  * https://leetcode.com/problems/maximum-profit-in-job-scheduling/
  *
- * Pattern: Weighted Interval Scheduling (Sort by End Time + TreeMap DP with
- * Binary Search)
+ * Pattern: Weighted Interval Scheduling (Sort by End Time + TreeMap DP with Binary Search)
  *
- * Key insight: After sorting jobs by end time, dp maps endTime to the best
- * profit achievable using jobs finishing at or before that time; taking a job
- * chains onto the best entry whose key is at or before its start, which
- * floorEntry answers in O(log N) because the TreeMap keeps its keys sorted.
+ * Key insight: After sorting jobs by end time, dp maps endTime to the best profit achievable using
+ * jobs finishing at or before that time; taking a job chains onto the best entry whose key is at or
+ * before its start, which floorEntry answers in O(log N) because the TreeMap keeps its keys sorted.
  *
- * Time Complexity: O(N log N) - Sorting dominates, and each of the N jobs
- * performs O(log N) TreeMap floor/put operations.
+ * Time Complexity: O(N log N) - Sorting dominates, and each of the N jobs performs O(log N) TreeMap
+ * floor/put operations.
  *
- * Space Complexity: O(N) - The jobs array and the TreeMap each scale linearly
- * with the number of jobs.
+ * Space Complexity: O(N) - The jobs array and the TreeMap each scale linearly with the number of
+ * jobs.
  *
- * Edge Cases Handled: Empty input (the sentinel entry (0,0) makes lastEntry()
- * return 0), a job starting at time 0 (the (0,0) sentinel anchors its floor
- * query), and jobs sharing an end time (the put-overwrite keeps the maximum of
- * the competing values).
+ * Edge Cases Handled: Empty input (the sentinel entry (0,0) makes lastEntry() return 0), a job
+ * starting at time 0 (the (0,0) sentinel anchors its floor query), and jobs sharing an end time
+ * (the put-overwrite keeps the maximum of the competing values).
  */
 class MaximumProfitInJobScheduling {
     public int jobScheduling(int[] startTime, int[] endTime, int[] profit) {

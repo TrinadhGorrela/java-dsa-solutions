@@ -5,19 +5,18 @@
  *
  * Pattern: Dynamic Programming (Bottom-Up Interval DP)
  *
- * Key insight: The last multiplication of a chain split at k costs the product
- * of the two resulting dimensions plus the already-optimal costs of the left
- * and right subchains. Filling shorter intervals first makes every split
- * available in O(1), so overlapping subproblems are solved once.
+ * Key insight: The last multiplication of a chain split at k costs the product of the two resulting
+ * dimensions plus the already-optimal costs of the left and right subchains. Filling shorter
+ * intervals first makes every split available in O(1), so overlapping subproblems are solved once.
  *
- * Time Complexity: O(N^3) - N = number of matrices; three nested loops
- * enumerate every interval [i, j] and every split point k.
+ * Time Complexity: O(N^3) - N = number of matrices; three nested loops enumerate every interval [i,
+ * j] and every split point k.
  *
  * Space Complexity: O(N^2) - One entry per interval in the N x N dp table.
  *
- * Edge Cases Handled: Single matrix (returns 0 multiplications); empty/null
- * input and a single dimension are not handled (array access throws); products
- * must fit in int or the step count overflows.
+ * Edge Cases Handled: Single matrix (returns 0 multiplications); empty/null input and a single
+ * dimension are not handled (array access throws); products must fit in int or the step count
+ * overflows.
  */
 class MatrixChainMultiplication {
     static int matrixMultiplication(int arr[]) {

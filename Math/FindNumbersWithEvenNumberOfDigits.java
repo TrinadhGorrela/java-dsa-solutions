@@ -5,19 +5,16 @@
  *
  * Pattern: Per-Element Digit Counting
  *
- * Key insight: Integer digit count equals floor(log10(n))+1; computed by
- * repeated division by 10, then checked for evenness — no string conversion
- * needed.
+ * Key insight: Integer digit count equals floor(log10(n))+1; computed by repeated division by 10,
+ * then checked for evenness — no string conversion needed.
  *
- * Time Complexity: O(N * D) - N elements, each requiring D = O(log10(M))
- * divisions where M is the max value
+ * Time Complexity: O(N * D) - N elements, each requiring D = O(log10(M)) divisions where M is the
+ * max value
  *
- * Space Complexity: O(1) - Counter and digit-count helper use only scalar
- * variables
+ * Space Complexity: O(1) - Counter and digit-count helper use only scalar variables
  *
- * Edge Cases Handled: single-digit numbers (1 digit, odd — excluded), value 0
- * (0 divisions, digit count 0, even — included), max value 10^5 (5 digits, odd
- * — excluded)
+ * Edge Cases Handled: single-digit numbers (1 digit, odd — excluded), value 0 (0 divisions, digit
+ * count 0, even — included), max value 10^5 (5 digits, odd — excluded)
  */
 class FindNumbersWithEvenNumberOfDigits {
     public int findNumbers(int[] nums) {

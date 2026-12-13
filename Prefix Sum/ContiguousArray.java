@@ -5,20 +5,18 @@
  *
  * Pattern: Prefix Sum + Hash Map (First Occurrence)
  *
- * Key insight: Treat 0 as -1 and 1 as +1, so a subarray has equal counts
- * exactly when its prefix sum repeats. Recording only the earliest index for
- * each prefix sum maximizes the distance to a later repeat, which is the
- * longest balanced subarray.
+ * Key insight: Treat 0 as -1 and 1 as +1, so a subarray has equal counts exactly when its prefix
+ * sum repeats. Recording only the earliest index for each prefix sum maximizes the distance to a
+ * later repeat, which is the longest balanced subarray.
  *
- * Time Complexity: O(N) - Two linear passes with O(1) average-cost hash map
- * operations.
+ * Time Complexity: O(N) - Two linear passes with O(1) average-cost hash map operations.
  *
- * Space Complexity: O(N) - The prefix array and hash map grow with the number
- * of distinct prefix sums.
+ * Space Complexity: O(N) - The prefix array and hash map grow with the number of distinct prefix
+ * sums.
  *
- * Edge Cases Handled: empty array (returns 0), all-zero or all-one input
- * (returns 0), no balanced subarray (returns 0), balanced prefix starting at
- * index 0 (seeded map entry 0 -> 0); null input is NOT handled
+ * Edge Cases Handled: empty array (returns 0), all-zero or all-one input (returns 0), no balanced
+ * subarray (returns 0), balanced prefix starting at index 0 (seeded map entry 0 -> 0); null input
+ * is NOT handled
  */
 class ContiguousArray {
     public int findMaxLength(int[] nums) {

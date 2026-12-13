@@ -1,25 +1,22 @@
 /**
  * 718. Maximum Length of Repeated Subarray
- * Difficulty: Medium | Tags: Array, Binary Search, Dynamic Programming, Sliding
- * Window, Rolling Hash, Hash Function
+ * Difficulty: Medium | Tags: Array, Binary Search, Dynamic Programming, Sliding Window, Rolling
+ * Hash, Hash Function
  * https://leetcode.com/problems/maximum-length-of-repeated-subarray/
  *
  * Pattern: 2D Dynamic Programming (Longest Common Substring via Diagonal DP)
  *
- * Key insight: A common subarray ending at (i-1, j-1) extends dp[i-1][j-1] by
- * one only when the two elements match; a mismatch breaks contiguity, so the
- * streak resets to 0. The maximum over all cells is therefore the longest
- * repeated subarray.
+ * Key insight: A common subarray ending at (i-1, j-1) extends dp[i-1][j-1] by one only when the two
+ * elements match; a mismatch breaks contiguity, so the streak resets to 0. The maximum over all
+ * cells is therefore the longest repeated subarray.
  *
- * Time Complexity: O(M*N) - Every cell of the (M+1)x(N+1) table is computed
- * once, where M = nums1.length and N = nums2.length.
+ * Time Complexity: O(M*N) - Every cell of the (M+1)x(N+1) table is computed once, where M =
+ * nums1.length and N = nums2.length.
  *
- * Space Complexity: O(M*N) - Allocates the full 2D DP table (optimizable to
- * O(N)).
+ * Space Complexity: O(M*N) - Allocates the full 2D DP table (optimizable to O(N)).
  *
- * Edge Cases Handled: Empty input array (loops skipped, returns 0), no common
- * element (all cells remain 0), single-element arrays, identical arrays
- * (returns min length), and partial overlap.
+ * Edge Cases Handled: Empty input array (loops skipped, returns 0), no common element (all cells
+ * remain 0), single-element arrays, identical arrays (returns min length), and partial overlap.
  */
 class MaximumLengthOfRepeatedSubarray {
     public int findLength(int[] nums1, int[] nums2) {

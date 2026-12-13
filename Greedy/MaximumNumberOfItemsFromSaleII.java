@@ -3,29 +3,25 @@
  * Difficulty: Medium | Tags: Array, Greedy, Sorting, Heap (Priority Queue)
  * https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/
  *
- * Pattern: Greedy (Cheapest Profitable Coupon First) + Multiples Sieve +
- * Min-Heap
+ * Pattern: Greedy (Cheapest Profitable Coupon First) + Multiples Sieve + Min-Heap
  *
- * Key insight: A coupon for value x can only be exercised on items whose value
- * is a multiple of x, so the number of discounts is the frequency over those
- * multiples minus one. A discounted purchase yields two items for price p, so
- * it beats ordinary purchases exactly when p < 2 * minPrice; taking profitable
- * coupons by increasing price is optimal because each unit of budget should buy
+ * Key insight: A coupon for value x can only be exercised on items whose value is a multiple of x,
+ * so the number of discounts is the frequency over those multiples minus one. A discounted purchase
+ * yields two items for price p, so it beats ordinary purchases exactly when p < 2 * minPrice;
+ * taking profitable coupons by increasing price is optimal because each unit of budget should buy
  * the cheapest available item first.
  *
- * Time Complexity: O(N log N + M log M) - Heap insertion/poll is O(log N) for
- * up to N candidates, and the multiples sieve visits M/1 + M/2 + ... + M/M =
- * O(M log M), where M = max(items[i][0])
+ * Time Complexity: O(N log N + M log M) - Heap insertion/poll is O(log N) for up to N candidates,
+ * and the multiples sieve visits M/1 + M/2 + ... + M/M = O(M log M), where M = max(items[i][0])
  *
- * Space Complexity: O(N + M) - The heap stores at most N discounted candidates
- * and freq/coupons arrays scale with the maximum first-coordinate value M
+ * Space Complexity: O(N + M) - The heap stores at most N discounted candidates and freq/coupons
+ * arrays scale with the maximum first-coordinate value M
  *
- * Edge Cases Handled: Budget below minPrice returns 0; duplicate
- * first-coordinate values are aggregated; zero-coupon and non-profitable (price
- * >= 2 * minPrice) candidates are skipped; partial affordability takes only
- * what fits the remaining budget; leftover budget falls back to minPrice; long
- * accumulation avoids intermediate overflow (final int cast assumes the result
- * fits, and empty input is only safe when budget < Integer.MAX_VALUE)
+ * Edge Cases Handled: Budget below minPrice returns 0; duplicate first-coordinate values are
+ * aggregated; zero-coupon and non-profitable (price >= 2 * minPrice) candidates are skipped;
+ * partial affordability takes only what fits the remaining budget; leftover budget falls back to
+ * minPrice; long accumulation avoids intermediate overflow (final int cast assumes the result fits,
+ * and empty input is only safe when budget < Integer.MAX_VALUE)
  */
 class MaximumNumberOfItemsFromSaleII {
     public int maximumSaleItems(int[][] items, int budget) {

@@ -5,27 +5,27 @@
  *
  * Pattern: BFS on 8-Directional Grid
  *
- * Key insight: Treat each open cell as a node with up to 8 neighbors (including
- * diagonals); BFS guarantees shortest path since all edges have unit weight.
- * The grid itself stores distances in-place (cell value = distance from
- * origin), eliminating a separate distance array.
+ * Key insight: Treat each open cell as a node with up to 8 neighbors (including diagonals); BFS
+ * guarantees shortest path since all edges have unit weight. The grid itself stores distances
+ * in-place (cell value = distance from origin), eliminating a separate distance array.
  *
- * Time Complexity: O(M * N) - Each cell visited at most once; 8 neighbor checks
- * per cell
+ * Time Complexity: O(M * N) - Each cell visited at most once; 8 neighbor checks per cell
  *
- * Space Complexity: O(M * N) - BFS queue worst-case holds an entire BFS
- * frontier
+ * Space Complexity: O(M * N) - BFS queue worst-case holds an entire BFS frontier
  *
- * Edge Cases Handled: blocked start or end cell (value 1 returns -1),
- * unreachable destination (grid[rows-1][cols-1] stays 0 returns -1), single 1x1
- * open cell (returns 1 immediately)
+ * Edge Cases Handled: blocked start or end cell (value 1 returns -1), unreachable destination
+ * (grid[rows-1][cols-1] stays 0 returns -1), single 1x1 open cell (returns 1 immediately)
  */
 class ShortestPathInBinaryMatrix {
     public int shortestPathBinaryMatrix(int[][] grid) {
+        if (grid == null || grid.length == 0 || grid[0].length == 0) {
+            return -1;
+        }
+
         int rows = grid.length;
         int cols = grid[0].length;
 
-        if (grid == null || grid.length == 0 || grid[0][0] == 1 || grid[rows - 1][cols - 1] == 1) {
+        if (grid[0][0] == 1 || grid[rows - 1][cols - 1] == 1) {
             return -1;
         }
 

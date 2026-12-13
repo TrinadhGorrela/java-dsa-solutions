@@ -5,18 +5,16 @@
  *
  * Pattern: Stable In-Place Zero Partition
  *
- * Key insight: Swapping each non-zero to the write pointer's position (instead
- * of just overwriting) preserves the relative order of non-zero elements—a
- * critical constraint that distinguishes this from an unstable partition.
+ * Key insight: Copy each non-zero to the write pointer's position, then clear the original slot
+ * when it differs from the write position. This preserves the relative order of non-zero elements
+ * without an explicit swap.
  *
- * Time Complexity: O(N) - One pass; writeIndex only advances, never retreats
+ * Time Complexity: O(N) - One pass; write index only advances, never retreats
  *
- * Space Complexity: O(1) - Two index variables and one temp, in-place on input
- * array
+ * Space Complexity: O(1) - Two index variables, in-place on input array
  *
- * Edge Cases Handled: No zeros in array (swap is identity), all zeros (no swaps
- * execute), leading zeros, trailing zeros, zeros interleaved with non-zeros
- * throughout
+ * Edge Cases Handled: No zeros in array (values copied in place), all zeros (no writes execute),
+ * leading zeros, trailing zeros, zeros interleaved with non-zeros throughout
  */
 class MoveZeroes {
     public void moveZeroes(int[] nums) {

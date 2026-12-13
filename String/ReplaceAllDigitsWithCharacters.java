@@ -5,17 +5,16 @@
  *
  * Pattern: Pair-Wise Shift Transformation
  *
- * Key insight: Process the string in letter/digit pairs: for each pair (letter,
- * digit), append the letter as-is then the shifted character (letter + digit
- * value). An odd-length trailing letter is appended without a following digit.
+ * Key insight: Process the string as letter/digit pairs in-place on a char array: for each digit at
+ * an odd index, replace it with (previous letter + digit value). An odd-length trailing letter
+ * remains unchanged.
  *
- * Time Complexity: O(n) - Each character processed once in the step-2 loop.
+ * Time Complexity: O(n) - Each digit index processed once in the step-2 loop.
  *
- * Space Complexity: O(n) - StringBuilder holds the full output.
+ * Space Complexity: O(n) - Char array copy of the input string.
  *
- * Edge Cases Handled: single character input (no digit to shift), odd-length
- * string (final letter appended alone), digit '0' (shifts to the same
- * character)
+ * Edge Cases Handled: single character input (no digit to shift), odd-length string (final letter
+ * left unchanged), digit '0' (shifts to the same character)
  */
 class ReplaceAllDigitsWithCharacters {
     public String replaceDigits(String s) {

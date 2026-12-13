@@ -5,23 +5,20 @@
  *
  * Pattern: Dynamic Programming (Space-Optimized State Machine)
  *
- * Key insight: At each day you are either holding a stock (buy=1) or not
- * (buy=0), and the optimal profit depends only on the next day's optimal states
- * — so we can iterate backwards keeping just two values (ahead/curr) per state.
- * Unlimited transactions simply mean every upward price movement is capturable,
- * which the max() recurrence naturally discovers.
+ * Key insight: At each day you are either holding a stock (buy=1) or not (buy=0), and the optimal
+ * profit depends only on the next day's optimal states — so we can iterate backwards keeping just
+ * two values (ahead/curr) per state. Unlimited transactions simply mean every upward price movement
+ * is capturable, which the max() recurrence naturally discovers.
  *
- * Time Complexity: O(N) - Single backward pass over the prices array with
- * constant work per day
+ * Time Complexity: O(N) - Single backward pass over the prices array with constant work per day
  *
- * Space Complexity: O(1) - Only two length-2 arrays (ahead, curr) are
- * maintained regardless of input size
+ * Space Complexity: O(1) - Only two length-2 arrays (ahead, curr) are maintained regardless of
+ * input size
  *
- * Edge Cases Handled: empty/single-element prices array (loop never runs or
- * runs once, returns 0 correctly via initialized states); strictly decreasing
- * prices (never buys, profit stays 0); already monotonic increasing prices
- * (captures the full range); all-same prices (no profit); only safe for
- * non-negative prices as assumed by the problem
+ * Edge Cases Handled: empty/single-element prices array (loop never runs or runs once, returns 0
+ * correctly via initialized states); strictly decreasing prices (never buys, profit stays 0);
+ * already monotonic increasing prices (captures the full range); all-same prices (no profit); only
+ * safe for non-negative prices as assumed by the problem
  */
 class BestTimeToBuyAndSellStockII {
     public int maxProfit(int[] prices) {

@@ -5,21 +5,20 @@
  *
  * Pattern: Dynamic Programming (Memoized DFS on Grid + Direction State)
  *
- * Key insight: A mirror cell (value 1) forces a turn, so whether a cell can be
- * traversed depends on the incoming direction; encoding (row, col, direction)
- * as the memo state makes the overlapping subproblems cacheable. Because each
- * state is solved once, exponential path enumeration collapses to
- * linear-in-cells work.
+ * Key insight: A mirror cell (value 1) forces a turn, so whether a cell can be traversed depends on
+ * the incoming direction; encoding (row, col, direction) as the memo state makes the overlapping
+ * subproblems cacheable. Because each state is solved once, exponential path enumeration collapses
+ * to linear-in-cells work.
  *
- * Time Complexity: O(m * n) - Each of the m*n cells is computed for at most two
- * direction states with constant work per state.
+ * Time Complexity: O(m * n) - Each of the m*n cells is computed for at most two direction states
+ * with constant work per state.
  *
- * Space Complexity: O(m * n) - The 3D memo table stores up to two values per
- * cell; the recursion stack adds O(m + n).
+ * Space Complexity: O(m * n) - The 3D memo table stores up to two values per cell; the recursion
+ * stack adds O(m + n).
  *
- * Edge Cases Handled: moves outside the grid (return 0), destination reached
- * (returns 1), single-cell grid, single-row and single-column grids; null/empty
- * input is not handled because grid[0].length is dereferenced up front.
+ * Edge Cases Handled: moves outside the grid (return 0), destination reached (returns 1),
+ * single-cell grid, single-row and single-column grids; null/empty input is not handled because
+ * grid[0].length is dereferenced up front.
  */
 class TwistedMirrorPathCount {
     int MOD = 1000000007;

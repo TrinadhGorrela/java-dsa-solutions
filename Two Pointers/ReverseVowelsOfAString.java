@@ -5,19 +5,17 @@
  *
  * Pattern: Converging Two-Pointer Vowel Swap
  *
- * Key insight: A HashSet of vowels gives O(1) membership checks; left and right
- * pointers skip non-vowels independently, so only the vowel subsequence is
- * reversed while all consonants stay fixed.
+ * Key insight: A direct vowel check gives O(1) membership tests; left and right pointers skip
+ * non-vowels independently, so only the vowel subsequence is reversed while all consonants stay
+ * fixed.
  *
- * Time Complexity: O(N) - Each character visited at most once by either
- * pointer; HashSet ops are O(1)
+ * Time Complexity: O(N) - Each character visited at most once by either pointer; vowel checks are
+ * O(1)
  *
- * Space Complexity: O(N) - char[] for in-place swaps plus O(1) vowel set (5
- * entries)
+ * Space Complexity: O(N) - char[] for in-place swaps; vowel checks use O(1) extra space
  *
- * Edge Cases Handled: No vowels in string (returned unchanged), all vowels
- * (full reverse), mixed case vowels (both 'aeiou' and 'AEIOU' in set), string
- * of length 0 or 1
+ * Edge Cases Handled: No vowels in string (returned unchanged), all vowels (full reverse), mixed
+ * case vowels (both 'aeiou' and 'AEIOU' in set), string of length 0 or 1
  */
 class ReverseVowelsOfAString {
     public String reverseVowels(String s) {

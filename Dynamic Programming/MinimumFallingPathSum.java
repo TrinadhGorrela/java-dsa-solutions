@@ -5,22 +5,20 @@
  *
  * Pattern: Dynamic Programming (2D Grid / Matrix)
  *
- * Key insight: The minimum falling path into any cell depends only on the three
- * cells directly above it (up-left, up, up-right), so processing rows top to
- * bottom lets each cell reuse already-computed minima in O(1). The extra spacer
- * row (index 1 holds row 0) keeps the previous row uniformly addressable.
+ * Key insight: The minimum falling path into any cell depends only on the three cells directly
+ * above it (up-left, up, up-right), so processing rows top to bottom lets each cell reuse
+ * already-computed minima in O(1). The extra spacer row (index 1 holds row 0) keeps the previous
+ * row uniformly addressable.
  *
- * Time Complexity: O(M * N) - Every cell is computed once with constant work
- * for its three parent cells.
+ * Time Complexity: O(M * N) - Every cell is computed once with constant work for its three parent
+ * cells.
  *
- * Space Complexity: O(M * N) - A DP table with one extra row beyond the input
- * matrix.
+ * Space Complexity: O(M * N) - A DP table with one extra row beyond the input matrix.
  *
- * Edge Cases Handled: single-row matrix (first row copied directly and simply
- * minimized), single-column matrix (out-of-bounds diagonals are skipped by the
- * bounds check), 1x1 matrix, non-square matrices, and negative values
- * (Integer.MAX_VALUE is only the running seed, never added to a cell); only
- * safe for non-empty input since matrix[0] is accessed.
+ * Edge Cases Handled: single-row matrix (first row copied directly and simply minimized),
+ * single-column matrix (out-of-bounds diagonals are skipped by the bounds check), 1x1 matrix,
+ * non-square matrices, and negative values (Integer.MAX_VALUE is only the running seed, never added
+ * to a cell); only safe for non-empty input since matrix[0] is accessed.
  */
 class MinimumFallingPathSum {
     public int minFallingPathSum(int[][] matrix) {

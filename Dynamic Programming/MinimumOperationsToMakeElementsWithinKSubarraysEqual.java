@@ -1,32 +1,27 @@
 /**
  * 3505. Minimum Operations to Make Elements Within K Subarrays Equal
- * Difficulty: Hard | Tags: Array, Hash Table, Math, Dynamic Programming,
- * Sliding Window, Heap (Priority Queue)
- * https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-su
- * barrays-equal/
+ * Difficulty: Hard | Tags: Array, Hash Table, Math, Dynamic Programming, Sliding Window, Heap
+ * (Priority Queue)
+ * https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/
  *
- * Pattern: Sliding Window Median (Two Heaps with Lazy Deletion) + Memoized
- * Dynamic Programming
+ * Pattern: Sliding Window Median (Two Heaps with Lazy Deletion) + Memoized Dynamic Programming
  *
- * Key insight: The cheapest way to equalize a window is to move every element
- * to its median, since the median minimizes the sum of absolute deviations;
- * precompute that cost for every window, then DP over positions choosing either
- * to take a window (jump x ahead) or skip one element to pick k non-overlapping
- * windows.
+ * Key insight: The cheapest way to equalize a window is to move every element to its median, since
+ * the median minimizes the sum of absolute deviations; precompute that cost for every window, then
+ * DP over positions choosing either to take a window (jump x ahead) or skip one element to pick k
+ * non-overlapping windows.
  *
- * Time Complexity: O(N log N + N * k) - Each window's median is maintained with
- * heaps in O(log N) amortized, and the memoized DP visits O(N * k) states with
- * O(1) transitions.
+ * Time Complexity: O(N log N + N * k) - Each window's median is maintained with heaps in O(log N)
+ * amortized, and the memoized DP visits O(N * k) states with O(1) transitions.
  *
- * Space Complexity: O(N * k + N) - The memo table dominates at N * (k + 1)
- * entries, alongside the O(N) cost array and lazy-deletion heaps/maps.
+ * Space Complexity: O(N * k + N) - The memo table dominates at N * (k + 1) entries, alongside the
+ * O(N) cost array and lazy-deletion heaps/maps.
  *
- * Edge Cases Handled: k == 0 returns 0 immediately; insufficient remaining
- * elements for k windows returns the 1e15 sentinel safely; x == 1 yields
- * zero-cost windows; duplicate values are handled by lazy-deletion maps;
- * already-equal windows correctly cost 0; large sums use long to avoid
- * overflow; negative values are supported. Note: x > nums.length is not guarded
- * and would allocate a negative-length costs array.
+ * Edge Cases Handled: k == 0 returns 0 immediately; insufficient remaining elements for k windows
+ * returns the 1e15 sentinel safely; x == 1 yields zero-cost windows; duplicate values are handled
+ * by lazy-deletion maps; already-equal windows correctly cost 0; large sums use long to avoid
+ * overflow; negative values are supported. Note: x > nums.length is not guarded and would allocate
+ * a negative-length costs array.
  */
 class MinimumOperationsToMakeElementsWithinKSubarraysEqual {
     public long minOperations(int[] nums, int x, int k) {

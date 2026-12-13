@@ -1,26 +1,24 @@
 /**
  * 354. Russian Doll Envelopes
- * Difficulty: Hard | Tags: Array, Binary Search, Dynamic Programming, Sorting,
- * Longest Increasing Subsequence
+ * Difficulty: Hard | Tags: Array, Binary Search, Dynamic Programming, Sorting, Longest Increasing
+ * Subsequence
  * https://leetcode.com/problems/russian-doll-envelopes/
  *
  * Pattern: Sorting + Binary Search (Patience Sorting LIS)
  *
- * Key insight: Sort by width ascending and, on equal widths, by height
- * descending so envelopes of the same width can never chain; the answer is then
- * the longest strictly increasing subsequence of heights, maintained in O(log
- * N) per element via binary search over a tails array.
+ * Key insight: Sort by width ascending and, on equal widths, by height descending so envelopes of
+ * the same width can never chain; the answer is then the longest strictly increasing subsequence of
+ * heights, maintained in O(log N) per element via binary search over a tails array.
  *
- * Time Complexity: O(N log N) - Sorting takes O(N log N) and each of the N
- * heights is placed by binary search into the tails array.
+ * Time Complexity: O(N log N) - Sorting takes O(N log N) and each of the N heights is placed by
+ * binary search into the tails array.
  *
- * Space Complexity: O(N) - The tails array holds up to one candidate per
- * envelope.
+ * Space Complexity: O(N) - The tails array holds up to one candidate per envelope.
  *
- * Edge Cases Handled: empty input (returns 0), single envelope (returns 1),
- * duplicate widths (descending-height tie-break prevents nesting), equal
- * heights (strictly increasing check rejects them), all-same width or all-same
- * height (returns 1); assumes positive dimensions per constraints.
+ * Edge Cases Handled: empty input (returns 0), single envelope (returns 1), duplicate widths
+ * (descending-height tie-break prevents nesting), equal heights (strictly increasing check rejects
+ * them), all-same width or all-same height (returns 1); assumes positive dimensions per
+ * constraints.
  */
 class RussianDollEnvelopes {
     public int maxEnvelopes(int[][] envelopes) {

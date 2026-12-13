@@ -5,20 +5,19 @@
  *
  * Pattern: Stack + Two-Pass Greedy Balancing
  *
- * Key insight: A ')' is valid only when an unmatched '(' precedes it, so
- * tracking the live open count lets the first pass discard surplus closing
- * brackets; the second pass then removes exactly the leftover opening brackets
- * counted in `open`, which is the minimum possible deletion.
+ * Key insight: A ')' is valid only when an unmatched '(' precedes it, so tracking the live open
+ * count lets the first pass discard surplus closing brackets; the second pass then removes exactly
+ * the leftover opening brackets counted in `open`, which is the minimum possible deletion.
  *
- * Time Complexity: O(N) - Two linear passes over the string, each performing
- * O(1) stack work per character.
+ * Time Complexity: O(N) - Two linear passes over the string, each performing O(1) stack work per
+ * character.
  *
- * Space Complexity: O(N) - The stack stores up to N surviving characters and
- * the result builder is O(N).
+ * Space Complexity: O(N) - The stack stores up to N surviving characters and the result builder is
+ * O(N).
  *
- * Edge Cases Handled: empty string, strings of only non-parenthesis characters,
- * unmatched ')' with no open partner (dropped), surplus '(' removed in the
- * reverse pass, and already-valid parentheses left unchanged.
+ * Edge Cases Handled: empty string, strings of only non-parenthesis characters, unmatched ')' with
+ * no open partner (dropped), surplus '(' removed in the reverse pass, and already-valid parentheses
+ * left unchanged.
  */
 class MinimumRemoveToMakeValidParentheses {
     public String minRemoveToMakeValid(String s) {

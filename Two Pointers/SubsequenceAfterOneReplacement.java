@@ -5,22 +5,19 @@
  *
  * Pattern: Prefix-Suffix Greedy Matching (Two Pointers)
  *
- * Key insight: Precompute the earliest greedy match index in t for each prefix
- * of s (left-to-right) and the latest greedy match index for each suffix of s
- * (right-to-left). Replacing s[i] is valid iff there is a gap of at least one
- * position in t between prefix[i-1] and suffix[i+1]; greedy boundary matching
- * maximizes this gap, so checking it is sufficient.
+ * Key insight: Precompute the earliest greedy match index in t for each prefix of s (left-to-right)
+ * and the latest greedy match index for each suffix of s (right-to-left). Replacing s[i] is valid
+ * iff there is a gap of at least one position in t between prefix[i-1] and suffix[i+1]; greedy
+ * boundary matching maximizes this gap, so checking it is sufficient.
  *
- * Time Complexity: O(|s| + |t|) - Each pointer (i and j) moves monotonically
- * across its string in both passes.
+ * Time Complexity: O(|s| + |t|) - Each pointer (i and j) moves monotonically across its string in
+ * both passes.
  *
- * Space Complexity: O(|s|) - Two auxiliary arrays (prefix/suffix) of length
- * |s|.
+ * Space Complexity: O(|s|) - Two auxiliary arrays (prefix/suffix) of length |s|.
  *
- * Edge Cases Handled: s longer than t (immediate false), replacement at
- * first/last index (sentinel bounds), no valid alignment for any index (returns
- * false), single-character strings; assumes non-null inputs per problem
- * constraints.
+ * Edge Cases Handled: s longer than t (immediate false), replacement at first/last index (sentinel
+ * bounds), no valid alignment for any index (returns false), single-character strings; assumes
+ * non-null inputs per problem constraints.
  */
 class SubsequenceAfterOneReplacement {
     public boolean canMakeSubsequence(String s, String t) {

@@ -5,18 +5,17 @@
  *
  * Pattern: Iterative Simulation (Chunking & Digit Summation)
  *
- * Key insight: Repeatedly partitioning the string into groups of size k and
- * replacing each group by its digit sum deterministically shrinks the string
- * until its length is within k, so directly simulating the rounds produces the
- * result.
+ * Key insight: Repeatedly partitioning the string into groups of size k and replacing each group by
+ * its digit sum deterministically shrinks the string until its length is within k, so directly
+ * simulating the rounds produces the result.
  *
- * Time Complexity: O(N^2) - Multiple passes with string concatenation/substring
- * creation over the evolving string.
+ * Time Complexity: O(N^2) - Multiple passes with string concatenation/substring creation over the
+ * evolving string.
  *
  * Space Complexity: O(N) - Stores intermediate strings built during each round.
  *
- * Edge Cases Handled: Input length already <= k, final group shorter than k,
- * multi-digit group sums.
+ * Edge Cases Handled: Input length already <= k, final group shorter than k, multi-digit group
+ * sums.
  */
 class CalculateDigitSumOfAString {
     public String digitSum(String s, int k) {

@@ -1,26 +1,24 @@
 /**
  * 3934. Smallest Unique Subarray
- * Difficulty: Hard | Tags: Array, Hash Table, Binary Search, Rolling Hash,
- * Suffix Array, Hash Function
+ * Difficulty: Hard | Tags: Array, Hash Table, Binary Search, Rolling Hash, Suffix Array, Hash
+ * Function
  * https://leetcode.com/problems/smallest-unique-subarray/
  *
  * Pattern: Binary Search on Answer + Rolling Hash (Polynomial Hash)
  *
- * Key insight: Uniqueness is monotonic in length - extending a unique subarray
- * by one element stays unique, because a duplicate extension would imply a
- * duplicate of the original. Binary search therefore finds the minimal length,
- * while a rolling hash tests each candidate in linear time.
+ * Key insight: Uniqueness is monotonic in length - extending a unique subarray by one element stays
+ * unique, because a duplicate extension would imply a duplicate of the original. Binary search
+ * therefore finds the minimal length, while a rolling hash tests each candidate in linear time.
  *
- * Time Complexity: O(N log N) - O(log N) binary-search steps, each running an
- * O(N) rolling-hash pass over all windows of the candidate length
+ * Time Complexity: O(N log N) - O(log N) binary-search steps, each running an O(N) rolling-hash
+ * pass over all windows of the candidate length
  *
- * Space Complexity: O(N) - The hash-frequency map holds up to N distinct window
- * hashes in the worst case
+ * Space Complexity: O(N) - The hash-frequency map holds up to N distinct window hashes in the worst
+ * case
  *
- * Edge Cases Handled: empty input (loop skipped, returns Integer.MAX_VALUE),
- * single element, all-same input (only the full array is unique, returns N), no
- * unique window below full length (returns N); assumes non-negative values and
- * no modular hash collisions
+ * Edge Cases Handled: empty input (loop skipped, returns Integer.MAX_VALUE), single element,
+ * all-same input (only the full array is unique, returns N), no unique window below full length
+ * (returns N); assumes non-negative values and no modular hash collisions
  */
 class SmallestUniqueSubarray {
     private static final long b = 1_000_003;

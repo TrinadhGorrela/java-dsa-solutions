@@ -5,21 +5,19 @@
  *
  * Pattern: Stack of Character-Count Pairs
  *
- * Key insight: A removal can only expose the run stored directly beneath the
- * top of the stack, so tracking each run's character and count in a stack
- * collapses duplicates in one pass; incrementing the top count and popping at k
- * reproduces repeated deletion without rescanning the string.
+ * Key insight: A removal can only expose the run stored directly beneath the top of the stack, so
+ * tracking each run's character and count in a stack collapses duplicates in one pass; incrementing
+ * the top count and popping at k reproduces repeated deletion without rescanning the string.
  *
- * Time Complexity: O(N) - Each character is pushed, merged, or popped at most
- * once, and the final rebuild touches every surviving character once.
+ * Time Complexity: O(N) - Each character is pushed, merged, or popped at most once, and the final
+ * rebuild touches every surviving character once.
  *
- * Space Complexity: O(N) - The stack may hold up to N entries (e.g. all
- * distinct characters), plus a StringBuilder of the same order.
+ * Space Complexity: O(N) - The stack may hold up to N entries (e.g. all distinct characters), plus
+ * a StringBuilder of the same order.
  *
- * Edge Cases Handled: k == 1 (every character is removed immediately), empty
- * string, strings with no adjacent duplicates, runs longer than k that leave a
- * remainder, and cascading duplicates created after a pop (merged with the
- * newly exposed stack top).
+ * Edge Cases Handled: k == 1 (every character is removed immediately), empty string, strings with
+ * no adjacent duplicates, runs longer than k that leave a remainder, and cascading duplicates
+ * created after a pop (merged with the newly exposed stack top).
  */
 class RemoveAllAdjacentDuplicatesInStringII {
     public String removeDuplicates(String s, int k) {

@@ -5,21 +5,19 @@
  *
  * Pattern: Sorting + Binary Search
  *
- * Key insight: Sorting arr2 lets us binary search it for any value within
- * distance d of each arr1[i]. Because the acceptable range [arr1[i] - d,
- * arr1[i] + d] is contiguous in a sorted array, the narrowing search either
- * hits such a value or proves none exists.
+ * Key insight: Sorting arr2 lets us binary search it for any value within distance d of each
+ * arr1[i]. Because the acceptable range [arr1[i] - d, arr1[i] + d] is contiguous in a sorted array,
+ * the narrowing search either hits such a value or proves none exists.
  *
- * Time Complexity: O(M log M + N log M) - Sort arr2 of size M once, then binary
- * search it for each of the N elements of arr1.
+ * Time Complexity: O(M log M + N log M) - Sort arr2 of size M once, then binary search it for each
+ * of the N elements of arr1.
  *
- * Space Complexity: O(1) auxiliary - arr2 is sorted in place and only scalar
- * pointers/counters are used (ignoring the sort's O(log M) recursion stack).
+ * Space Complexity: O(1) auxiliary - arr2 is sorted in place and only scalar pointers/counters are
+ * used (ignoring the sort's O(log M) recursion stack).
  *
- * Edge Cases Handled: empty arr1 (returns 0), empty arr2 (every arr1 element
- * counts because nothing is within d), single and duplicate elements, negative
- * numbers, d = 0 (handled via Math.abs); subtraction at int extremes can
- * overflow Math.abs.
+ * Edge Cases Handled: empty arr1 (returns 0), empty arr2 (every arr1 element counts because nothing
+ * is within d), single and duplicate elements, negative numbers, d = 0 (handled via Math.abs);
+ * subtraction at int extremes can overflow Math.abs.
  */
 class FindTheDistanceValueBetweenTwoArrays {
     public int findTheDistanceValue(int[] arr1, int[] arr2, int d) {

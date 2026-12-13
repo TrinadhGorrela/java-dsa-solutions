@@ -5,23 +5,21 @@
  *
  * Pattern: Greedy (Largest-Digit-First Construction)
  *
- * Key insight: with a fixed digit count and digit sum, the number is maximized
- * lexicographically by placing the largest legal digit (9) in every leftmost
- * position, because any digit stolen from an earlier position for a later one
- * only shifts value rightward and shrinks the number; leftover sum after all
- * positions are filled means the target is unreachable.
+ * Key insight: with a fixed digit count and digit sum, the number is maximized lexicographically by
+ * placing the largest legal digit (9) in every leftmost position, because any digit stolen from an
+ * earlier position for a later one only shifts value rightward and shrinks the number; leftover sum
+ * after all positions are filled means the target is unreachable.
  *
- * Time Complexity: O(num) - one pass appending a digit per position, plus an
- * O(1) final leftover check
+ * Time Complexity: O(num) - one pass appending a digit per position, plus an O(1) final leftover
+ * check
  *
  * Space Complexity: O(num) - output StringBuilder holding the num-digit result
  *
- * Edge Cases Handled: impossible targets (sum > 9 * num) detected by the
- * leftover sum check and returned as "", sum = 0 (emits num zeros, sum never
- * triggers the failure path), sum = 9 * num (all nines), remainder < 9 (padded
- * with trailing zeros), num = 0 (loop never runs and the method returns ""
- * whether sum is 0 or not); only safe for non-negative num/sum (negative inputs
- * would misbehave without validation)
+ * Edge Cases Handled: impossible targets (sum > 9 * num) detected by the leftover sum check and
+ * returned as "", sum = 0 (emits num zeros, sum never triggers the failure path), sum = 9 * num
+ * (all nines), remainder < 9 (padded with trailing zeros), num = 0 (loop never runs and the method
+ * returns "" whether sum is 0 or not); only safe for non-negative num/sum (negative inputs would
+ * misbehave without validation)
  */
 class MaximizeSumOfSquaresOfDigits {
     public String maxSumOfSquares(int num, int sum) {

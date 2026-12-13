@@ -5,21 +5,19 @@
  *
  * Pattern: Min-Heap + Sorting (Two Priority Queues)
  *
- * Key insight: One min-heap orders tasks by enqueue time and releases all tasks
- * available at the current time into a second heap keyed by (processing time,
- * index). When no task is available the CPU jumps straight to the next enqueue
- * time, so idle gaps are skipped in one step instead of being simulated.
+ * Key insight: One min-heap orders tasks by enqueue time and releases all tasks available at the
+ * current time into a second heap keyed by (processing time, index). When no task is available the
+ * CPU jumps straight to the next enqueue time, so idle gaps are skipped in one step instead of
+ * being simulated.
  *
- * Time Complexity: O(N log N) - Every task is inserted into and removed from
- * the heaps once, each operation costing O(log N).
+ * Time Complexity: O(N log N) - Every task is inserted into and removed from the heaps once, each
+ * operation costing O(log N).
  *
- * Space Complexity: O(N) - Two heaps hold up to N task records and the result
- * array is size N.
+ * Space Complexity: O(N) - Two heaps hold up to N task records and the result array is size N.
  *
- * Edge Cases Handled: single task, idle gaps before and between tasks (time
- * jumps to the next arrival), ties in processing time broken by the smaller
- * original index, enqueue time 0, large cumulative runtime (accumulated in a
- * long); empty input is NOT handled (task.peek() would throw)
+ * Edge Cases Handled: single task, idle gaps before and between tasks (time jumps to the next
+ * arrival), ties in processing time broken by the smaller original index, enqueue time 0, large
+ * cumulative runtime (accumulated in a long); empty input is NOT handled (task.peek() would throw)
  */
 class SingleThreadedCpu {
     public int[] getOrder(int[][] tasks) {

@@ -5,20 +5,18 @@
  *
  * Pattern: Dynamic Programming (2D Grid, Maximal Square)
  *
- * Key insight: dp[i][j] is the side length of the largest all-ones square whose
- * bottom-right corner is (i,j), computed as 1 + min(top-left, top, left) when
- * matrix[i][j] == 1, because a square of side s requires three overlapping
- * squares of side s-1. Summing every dp value counts each square exactly once
- * at its bottom-right corner.
+ * Key insight: dp[i][j] is the side length of the largest all-ones square whose bottom-right corner
+ * is (i,j), computed as 1 + min(top-left, top, left) when matrix[i][j] == 1, because a square of
+ * side s requires three overlapping squares of side s-1. Summing every dp value counts each square
+ * exactly once at its bottom-right corner.
  *
  * Time Complexity: O(M * N) - Each cell is computed once and then summed once.
  *
  * Space Complexity: O(M * N) - A DP table matching the input matrix dimensions.
  *
- * Edge Cases Handled: single-row and single-column matrices (the first
- * row/column is copied directly and inner loops are skipped), all-ones matrix,
- * all-zeros matrix, and a 1x1 matrix; only safe for non-empty rectangular input
- * since matrix[0] is accessed.
+ * Edge Cases Handled: single-row and single-column matrices (the first row/column is copied
+ * directly and inner loops are skipped), all-ones matrix, all-zeros matrix, and a 1x1 matrix; only
+ * safe for non-empty rectangular input since matrix[0] is accessed.
  */
 class CountSquareSubmatricesWithAllOnes {
     public int countSquares(int[][] matrix) {

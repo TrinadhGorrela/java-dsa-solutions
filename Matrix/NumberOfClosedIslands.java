@@ -1,26 +1,22 @@
 /**
  * 1254. Number of Closed Islands
- * Difficulty: Medium | Tags: Array, Depth-First Search, Breadth-First Search,
- * Union-Find, Matrix
+ * Difficulty: Medium | Tags: Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix
  * https://leetcode.com/problems/number-of-closed-islands/
  *
  * Pattern: BFS Flood Fill (Boundary Seeding + Component Counting)
  *
- * Key insight: Any land connected to the grid border can never be enclosed, so
- * first flood-fill every border `0` to `1`, then each remaining `0` component
- * is guaranteed to be a closed island. Because every cell is filled at most
- * once, the total work stays linear in the number of cells.
+ * Key insight: Any land connected to the grid border can never be enclosed, so first flood-fill
+ * every border `0` to `1`, then each remaining `0` component is guaranteed to be a closed island.
+ * Because every cell is filled at most once, the total work stays linear in the number of cells.
  *
- * Time Complexity: O(M * N) - Each cell is enqueued and visited at most once
- * across all BFS passes.
+ * Time Complexity: O(M * N) - Each cell is enqueued and visited at most once across all BFS passes.
  *
- * Space Complexity: O(M * N) - The BFS queue can hold an entire connected
- * component in the worst case.
+ * Space Complexity: O(M * N) - The BFS queue can hold an entire connected component in the worst
+ * case.
  *
- * Edge Cases Handled: islands touching any border are excluded; single row or
- * column grid (every land cell touches the border, returns 0); all-water grid;
- * all-land grid; no closed islands present; input grid is mutated in place (not
- * preserved).
+ * Edge Cases Handled: islands touching any border are excluded; single row or column grid (every
+ * land cell touches the border, returns 0); all-water grid; all-land grid; no closed islands
+ * present; input grid is mutated in place (not preserved).
  */
 class NumberOfClosedIslands {
     public int closedIsland(int[][] grid) {

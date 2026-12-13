@@ -1,27 +1,24 @@
 /**
  * 3841. Palindromic Path Queries in a Tree
- * Difficulty: Hard | Tags: Array, String, Divide and Conquer, Bit Manipulation,
- * Tree, Depth-First Search, Binary Indexed Tree, Segment Tree
+ * Difficulty: Hard | Tags: Array, String, Divide and Conquer, Bit Manipulation, Tree, Depth-First
+ * Search, Binary Indexed Tree, Segment Tree
  * https://leetcode.com/problems/palindromic-path-queries-in-a-tree/
  *
  * Pattern: Euler Tour + Binary Lifting (LCA) + XOR Fenwick Tree (BIT)
  *
- * Key insight: A path's letters form a palindrome exactly when the XOR of their
- * 26 letter-masks has at most one set bit. Storing each node's root-path mask
- * and applying a node's letter change as an Euler-tour range toggle on a BIT
- * keeps every query's mask correct in O(log N).
+ * Key insight: A path's letters form a palindrome exactly when the XOR of their 26 letter-masks has
+ * at most one set bit. Storing each node's root-path mask and applying a node's letter change as an
+ * Euler-tour range toggle on a BIT keeps every query's mask correct in O(log N).
  *
- * Time Complexity: O((N + Q) log N) - O(N log N) preprocessing for the Euler
- * tour and binary-lifting table, then O(log N) per query for the LCA and BIT
- * operations.
+ * Time Complexity: O((N + Q) log N) - O(N log N) preprocessing for the Euler tour and
+ * binary-lifting table, then O(log N) per query for the LCA and BIT operations.
  *
- * Space Complexity: O(N log N) - The binary-lifting table up[n][20] dominates;
- * masks, timestamps, and the BIT are each O(N).
+ * Space Complexity: O(N log N) - The binary-lifting table up[n][20] dominates; masks, timestamps,
+ * and the BIT are each O(N).
  *
- * Edge Cases Handled: single-node tree and u == v queries, LCA lying on the
- * path (its letter XORed back once via lcaLetterMask), updates issued before
- * any query, repeated updates to the same node, lowercase-only input (masks
- * assume 'a'..'z')
+ * Edge Cases Handled: single-node tree and u == v queries, LCA lying on the path (its letter XORed
+ * back once via lcaLetterMask), updates issued before any query, repeated updates to the same node,
+ * lowercase-only input (masks assume 'a'..'z')
  */
 class PalindromicPathQueriesInATree {
     int timer = 0;

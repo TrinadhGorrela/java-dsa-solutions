@@ -1,25 +1,23 @@
 /**
  * 1201. Ugly Number III
- * Difficulty: Medium | Tags: Math, Binary Search, Combinatorics, Number Theory,
- * Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor,
- * Inclusion-Exclusion Principle
+ * Difficulty: Medium | Tags: Math, Binary Search, Combinatorics, Number Theory, Least Common
+ * Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle
  * https://leetcode.com/problems/ugly-number-iii/
  *
  * Pattern: Binary Search on Answer + Inclusion-Exclusion Principle (LCM/GCD)
  *
- * Key insight: The count of numbers <= x divisible by a, b, or c follows
- * inclusion-exclusion over pairwise and triple LCMs, and this count is
- * monotonic in x. Binary searching for the smallest x with count >= n gives the
- * nth ugly number.
+ * Key insight: The count of numbers <= x divisible by a, b, or c follows inclusion-exclusion over
+ * pairwise and triple LCMs, and this count is monotonic in x. Binary searching for the smallest x
+ * with count >= n gives the nth ugly number.
  *
- * Time Complexity: O(log R * log M) - Binary search over range R = 2e9 with
- * constant GCD/LCM computations per check (M = max(a,b,c))
+ * Time Complexity: O(log R * log M) - Binary search over range R = 2e9 with constant GCD/LCM
+ * computations per check (M = max(a,b,c))
  *
  * Space Complexity: O(1) - Only scalar variables for bounds, counts, and GCD
  *
- * Edge Cases Handled: Overlapping divisors among a, b, c handled by
- * inclusion-exclusion; LCM computed as (x/gcd)*y to reduce overflow risk; long
- * arithmetic used for counts, LCMs, and search bounds
+ * Edge Cases Handled: Overlapping divisors among a, b, c handled by inclusion-exclusion; LCM
+ * computed as (x/gcd)*y to reduce overflow risk; long arithmetic used for counts, LCMs, and search
+ * bounds
  */
 class UglyNumberIII {
     public int nthUglyNumber(int n, int a, int b, int c) {

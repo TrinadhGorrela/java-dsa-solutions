@@ -5,21 +5,19 @@
  *
  * Pattern: Post-Order DFS + Subtree Sum Enumeration
  *
- * Key insight: Cutting any edge splits the tree into a subtree and its
- * complement (total - subtree), so once the total sum is known each subtree sum
- * directly yields a candidate product; a single post-order traversal records
- * them all.
+ * Key insight: Cutting any edge splits the tree into a subtree and its complement (total -
+ * subtree), so once the total sum is known each subtree sum directly yields a candidate product; a
+ * single post-order traversal records them all.
  *
- * Time Complexity: O(N) - One DFS visits each node once, followed by a linear
- * scan over the N recorded subtree sums.
+ * Time Complexity: O(N) - One DFS visits each node once, followed by a linear scan over the N
+ * recorded subtree sums.
  *
- * Space Complexity: O(N) - allSums stores one value per node, plus O(H)
- * recursion depth (O(N) for a skewed tree).
+ * Space Complexity: O(N) - allSums stores one value per node, plus O(H) recursion depth (O(N) for a
+ * skewed tree).
  *
- * Edge Cases Handled: empty tree returns 0, single-node tree (one side is
- * empty, so product 0), skewed/deep trees, repeated calls on the same instance
- * (allSums is cleared), and overflow-safe products via long before the final
- * mod.
+ * Edge Cases Handled: empty tree returns 0, single-node tree (one side is empty, so product 0),
+ * skewed/deep trees, repeated calls on the same instance (allSums is cleared), and overflow-safe
+ * products via long before the final mod.
  */
 /**
  * Definition for a binary tree node.

@@ -5,22 +5,18 @@
  *
  * Pattern: Two Pointers (Opposite Ends, Reverse Fill)
  *
- * Key insight: The largest square comes from the element with the largest
- * absolute value, which in a sorted array must be at one of the two ends.
- * Comparing the end squares and writing the larger one into the result from
- * right to left produces sorted output in a single pass, since each pointer
- * only moves inward.
+ * Key insight: The largest square comes from the element with the largest absolute value, which in
+ * a sorted array must be at one of the two ends. Comparing the end squares and writing the larger
+ * one into the result from right to left produces sorted output in a single pass, since each
+ * pointer only moves inward.
  *
- * Time Complexity: O(N) - One pass; each element is examined once as the
- * pointers converge.
+ * Time Complexity: O(N) - One pass; each element is examined once as the pointers converge.
  *
- * Space Complexity: O(N) - Allocates a result array the same length as the
- * input.
+ * Space Complexity: O(N) - Allocates a result array the same length as the input.
  *
- * Edge Cases Handled: empty and single-element input, all-negative and
- * all-non-negative arrays, zero and mixed-sign arrays, duplicates/all-same
- * values, and values at constraint bounds (squares fit in int only within the
- * LeetCode limits)
+ * Edge Cases Handled: empty and single-element input, all-negative and all-non-negative arrays,
+ * zero and mixed-sign arrays, duplicates/all-same values, and values at constraint bounds (squares
+ * fit in int only within the LeetCode limits)
  */
 class SquaresOfASortedArray {
     public int[] sortedSquares(int[] nums) {

@@ -5,22 +5,20 @@
  *
  * Pattern: Dynamic Programming (Top-Down Memoization, 2D State)
  *
- * Key insight: Because k = i + j always holds, the progress through s3 is fully
- * determined by (i, j) — how many characters were consumed from s1 and s2 — so
- * the exponential interleaving branching collapses to only (m+1)(n+1) distinct
- * subproblems, each solved once via the memo table.
+ * Key insight: Because k = i + j always holds, the progress through s3 is fully determined by (i,
+ * j) — how many characters were consumed from s1 and s2 — so the exponential interleaving branching
+ * collapses to only (m+1)(n+1) distinct subproblems, each solved once via the memo table.
  *
- * Time Complexity: O(m * n) - each (i, j) memo state is computed exactly once,
- * and each computation performs only O(1) character comparisons.
+ * Time Complexity: O(m * n) - each (i, j) memo state is computed exactly once, and each computation
+ * performs only O(1) character comparisons.
  *
- * Space Complexity: O(m * n) - the Boolean[m+1][n+1] memo table, plus an O(m +
- * n) recursion stack in the worst case.
+ * Space Complexity: O(m * n) - the Boolean[m+1][n+1] memo table, plus an O(m + n) recursion stack
+ * in the worst case.
  *
- * Edge Cases Handled: total length mismatch (s1.length() + s2.length() !=
- * s3.length() returns false up front), one or both source strings empty (bounds
- * checks and the +1 dp sizing), fully consuming s3 (k == s3.length() base case,
- * safe because lengths were pre-validated), and dead-end states (memoized as
- * false so failed branches are never re-explored). Assumes non-null inputs per
+ * Edge Cases Handled: total length mismatch (s1.length() + s2.length() != s3.length() returns false
+ * up front), one or both source strings empty (bounds checks and the +1 dp sizing), fully consuming
+ * s3 (k == s3.length() base case, safe because lengths were pre-validated), and dead-end states
+ * (memoized as false so failed branches are never re-explored). Assumes non-null inputs per
  * LeetCode constraints.
  */
 class InterleavingString {

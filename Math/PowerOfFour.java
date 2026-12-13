@@ -3,19 +3,17 @@
  * Difficulty: Easy | Tags: Math, Bit Manipulation, Recursion
  * https://leetcode.com/problems/power-of-four/
  *
- * Pattern: Repeated Multiplication (Incremental Power Construction)
+ * Pattern: Repeated Division (Factor Stripping)
  *
- * Key insight: Start at 4^0 = 1 and multiply by 4 until the running power
- * reaches or exceeds n; return true only if it lands exactly on n.
+ * Key insight: If n is a power of four, repeatedly dividing by 4 removes all factors of 4 and
+ * leaves exactly 1; any other factor leaves a remainder != 1.
  *
- * Time Complexity: O(log_4 n) - Each iteration multiplies the power by 4, up to
- * the largest power of 4 that fits in an int
+ * Time Complexity: O(log_4 n) - n is divided by 4 on each iteration
  *
- * Space Complexity: O(1) - Only power and isPower flags
+ * Space Complexity: O(1) - Only the input variable is used
  *
- * Edge Cases Handled: n = 1 (4^0, matched on the first iteration), non-powers
- * of 4 (loop exits once power exceeds n and isPower stays false), n values
- * beyond the largest representable power of 4
+ * Edge Cases Handled: n <= 0 (returns false), n = 1 (4^0, returns true), non-powers of 4 (loop ends
+ * with n != 1), powers of 2 that are not powers of 4 (e.g., 2, 8 leave n != 1)
  */
 class PowerOfFour {
     public boolean isPowerOfFour(int n) {

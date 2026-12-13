@@ -5,24 +5,22 @@
  *
  * Pattern: Dynamic Programming (House Robber reduction on aggregated values)
  *
- * Key insight: Aggregating each value's total points collapses duplicates into
- * a single weight, and deleting v removes every v-1/v+1 entry, so adjacent
- * unique values become mutually exclusive - exactly House Robber (take =
- * points[i] + dp[i-2]). A gap greater than 1 implies no conflict, so such a
- * value is always added on top of dp[i-1].
+ * Key insight: Aggregating each value's total points collapses duplicates into a single weight, and
+ * deleting v removes every v-1/v+1 entry, so adjacent unique values become mutually exclusive -
+ * exactly House Robber (take = points[i] + dp[i-2]). A gap greater than 1 implies no conflict, so
+ * such a value is always added on top of dp[i-1].
  *
- * Time Complexity: O(N log N) - O(N) hash aggregation plus sorting the U <= N
- * unique values in O(U log U), which dominates.
+ * Time Complexity: O(N log N) - O(N) hash aggregation plus sorting the U <= N unique values in O(U
+ * log U), which dominates.
  *
- * Space Complexity: O(U) where U = distinct values (<= N) - The points map,
- * sorted key list, and dp array all scale with the number of unique values.
+ * Space Complexity: O(U) where U = distinct values (<= N) - The points map, sorted key list, and dp
+ * array all scale with the number of unique values.
  *
- * Edge Cases Handled: single element; duplicate values (merged into one point
- * total); consecutive values vs. gaps > 1 (gaps added independently);
- * first/second unique value via the i >= 2 guard before dp[i-2]; large totals
- * held in long before the final int cast; empty input is NOT handled (throws at
- * uniqueNums.get(0)) and negative values are not meaningful under the
- * positive-value constraint.
+ * Edge Cases Handled: single element; duplicate values (merged into one point total); consecutive
+ * values vs. gaps > 1 (gaps added independently); first/second unique value via the i >= 2 guard
+ * before dp[i-2]; large totals held in long before the final int cast; empty input is NOT handled
+ * (throws at uniqueNums.get(0)) and negative values are not meaningful under the positive-value
+ * constraint.
  */
 class DeleteAndEarn {
     public int deleteAndEarn(int[] nums) {

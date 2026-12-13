@@ -5,21 +5,17 @@
  *
  * Pattern: Modular Exponentiation (Binary Fast Power) + Combinatorics
  *
- * Key insight: Positions are independent, with 5 valid even digits at each even
- * index and 4 prime digits at each odd index, so the answer is 5^ceil(n/2) *
- * 4^floor(n/2) mod 1e9+7; binary exponentiation gets each power in O(log n) by
- * squaring the base and halving the exponent.
+ * Key insight: Positions are independent, with 5 valid even digits at each even index and 4 prime
+ * digits at each odd index, so the answer is 5^ceil(n/2) * 4^floor(n/2) mod 1e9+7; binary
+ * exponentiation gets each power in O(log n) by squaring the base and halving the exponent.
  *
- * Time Complexity: O(log N) - Two fast-power calls, each halving the exponent
- * per iteration.
+ * Time Complexity: O(log N) - Two fast-power calls, each halving the exponent per iteration.
  *
- * Space Complexity: O(1) - Iterative exponentiation stores only a few long
- * variables.
+ * Space Complexity: O(1) - Iterative exponentiation stores only a few long variables.
  *
- * Edge Cases Handled: n = 1 and other odd lengths (the half * 2 == n check
- * gives even positions the extra one), exponent 0 (loop skipped, returns 1),
- * very large n (exponent held as long, no overflow), products reduced modulo
- * 1e9+7 to stay within long range.
+ * Edge Cases Handled: n = 1 and other odd lengths (the half * 2 == n check gives even positions the
+ * extra one), exponent 0 (loop skipped, returns 1), very large n (exponent held as long, no
+ * overflow), products reduced modulo 1e9+7 to stay within long range.
  */
 class CountGoodNumbers {
     int mod = 1_000_000_007;

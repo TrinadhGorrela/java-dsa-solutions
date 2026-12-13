@@ -5,23 +5,19 @@
  *
  * Pattern: Binary Search on Answer (Monotonic Feasibility Check)
  *
- * Key insight: The number of cars repairable by time t never decreases as t
- * grows, so the minimum feasible time can be binary searched. A rank-r mechanic
- * completes floor(sqrt(t / r)) cars because their k-th car costs r * k^2 time,
- * giving a constant-time per-mechanic feasibility test.
+ * Key insight: The number of cars repairable by time t never decreases as t grows, so the minimum
+ * feasible time can be binary searched. A rank-r mechanic completes floor(sqrt(t / r)) cars because
+ * their k-th car costs r * k^2 time, giving a constant-time per-mechanic feasibility test.
  *
- * Time Complexity: O(M log(maxRank * cars^2)) - Each of the O(log(maxRank *
- * cars^2)) iterations scans all M mechanics; the search interval is [1,
- * maxRank * cars^2].
+ * Time Complexity: O(M log(maxRank * cars^2)) - Each of the O(log(maxRank * cars^2)) iterations
+ * scans all M mechanics; the search interval is [1, maxRank * cars^2].
  *
- * Space Complexity: O(1) - Only scalar long variables are used; no auxiliary
- * collection.
+ * Space Complexity: O(1) - Only scalar long variables are used; no auxiliary collection.
  *
- * Edge Cases Handled: cars = 1; duplicate ranks; large inputs where long
- * arithmetic avoids overflow in maxRank * cars^2; an answer exactly at a bound;
- * the slowest mechanic determining the upper bound; floor truncation of sqrt to
- * whole cars. Assumes cars >= 1 and positive ranks; cars = 0 falls through to
- * the Long.MAX_VALUE sentinel.
+ * Edge Cases Handled: cars = 1; duplicate ranks; large inputs where long arithmetic avoids overflow
+ * in maxRank * cars^2; an answer exactly at a bound; the slowest mechanic determining the upper
+ * bound; floor truncation of sqrt to whole cars. Assumes cars >= 1 and positive ranks; cars = 0
+ * falls through to the Long.MAX_VALUE sentinel.
  */
 class MinimumTimeToRepairCars {
     public long repairCars(int[] ranks, int cars) {

@@ -5,22 +5,19 @@
  *
  * Pattern: Binary Search on Answer (Monotonic Feasibility)
  *
- * Key insight: For a fixed time T, the number of trips completed is the sum of
- * floor(T / t[i]) over all buses, which is nondecreasing in T; hence the first
- * feasible T is the minimum time. The bound max(t) * totalTrips is always
- * feasible because the slowest bus alone finishes all trips by then.
+ * Key insight: For a fixed time T, the number of trips completed is the sum of floor(T / t[i]) over
+ * all buses, which is nondecreasing in T; hence the first feasible T is the minimum time. The bound
+ * max(t) * totalTrips is always feasible because the slowest bus alone finishes all trips by then.
  *
- * Time Complexity: O(N log N + N log(max(t) * totalTrips)) - Sorting costs O(N
- * log N); the binary search runs O(log(max(t) * totalTrips)) iterations, each
- * scanning all N buses
+ * Time Complexity: O(N log N + N log(max(t) * totalTrips)) - Sorting costs O(N log N); the binary
+ * search runs O(log(max(t) * totalTrips)) iterations, each scanning all N buses
  *
- * Space Complexity: O(log N) - Arrays.sort uses dual-pivot quicksort with O(log
- * N) stack depth; the search itself uses O(1) extra space
+ * Space Complexity: O(log N) - Arrays.sort uses dual-pivot quicksort with O(log N) stack depth; the
+ * search itself uses O(1) extra space
  *
- * Edge Cases Handled: single bus; totalTrips = 1; all-equal times; long
- * arithmetic in the upper bound and trip accumulator prevents int overflow;
- * assumes non-null, non-empty time with positive entries and positive
- * totalTrips (no null/zero validation)
+ * Edge Cases Handled: single bus; totalTrips = 1; all-equal times; long arithmetic in the upper
+ * bound and trip accumulator prevents int overflow; assumes non-null, non-empty time with positive
+ * entries and positive totalTrips (no null/zero validation)
  */
 class MinimumTimeToCompleteTrips {
     public long minimumTime(int[] time, int totalTrips) {

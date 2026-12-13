@@ -5,17 +5,16 @@
  *
  * Pattern: Bottom-up DP (State Machine / Tiling Recurrence)
  *
- * Key insight: Track three states per column - fully tiled, top-missing, and
- * bottom-missing partial - where the two partial states are symmetric. Each
- * state transitions from prior full/partial configurations, so one pass builds
- * all tiling counts up to n.
+ * Key insight: Track three states per column - fully tiled, top-missing, and bottom-missing partial
+ * - where the two partial states are symmetric. Each state transitions from prior full/partial
+ * configurations, so one pass builds all tiling counts up to n.
  *
  * Time Complexity: O(N) - Single pass from 4 to N filling constant-work states
  *
  * Space Complexity: O(N) - DP table of size (N+1) x 3 for the three states
  *
- * Edge Cases Handled: N == 1 and N == 2 base cases returned directly, modulo
- * 1_000_000_007 applied on transitions to prevent integer overflow
+ * Edge Cases Handled: N == 1 and N == 2 base cases returned directly, modulo 1_000_000_007 applied
+ * on transitions to prevent integer overflow
  */
 class DominoAndTrominoTiling {
     public int numTilings(int n) {

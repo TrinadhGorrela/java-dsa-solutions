@@ -5,20 +5,23 @@
  *
  * Pattern: Greedy (Difference Sign Tracking)
  *
- * Key insight: Only direction changes (positive-to-negative or
- * negative-to-positive differences) extend the wiggle sequence, so tracking the
- * previous non-zero difference lets us count peaks/valleys in one pass while
- * skipping flats.
+ * Key insight: Only direction changes (positive-to-negative or negative-to-positive differences)
+ * extend the wiggle sequence, so tracking the previous non-zero difference lets us count
+ * peaks/valleys in one pass while skipping flats.
  *
  * Time Complexity: O(N) - Single linear scan over the array.
  *
  * Space Complexity: O(1) - Uses only a few variables for state tracking.
  *
- * Edge Cases Handled: Single element, all-equal values (no wiggle),
- * plateaus/duplicate adjacent values, monotonic sequences.
+ * Edge Cases Handled: Empty or null input (returns 0), single element, all-equal values (no
+ * wiggle), plateaus/duplicate adjacent values, monotonic sequences.
  */
 class WiggleSubsequence {
     public int wiggleMaxLength(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            return 0;
+        }
+
         int prev = 0;
         int curr = 0;
         int res = 1;

@@ -5,22 +5,19 @@
  *
  * Pattern: Monotonic Decreasing Stack (Right-to-Left)
  *
- * Key insight: Scanning from the back with a decreasing stack, a person sees
- * every shorter person popped off the stack plus the first person who is at
- * least as tall. That first taller-or-equal person blocks everyone beyond, and
- * since each height is pushed and popped at most once, the total work is
- * linear.
+ * Key insight: Scanning from the back with a decreasing stack, a person sees every shorter person
+ * popped off the stack plus the first person who is at least as tall. That first taller-or-equal
+ * person blocks everyone beyond, and since each height is pushed and popped at most once, the total
+ * work is linear.
  *
- * Time Complexity: O(N) - Each height is pushed onto and popped from the stack
- * at most once.
+ * Time Complexity: O(N) - Each height is pushed onto and popped from the stack at most once.
  *
- * Space Complexity: O(N) - The monotonic stack and the result array each scale
- * with the number of people.
+ * Space Complexity: O(N) - The monotonic stack and the result array each scale with the number of
+ * people.
  *
- * Edge Cases Handled: single-person and empty input (returns a zeroed/empty
- * result), the last person in the queue (sees 0), strictly increasing and
- * strictly decreasing height orders, duplicate heights (strict '<' pop keeps
- * equal-height people as visible blockers).
+ * Edge Cases Handled: single-person and empty input (returns a zeroed/empty result), the last
+ * person in the queue (sees 0), strictly increasing and strictly decreasing height orders,
+ * duplicate heights (strict '<' pop keeps equal-height people as visible blockers).
  */
 class NumberOfVisiblePeopleInAQueue {
     public int[] canSeePersonsCount(int[] heights) {

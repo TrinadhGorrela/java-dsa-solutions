@@ -5,22 +5,18 @@
  *
  * Pattern: Stack (Postfix / Reverse Polish Expression Evaluation)
  *
- * Key insight: RPN places each operator after its operands, so one stack
- * suffices: push numbers, then on an operator pop the two most recent values
- * and push their result. Left-to-right evaluation preserves operand order
- * without any precedence rules.
+ * Key insight: RPN places each operator after its operands, so one stack suffices: push numbers,
+ * then on an operator pop the two most recent values and push their result. Left-to-right
+ * evaluation preserves operand order without any precedence rules.
  *
- * Time Complexity: O(N) - Each of the N tokens is read once with constant-time
- * push/pop work.
+ * Time Complexity: O(N) - Each of the N tokens is read once with constant-time push/pop work.
  *
- * Space Complexity: O(N) - The operand stack can grow to O(N) for a deeply
- * nested expression.
+ * Space Complexity: O(N) - The operand stack can grow to O(N) for a deeply nested expression.
  *
- * Edge Cases Handled: single-token expression; negative integer operands
- * (treated as numbers because only exact operator strings match); Java division
- * truncation toward zero; multi-operator and deeply nested expressions; stack
- * growth up to the full token count. Input is assumed to be valid RPN -
- * malformed tokens or too few operands would throw.
+ * Edge Cases Handled: single-token expression; negative integer operands (treated as numbers
+ * because only exact operator strings match); Java division truncation toward zero; multi-operator
+ * and deeply nested expressions; stack growth up to the full token count. Input is assumed to be
+ * valid RPN - malformed tokens or too few operands would throw.
  */
 class EvaluateReversePolishNotation {
     public int evalRPN(String[] tokens) {

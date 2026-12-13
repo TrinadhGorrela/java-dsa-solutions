@@ -5,25 +5,22 @@
  *
  * Pattern: BFS (Level-Order Deletion States) + Stack Validation
  *
- * Key insight: Every BFS level strips exactly one more character, so the first
- * level that contains a valid string achieves the minimum number of removals --
- * BFS stops there instead of descending deeper. A visited set guarantees each
- * distinct candidate is expanded once.
+ * Key insight: Every BFS level strips exactly one more character, so the first level that contains
+ * a valid string achieves the minimum number of removals -- BFS stops there instead of descending
+ * deeper. A visited set guarantees each distinct candidate is expanded once.
  *
- * Time Complexity: O(N * 2^N) - Worst case enumerates up to 2^N distinct
- * deletion states, each validated by an O(N) stack scan in isValid()
+ * Time Complexity: O(N * 2^N) - Worst case enumerates up to 2^N distinct deletion states, each
+ * validated by an O(N) stack scan in isValid()
  *
- * Space Complexity: O(N * 2^N) - The visited set and queue can simultaneously
- * hold exponentially many strings, each up to N characters long
+ * Space Complexity: O(N * 2^N) - The visited set and queue can simultaneously hold exponentially
+ * many strings, each up to N characters long
  *
- * Edge Cases Handled: empty input ("" passes isValid immediately and is
- * returned as-is), already-valid string (found at level 0 with zero deletions),
- * non-parenthesis characters (skipped during expansion, never disturb the
- * stack), single-character input like "(" (collapses to the valid empty
- * string), fully unmatched runs like "((((", duplicate candidates deduplicated
- * by the HashSet so each answer appears exactly once, and result is never empty
- * because deleting everything yields ""; no null guard (relies on the caller
- * never passing null)
+ * Edge Cases Handled: empty input ("" passes isValid immediately and is returned as-is),
+ * already-valid string (found at level 0 with zero deletions), non-parenthesis characters (skipped
+ * during expansion, never disturb the stack), single-character input like "(" (collapses to the
+ * valid empty string), fully unmatched runs like "((((", duplicate candidates deduplicated by the
+ * HashSet so each answer appears exactly once, and result is never empty because deleting
+ * everything yields ""; no null guard (relies on the caller never passing null)
  */
 class RemoveInvalidParentheses {
     public List<String> removeInvalidParentheses(String s) {

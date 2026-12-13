@@ -5,21 +5,18 @@
  *
  * Pattern: Bit Counting per Bit Position (Count % 3)
  *
- * Key insight: Every number except one appears exactly three times, so each bit
- * position's total set-bit count is a multiple of 3 plus the lone number's bit.
- * Counting set bits position-by-position and taking count % 3 reconstructs the
- * unique value without needing extra space proportional to the input.
+ * Key insight: Every number except one appears exactly three times, so each bit position's total
+ * set-bit count is a multiple of 3 plus the lone number's bit. Counting set bits
+ * position-by-position and taking count % 3 reconstructs the unique value without needing extra
+ * space proportional to the input.
  *
- * Time Complexity: O(32 * N) = O(N) - Visits each of the 32 bit positions once
- * per element
+ * Time Complexity: O(32 * N) = O(N) - Visits each of the 32 bit positions once per element
  *
- * Space Complexity: O(1) - Fixed 32-entry counter array independent of input
- * size
+ * Space Complexity: O(1) - Fixed 32-entry counter array independent of input size
  *
- * Edge Cases Handled: empty input (returns 0), single element, negative numbers
- * (arithmetic right shift over a fixed 32 iterations correctly captures the
- * sign bit, and 1 << 31 rebuilds it), result 0 / mixed with negatives, all
- * other values appearing exactly three times
+ * Edge Cases Handled: empty input (returns 0), single element, negative numbers (arithmetic right
+ * shift over a fixed 32 iterations correctly captures the sign bit, and 1 << 31 rebuilds it),
+ * result 0 / mixed with negatives, all other values appearing exactly three times
  */
 class SingleNumberII {
     public int singleNumber(int[] nums) {

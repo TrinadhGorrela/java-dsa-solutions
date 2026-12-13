@@ -5,24 +5,21 @@
  *
  * Pattern: Two Heaps (Min-Heap by Weight + Min-Heap by Finish Time)
  *
- * Key insight: Keep free servers ordered by (weight, index) and busy servers
- * ordered by finish time; since the earliest-finishing server is always the
- * best one to wait for, advancing the clock to it when no server is free
- * preserves optimality while each server moves between heaps at most once per
- * task.
+ * Key insight: Keep free servers ordered by (weight, index) and busy servers ordered by finish
+ * time; since the earliest-finishing server is always the best one to wait for, advancing the clock
+ * to it when no server is free preserves optimality while each server moves between heaps at most
+ * once per task.
  *
- * Time Complexity: O((N + M) log N) - N servers are seeded once, then each of
- * the M tasks causes a bounded number of heap pushes/polls, each O(log N).
+ * Time Complexity: O((N + M) log N) - N servers are seeded once, then each of the M tasks causes a
+ * bounded number of heap pushes/polls, each O(log N).
  *
- * Space Complexity: O(N + M) - Two heaps hold at most N server entries, plus
- * the O(M) result array.
+ * Space Complexity: O(N + M) - Two heaps hold at most N server entries, plus the O(M) result array.
  *
- * Edge Cases Handled: more tasks than servers (waits for earliest-finishing
- * server), more servers than tasks (idle extras), equal weights broken by
- * smaller index, equal finish times all released via <= currentTime, tasks
- * queued at future arrival index via currentTime = max(currentTime, i), and
- * long-based time arithmetic to avoid int overflow; does not guard against an
- * empty servers array (LeetCode guarantees at least one server).
+ * Edge Cases Handled: more tasks than servers (waits for earliest-finishing server), more servers
+ * than tasks (idle extras), equal weights broken by smaller index, equal finish times all released
+ * via <= currentTime, tasks queued at future arrival index via currentTime = max(currentTime, i),
+ * and long-based time arithmetic to avoid int overflow; does not guard against an empty servers
+ * array (LeetCode guarantees at least one server).
  */
 class ProcessTasksUsingServers {
     public int[] assignTasks(int[] servers, int[] tasks) {

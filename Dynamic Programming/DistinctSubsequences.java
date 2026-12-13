@@ -5,26 +5,23 @@
  *
  * Pattern: 2D Memoized DP (Top-Down Recursion + Cache)
  *
- * Key insight: At each pair (sIndex, tIndex), the question is "how many ways
- * can t[tIndex..] be formed from s[sIndex..]?" When characters match, branching
- * occurs: either consume the match (advance both pointers) or skip it (advance
- * s only); when they differ, only skipping is valid. Memoizing each unique
- * (sIndex, tIndex) pair avoids redundant recomputation of overlapping
+ * Key insight: At each pair (sIndex, tIndex), the question is "how many ways can t[tIndex..] be
+ * formed from s[sIndex..]?" When characters match, branching occurs: either consume the match
+ * (advance both pointers) or skip it (advance s only); when they differ, only skipping is valid.
+ * Memoizing each unique (sIndex, tIndex) pair avoids redundant recomputation of overlapping
  * subproblems.
  *
- * Time Complexity: O(s.length() * t.length()) - Each of the s.length() *
- * t.length() unique subproblem states is solved exactly once due to
- * memoization.
+ * Time Complexity: O(s.length() * t.length()) - Each of the s.length() * t.length() unique
+ * subproblem states is solved exactly once due to memoization.
  *
- * Space Complexity: O(s.length() * t.length()) - The memoization table stores a
- * result for every (sIndex, tIndex) pair, plus O(s.length()) recursion stack
- * depth in the worst case.
+ * Space Complexity: O(s.length() * t.length()) - The memoization table stores a result for every
+ * (sIndex, tIndex) pair, plus O(s.length()) recursion stack depth in the worst case.
  *
- * Edge Cases Handled: t longer than s (recursion exhausts s first, returning
- * 0); empty t (immediately returns 1, representing one empty subsequence);
- * empty s with non-empty t (returns 0); no matching characters between s and t
- * (all paths skip, returning 0); s equals t (exactly one valid subsequence, the
- * full string); duplicate characters in s creating multiple valid alignments.
+ * Edge Cases Handled: t longer than s (recursion exhausts s first, returning 0); empty t
+ * (immediately returns 1, representing one empty subsequence); empty s with non-empty t (returns
+ * 0); no matching characters between s and t (all paths skip, returning 0); s equals t (exactly one
+ * valid subsequence, the full string); duplicate characters in s creating multiple valid
+ * alignments.
  */
 class DistinctSubsequences {
     public int numDistinct(String s, String t) {

@@ -5,23 +5,20 @@
  *
  * Pattern: Greedy + Min-Heap (Priority Queue)
  *
- * Key insight: Ladders should be spent on the largest upward gaps, so keep
- * every climb in a min-heap and, once climbs exceed the ladder count, pay the
- * smallest climb with bricks; paying the cheapest gap with bricks preserves
- * ladders for the biggest jumps, and the moment that cheapest gap exceeds the
- * remaining bricks the current building is the furthest reachable.
+ * Key insight: Ladders should be spent on the largest upward gaps, so keep every climb in a
+ * min-heap and, once climbs exceed the ladder count, pay the smallest climb with bricks; paying the
+ * cheapest gap with bricks preserves ladders for the biggest jumps, and the moment that cheapest
+ * gap exceeds the remaining bricks the current building is the furthest reachable.
  *
- * Time Complexity: O(N log L) - Each climb is pushed into a heap bounded by the
- * ladder count L, with at most one poll per building; effectively O(N log N).
+ * Time Complexity: O(N log L) - Each climb is pushed into a heap bounded by the ladder count L,
+ * with at most one poll per building; effectively O(N log N).
  *
- * Space Complexity: O(L) - The priority queue holds at most the L
- * ladder-assigned climbs.
+ * Space Complexity: O(L) - The priority queue holds at most the L ladder-assigned climbs.
  *
- * Edge Cases Handled: single building (returns index 0/height length - 1), no
- * ladders (every climb paid by bricks), no bricks (only ladders used), zero or
- * descending gaps (skipped, no cost), enough bricks and ladders for every gap
- * (returns last index), climb exactly equal to remaining bricks (uses `>` so
- * equality is payable), first unaffordable climb (returns the last reachable
+ * Edge Cases Handled: single building (returns index 0/height length - 1), no ladders (every climb
+ * paid by bricks), no bricks (only ladders used), zero or descending gaps (skipped, no cost),
+ * enough bricks and ladders for every gap (returns last index), climb exactly equal to remaining
+ * bricks (uses `>` so equality is payable), first unaffordable climb (returns the last reachable
  * index); assumes non-negative heights, bricks, and ladders.
  */
 class FurthestBuildingYouCanReach {

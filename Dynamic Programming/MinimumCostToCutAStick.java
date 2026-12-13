@@ -5,22 +5,20 @@
  *
  * Pattern: Interval DP (Top-Down Memoized Recursion with Sentinel Boundaries)
  *
- * Key insight: The first cut in any interval splits the stick into two
- * independent sub-problems, so the optimal cost is the current segment length
- * plus the optimal costs of the left and right sub-intervals. Adding sentinels
- * 0 and n and sorting the marks makes every interval addressable by index
- * bounds, so each of the O(M^2) intervals is solved exactly once.
+ * Key insight: The first cut in any interval splits the stick into two independent sub-problems, so
+ * the optimal cost is the current segment length plus the optimal costs of the left and right
+ * sub-intervals. Adding sentinels 0 and n and sorting the marks makes every interval addressable by
+ * index bounds, so each of the O(M^2) intervals is solved exactly once.
  *
- * Time Complexity: O(M^3) where M = cuts.length + 2 - O(M^2) memoized intervals
- * each try O(M) first-cut positions; sorting adds only O(M log M)
+ * Time Complexity: O(M^3) where M = cuts.length + 2 - O(M^2) memoized intervals each try O(M)
+ * first-cut positions; sorting adds only O(M log M)
  *
- * Space Complexity: O(M^2) - The memoization table holds one entry per
- * interval; marks array and recursion depth are O(M)
+ * Space Complexity: O(M^2) - The memoization table holds one entry per interval; marks array and
+ * recursion depth are O(M)
  *
- * Edge Cases Handled: No cuts (st > end returns 0), single cut, unsorted cuts
- * (sorted with sentinels 0 and n), empty interior sub-intervals (base case
- * returns 0), overlapping sub-problems (memo table initialized to -1); assumes
- * cuts lie strictly between 0 and n per constraints
+ * Edge Cases Handled: No cuts (st > end returns 0), single cut, unsorted cuts (sorted with
+ * sentinels 0 and n), empty interior sub-intervals (base case returns 0), overlapping sub-problems
+ * (memo table initialized to -1); assumes cuts lie strictly between 0 and n per constraints
  */
 class MinimumCostToCutAStick {
     public int minCost(int n, int[] cuts) {

@@ -1,27 +1,23 @@
 /**
  * 3619. Count Islands With Total Value Divisible by K
- * Difficulty: Medium | Tags: Array, Depth-First Search, Breadth-First Search,
- * Union-Find, Matrix
+ * Difficulty: Medium | Tags: Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix
  * https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/
  *
  * Pattern: Island Traversal (BFS) with Component Sum (4-Connectivity)
  *
- * Key insight: Treat connected components of cells with value != 0 (4
- * directions) as islands; traverse each unvisited island via BFS, sum all grid
- * values in that component (accumulated in long), and count it if (sum % k ==
- * 0). Each cell is visited exactly once via the visited matrix.
+ * Key insight: Treat connected components of cells with value != 0 (4 directions) as islands;
+ * traverse each unvisited island via BFS, sum all grid values in that component (accumulated in
+ * long), and count it if (sum % k == 0). Each cell is visited exactly once via the visited matrix.
  *
- * Time Complexity: O(MN) - Every cell of the MxN grid is enqueued/dequeued and
- * checked at most once, with O(1) work per cell.
+ * Time Complexity: O(MN) - Every cell of the MxN grid is enqueued/dequeued and checked at most
+ * once, with O(1) work per cell.
  *
- * Space Complexity: O(MN) - Uses a boolean visited matrix of size M*N and an
- * ArrayDeque that can hold up to M*N cells in the worst case (a single large
- * island).
+ * Space Complexity: O(MN) - Uses a boolean visited matrix of size M*N and an ArrayDeque that can
+ * hold up to M*N cells in the worst case (a single large island).
  *
- * Edge Cases Handled: single-cell islands; islands of various sizes; grid
- * entirely of zeros (returns 0); large cell values (summed in long). No
- * explicit null/empty grid checks or k==0 handling (relies on problem
- * constraints).
+ * Edge Cases Handled: single-cell islands; islands of various sizes; grid entirely of zeros
+ * (returns 0); large cell values (summed in long). No explicit null/empty grid checks or k==0
+ * handling (relies on problem constraints).
  */
 class CountIslandsWithTotalValueDivisibleByK {
     public int countIslands(int[][] grid, int k) {

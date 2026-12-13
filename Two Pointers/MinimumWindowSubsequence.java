@@ -5,24 +5,21 @@
  *
  * Pattern: Two Pointers (Forward Match + Backward Shrink)
  *
- * Key insight: Scan s1 forward to locate a complete subsequence match ending at
- * some index, then scan backward to slide the window's start as far right as
- * possible while still matching s2 - this produces the minimal window ending at
- * each match. Restarting just after that start discovers every candidate
- * window.
+ * Key insight: Scan s1 forward to locate a complete subsequence match ending at some index, then
+ * scan backward to slide the window's start as far right as possible while still matching s2 - this
+ * produces the minimal window ending at each match. Restarting just after that start discovers
+ * every candidate window.
  *
- * Time Complexity: O(N * M) - Each forward match attempt scans s1 (N
- * characters) and a successful match triggers a backward scan bounded by
- * len(s2) = M.
+ * Time Complexity: O(N * M) - Each forward match attempt scans s1 (N characters) and a successful
+ * match triggers a backward scan bounded by len(s2) = M.
  *
- * Space Complexity: O(1) - Only pointer variables are used; the returned
- * substring is the output itself, not auxiliary storage.
+ * Space Complexity: O(1) - Only pointer variables are used; the returned substring is the output
+ * itself, not auxiliary storage.
  *
- * Edge Cases Handled: empty s1 or s2 (loop never runs, returns ""), s2 longer
- * than s1 (returns ""), s2 not a subsequence of s1 (returns ""), repeated
- * characters that force the backward scan to find the tightest window, ties
- * broken by keeping the earlier (strict <) window; null input is not guarded
- * and throws a NullPointerException.
+ * Edge Cases Handled: empty s1 or s2 (loop never runs, returns ""), s2 longer than s1 (returns ""),
+ * s2 not a subsequence of s1 (returns ""), repeated characters that force the backward scan to find
+ * the tightest window, ties broken by keeping the earlier (strict <) window; null input is not
+ * guarded and throws a NullPointerException.
  */
 class MinimumWindowSubsequence {
     public String minWindow(String s1, String s2) {

@@ -5,22 +5,19 @@
  *
  * Pattern: Greedy + Sorting (Two Pointers)
  *
- * Key insight: Squaring makes every term non-negative, so the maximum
- * alternating sum assigns the largest squares to the positive (+) positions and
- * the smallest to the negative (-) positions; sorting and pairing the two ends
- * (largest minus smallest) implements exactly this greedy exchange.
+ * Key insight: Squaring makes every term non-negative, so the maximum alternating sum assigns the
+ * largest squares to the positive (+) positions and the smallest to the negative (-) positions;
+ * sorting and pairing the two ends (largest minus smallest) implements exactly this greedy
+ * exchange.
  *
  * Time Complexity: O(N log N) - Dominated by the sort of the squared array.
  *
- * Space Complexity: O(N) - An auxiliary long[] stores the squares before
- * sorting.
+ * Space Complexity: O(N) - An auxiliary long[] stores the squares before sorting.
  *
- * Edge Cases Handled: empty array (loop is skipped and 0 is returned), single
- * element (its square is added directly), negative numbers (squared to
- * positive), values up to the integer max (casting to long before squaring
- * prevents overflow), all-equal elements, odd-length arrays (the middle square
- * is added on the diagonal); null input is not guarded and throws a
- * NullPointerException.
+ * Edge Cases Handled: empty array (loop is skipped and 0 is returned), single element (its square
+ * is added directly), negative numbers (squared to positive), values up to the integer max (casting
+ * to long before squaring prevents overflow), all-equal elements, odd-length arrays (the middle
+ * square is added on the diagonal); null input is not guarded and throws a NullPointerException.
  */
 class MaximumAlternatingSumOfSquares {
     public long maxAlternatingSum(int[] nums) {

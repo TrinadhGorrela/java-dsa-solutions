@@ -1,25 +1,22 @@
 /**
  * 581. Shortest Unsorted Continuous Subarray
- * Difficulty: Medium | Tags: Array, Two Pointers, Stack, Greedy, Sorting,
- * Monotonic Stack
+ * Difficulty: Medium | Tags: Array, Two Pointers, Stack, Greedy, Sorting, Monotonic Stack
  * https://leetcode.com/problems/shortest-unsorted-continuous-subarray/
  *
  * Pattern: Two Passes (Running Max / Running Min Boundary Detection)
  *
- * Key insight: An element is out of place if a larger value exists to its left
- * or a smaller value exists to its right. A forward pass with a running maximum
- * marks the rightmost such violation, and a backward pass with a running
- * minimum marks the leftmost, so the gap between them is exactly the shortest
- * subarray that must be sorted.
+ * Key insight: An element is out of place if a larger value exists to its left or a smaller value
+ * exists to its right. A forward pass with a running maximum marks the rightmost such violation,
+ * and a backward pass with a running minimum marks the leftmost, so the gap between them is exactly
+ * the shortest subarray that must be sorted.
  *
  * Time Complexity: O(N) - Two independent linear scans over the array.
  *
- * Space Complexity: O(1) - Only scalar running max/min and boundary indices are
- * stored.
+ * Space Complexity: O(1) - Only scalar running max/min and boundary indices are stored.
  *
- * Edge Cases Handled: already-sorted input (both boundaries stay 0, returns 0),
- * single-element and empty arrays (loops never record a violation), duplicate
- * values (strict > / < comparisons avoid false violations), negative numbers.
+ * Edge Cases Handled: already-sorted input (both boundaries stay 0, returns 0), single-element and
+ * empty arrays (loops never record a violation), duplicate values (strict > / < comparisons avoid
+ * false violations), negative numbers.
  */
 class ShortestUnsortedContinuousSubarray {
     public int findUnsortedSubarray(int[] nums) {
