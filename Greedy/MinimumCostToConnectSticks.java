@@ -34,10 +34,4 @@ class MinimumCostToConnectSticks {
 
         return cost;
     }
-
-    private static void runTestCase(String label, int[] sticks, int expected) {
-        MinimumCostToConnectSticks solver = new MinimumCostToConnectSticks();
-        int actual = solver.connectSticks(sticks);
-        System.out.println(label + " -> Expected: " + expected + " | Actual: " + actual);
-    }
 }

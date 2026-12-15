@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-579%20%7C%20575%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-581%20%7C%20577%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Easy-199-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-330-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-332-FCB833?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hard-50-EB5C5C?style=for-the-badge"/>
 </p>
 
@@ -52,8 +52,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **579** (575 Java + 4 SQL) |
-| Difficulty | 🟢 199 Easy · 🟡 330 Medium · 🔴 50 Hard |
+| **Total solutions** | **581** (577 Java + 4 SQL) |
+| Difficulty | 🟢 199 Easy · 🟡 332 Medium · 🔴 50 Hard |
 | Patterns covered | **28** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
@@ -71,10 +71,10 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Two Pointers | 32 | 15 | 14 | 3 |
 | Linked List | 29 | 8 | 20 | 1 |
 | Binary Search | 28 | 7 | 17 | 4 |
-| Graph | 27 | 4 | 21 | 2 |
+| Graph | 28 | 4 | 22 | 2 |
 | Matrix | 23 | 5 | 17 | 1 |
 | Prefix Sum | 23 | 10 | 13 | 0 |
-| Sliding Window | 21 | 3 | 16 | 2 |
+| Sliding Window | 22 | 3 | 17 | 2 |
 | String | 21 | 18 | 3 | 0 |
 | Backtracking | 20 | 1 | 15 | 4 |
 | Stack | 19 | 4 | 12 | 3 |
@@ -90,9 +90,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Combinatorics | 1 | 0 | 1 | 0 |
 | Divide and Conquer | 1 | 0 | 1 | 0 |
 | Union Find | 1 | 0 | 0 | 1 |
-| **Total (Java)** | **575** | **196** | **329** | **50** |
+| **Total (Java)** | **577** | **196** | **331** | **50** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **579** | **199** | **330** | **50** |
+| **Grand total** | **581** | **199** | **332** | **50** |
 
 ## Conventions used throughout
 
@@ -118,7 +118,7 @@ java-dsa-solutions/
 ├── Divide and Conquer/  ── 1
 ├── Dynamic Programming/ ── 73
 ├── Game Theory/         ── 2
-├── Graph/               ── 27
+├── Graph/               ── 28
 ├── Greedy/              ── 46
 ├── Hash Table/          ── 34
 ├── Heap/                ── 13
@@ -129,7 +129,7 @@ java-dsa-solutions/
 ├── Monotonic Stack/     ── 8
 ├── Prefix Sum/          ── 23
 ├── Segment Tree/        ── 2
-├── Sliding Window/      ── 21
+├── Sliding Window/      ── 22
 ├── Stack/               ── 19
 ├── String/              ── 21
 ├── Topological Sort/    ── 2
