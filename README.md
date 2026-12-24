@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-593%20%7C%20589%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-594%20%7C%20590%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Easy-203-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-339-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-340-FCB833?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hard-51-EB5C5C?style=for-the-badge"/>
 </p>
 
@@ -52,8 +52,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **593** (589 Java + 4 SQL) |
-| Difficulty | 🟢 203 Easy · 🟡 339 Medium · 🔴 51 Hard |
+| **Total solutions** | **594** (590 Java + 4 SQL) |
+| Difficulty | 🟢 203 Easy · 🟡 340 Medium · 🔴 51 Hard |
 | Patterns covered | **28** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
@@ -63,7 +63,7 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Pattern | Solved | Easy | Medium | Hard |
 | ------- | ------ | :---: | :----: | :---: |
 | Dynamic Programming | 74 | 4 | 58 | 12 |
-| Math | 55 | 39 | 15 | 1 |
+| Math | 56 | 39 | 16 | 1 |
 | Greedy | 47 | 8 | 34 | 5 |
 | Array | 43 | 30 | 13 | 0 |
 | Tree | 35 | 14 | 19 | 2 |
@@ -90,9 +90,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Combinatorics | 1 | 0 | 1 | 0 |
 | Divide and Conquer | 1 | 0 | 1 | 0 |
 | Union Find | 1 | 0 | 0 | 1 |
-| **Total (Java)** | **589** | **200** | **338** | **51** |
+| **Total (Java)** | **590** | **200** | **339** | **51** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **593** | **203** | **339** | **51** |
+| **Grand total** | **594** | **203** | **340** | **51** |
 
 ## Conventions used throughout
 
@@ -124,7 +124,7 @@ java-dsa-solutions/
 ├── Heap/                ── 13
 ├── Intervals/           ── 5
 ├── Linked List/         ── 29
-├── Math/                ── 55
+├── Math/                ── 56
 ├── Matrix/              ── 25
 ├── Monotonic Stack/     ── 10
 ├── Prefix Sum/          ── 23
