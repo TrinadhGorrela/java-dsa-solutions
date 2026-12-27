@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-598%20%7C%20594%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-602%20%7C%20598%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Easy-206-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-340-FCB833?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hard-52-EB5C5C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Easy-207-44B77B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-342-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hard-53-EB5C5C?style=for-the-badge"/>
 </p>
 
 <h1 align="center">Java DSA Solutions</h1>
@@ -52,8 +52,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **598** (594 Java + 4 SQL) |
-| Difficulty | 🟢 206 Easy · 🟡 340 Medium · 🔴 52 Hard |
+| **Total solutions** | **602** (598 Java + 4 SQL) |
+| Difficulty | 🟢 207 Easy · 🟡 342 Medium · 🔴 53 Hard |
 | Patterns covered | **28** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
@@ -69,30 +69,30 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Hash Table | 36 | 24 | 11 | 1 |
 | Tree | 35 | 14 | 19 | 2 |
 | Two Pointers | 33 | 16 | 14 | 3 |
-| Binary Search | 30 | 8 | 18 | 4 |
+| Binary Search | 31 | 8 | 19 | 4 |
 | Linked List | 29 | 8 | 20 | 1 |
 | Graph | 28 | 4 | 22 | 2 |
 | Matrix | 25 | 5 | 19 | 1 |
 | Prefix Sum | 23 | 10 | 13 | 0 |
 | Sliding Window | 22 | 3 | 17 | 2 |
+| String | 22 | 19 | 3 | 0 |
 | Backtracking | 21 | 1 | 16 | 4 |
-| String | 21 | 18 | 3 | 0 |
 | Stack | 19 | 4 | 12 | 3 |
 | Heap | 13 | 1 | 9 | 3 |
 | Bit Manipulation | 10 | 4 | 6 | 0 |
 | Monotonic Stack | 10 | 1 | 7 | 2 |
 | Intervals | 5 | 0 | 5 | 0 |
 | Design | 3 | 1 | 2 | 0 |
+| Divide and Conquer | 3 | 0 | 2 | 1 |
 | Game Theory | 2 | 0 | 2 | 0 |
 | Segment Tree | 2 | 0 | 0 | 2 |
 | Topological Sort | 2 | 0 | 1 | 1 |
 | Binary Indexed Tree | 1 | 0 | 0 | 1 |
 | Combinatorics | 1 | 0 | 1 | 0 |
-| Divide and Conquer | 1 | 0 | 1 | 0 |
 | Union Find | 1 | 0 | 0 | 1 |
-| **Total (Java)** | **594** | **203** | **339** | **52** |
+| **Total (Java)** | **598** | **204** | **341** | **53** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **598** | **206** | **340** | **52** |
+| **Grand total** | **602** | **207** | **342** | **53** |
 
 ## Conventions used throughout
 
@@ -110,12 +110,12 @@ java-dsa-solutions/
 ├── Array/               ── 43
 ├── Backtracking/        ── 21
 ├── Binary Indexed Tree/ ── 1
-├── Binary Search/       ── 30
+├── Binary Search/       ── 31
 ├── Bit Manipulation/    ── 10
 ├── Combinatorics/       ── 1
 ├── Database/            ── 4 (SQL)
 ├── Design/              ── 3
-├── Divide and Conquer/  ── 1
+├── Divide and Conquer/  ── 3
 ├── Dynamic Programming/ ── 75
 ├── Game Theory/         ── 2
 ├── Graph/               ── 28
@@ -131,7 +131,7 @@ java-dsa-solutions/
 ├── Segment Tree/        ── 2
 ├── Sliding Window/      ── 22
 ├── Stack/               ── 19
-├── String/              ── 21
+├── String/              ── 22
 ├── Topological Sort/    ── 2
 ├── Tree/                ── 35
 ├── Two Pointers/        ── 33
