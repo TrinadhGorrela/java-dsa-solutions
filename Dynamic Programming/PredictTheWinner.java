@@ -18,6 +18,7 @@
  * wins or ties
  */
 class PredictTheWinner {
+    // === Top-Down Memoization (O(N^2) time, O(N^2) space) ===
     public boolean predictTheWinner(int[] nums) {
         int[][] memo = new int[nums.length][nums.length];
 
@@ -42,5 +43,22 @@ class PredictTheWinner {
         memo[start][end] = Math.max(left, right);
         
         return memo[start][end];
+    }
+
+    // === Revision Progression (unused at runtime) ===
+
+    // 1. Pure Recursion (O(2^N) time, O(N) recursion stack)
+    private boolean recursive(int[] nums) {
+        return recursiveHelper(nums, 0, nums.length - 1) >= 0;
+    }
+
+    private static int recursiveHelper(int[] nums, int st, int end) {
+        if (st >= end) {
+            return nums[st];
+        }
+
+        int left = nums[st] - recursiveHelper(nums, st + 1, end);
+        int right = nums[end] - recursiveHelper(nums, st, end - 1);
+        return Math.max(left, right);
     }
 }

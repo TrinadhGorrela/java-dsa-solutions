@@ -21,7 +21,12 @@
  * NullPointerException), and empty row i shorter than i+1 is assumed valid per LeetCode guarantees.
  */
 class Triangle {
+    // === Space-Optimized 1D Rolling Array (O(N^2) time, O(N) space) ===
     public int minimumTotal(List<List<Integer>> triangle) {
+        return spaceOptimized(triangle);
+    }
+
+    private int spaceOptimized(List<List<Integer>> triangle) {
         int[] prev = new int[triangle.size() + 1];
 
         for (int i = triangle.size() - 1; i >= 0; i--) {
@@ -36,5 +41,19 @@ class Triangle {
         }
 
         return prev[0];
+    }
+
+    // === Revision Progression (unused at runtime) ===
+
+    // In-Place Bottom-Up Tabulation (O(N^2) time, O(1) extra space; mutates input)
+    private int inPlaceTabulation(List<List<Integer>> triangle) {
+        for (int i = triangle.size() - 1; i > 0; i--) {
+            for (int j = 0; j < i; j++) {
+                triangle.get(i - 1).set(j, Math.min(triangle.get(i - 1).get(j) + triangle.get(i).get(j),
+                        triangle.get(i - 1).get(j) + triangle.get(i).get(j + 1)));
+            }
+        }
+
+        return triangle.get(0).get(0);
     }
 }

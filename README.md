@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Solutions-609%20%7C%20605%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/Solutions-611%20%7C%20607%20Java%20%2B%204%20SQL-4B8BBE?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   <img src="https://img.shields.io/badge/Language-Java%2017-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Easy-208-44B77B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medium-347-FCB833?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Medium-349-FCB833?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hard-54-EB5C5C?style=for-the-badge"/>
 </p>
 
@@ -52,8 +52,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 
 | Metric | Value |
 | ------ | ----- |
-| **Total solutions** | **609** (605 Java + 4 SQL) |
-| Difficulty | 🟢 208 Easy · 🟡 347 Medium · 🔴 54 Hard |
+| **Total solutions** | **611** (607 Java + 4 SQL) |
+| Difficulty | 🟢 208 Easy · 🟡 349 Medium · 🔴 54 Hard |
 | Patterns covered | **28** |
 | Language | Java 17 — standard library only, zero external deps |
 | Structure | Organized by **algorithmic pattern**, self-contained files |
@@ -66,7 +66,7 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Math | 56 | 39 | 16 | 1 |
 | Greedy | 47 | 8 | 34 | 5 |
 | Array | 43 | 30 | 13 | 0 |
-| Hash Table | 37 | 25 | 11 | 1 |
+| Hash Table | 38 | 25 | 12 | 1 |
 | Binary Search | 35 | 8 | 21 | 6 |
 | Tree | 35 | 14 | 19 | 2 |
 | Two Pointers | 33 | 16 | 15 | 2 |
@@ -75,8 +75,8 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Matrix | 25 | 5 | 19 | 1 |
 | Prefix Sum | 23 | 10 | 13 | 0 |
 | String | 23 | 19 | 4 | 0 |
+| Backtracking | 22 | 1 | 17 | 4 |
 | Sliding Window | 22 | 3 | 17 | 2 |
-| Backtracking | 21 | 1 | 16 | 4 |
 | Stack | 19 | 4 | 12 | 3 |
 | Heap | 13 | 1 | 9 | 3 |
 | Bit Manipulation | 11 | 4 | 7 | 0 |
@@ -90,9 +90,9 @@ I built this the way you actually study: practice first, notice the recurring sh
 | Binary Indexed Tree | 1 | 0 | 0 | 1 |
 | Combinatorics | 1 | 0 | 1 | 0 |
 | Union Find | 1 | 0 | 0 | 1 |
-| **Total (Java)** | **605** | **205** | **346** | **54** |
+| **Total (Java)** | **607** | **205** | **348** | **54** |
 | Database (SQL) | 4 | 3 | 1 | 0 |
-| **Grand total** | **609** | **208** | **347** | **54** |
+| **Grand total** | **611** | **208** | **349** | **54** |
 
 ## Conventions used throughout
 
@@ -108,7 +108,7 @@ I built this the way you actually study: practice first, notice the recurring sh
 ```
 java-dsa-solutions/
 ├── Array/               ── 43
-├── Backtracking/        ── 21
+├── Backtracking/        ── 22
 ├── Binary Indexed Tree/ ── 1
 ├── Binary Search/       ── 35
 ├── Bit Manipulation/    ── 11
@@ -120,7 +120,7 @@ java-dsa-solutions/
 ├── Game Theory/         ── 2
 ├── Graph/               ── 28
 ├── Greedy/              ── 47
-├── Hash Table/          ── 37
+├── Hash Table/          ── 38
 ├── Heap/                ── 13
 ├── Intervals/           ── 5
 ├── Linked List/         ── 29

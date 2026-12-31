@@ -21,7 +21,12 @@
  * safe for non-negative prices as assumed by the problem
  */
 class BestTimeToBuyAndSellStockII {
+    // ===  Space-Optimized DP (O(N) time, O(1) space) ===
     public int maxProfit(int[] prices) {
+        return spaceOptimized(prices);
+    }
+
+    private int spaceOptimized(int[] prices) {
         int[] ahead = new int[2];
         int[] curr = new int[2];
 
@@ -42,5 +47,66 @@ class BestTimeToBuyAndSellStockII {
         }
 
         return ahead[1];
+    }
+
+    // === Revision Progression (unused at runtime) ===
+
+    // 2. Bottom-Up Tabulation (O(N) time, O(N) space)
+    private int tabulation(int[] prices) {
+        int[][] dp = new int[prices.length + 1][2];
+
+        dp[prices.length][0] = 0;
+        dp[prices.length][1] = 0;
+
+        for (int i = prices.length - 1; i >= 0; i--) {
+            for (int buy = 0; buy <= 1; buy++) {
+                int profit = 0;
+
+                if (buy == 1) {
+                    profit = Math.max(-prices[i] + dp[i + 1][0], dp[i + 1][1]);
+                } else {
+                    profit = Math.max(prices[i] + dp[i + 1][1], dp[i + 1][0]);
+                }
+
+                dp[i][buy] = profit;
+            }
+        }
+
+        return dp[0][1];
+    }
+
+    // 1. Top-Down Memoization (O(N) time, O(N) space + recursion stack)
+    private int memo(int[] prices) {
+        int[][] dp = new int[prices.length][2];
+
+        for (int[] i : dp) {
+            Arrays.fill(i, -1);
+        }
+
+        return helper(dp, prices, 1, 0);
+    }
+
+    private int helper(int[][] dp, int[] prices, int buy, int in) {
+        if (in == prices.length) {
+            return 0;
+        }
+
+        if (dp[in][buy] != -1) {
+            return dp[in][buy];
+        }
+
+        int profit = 0;
+
+        if (buy == 1) {
+            profit = Math.max(-prices[in] + helper(dp, prices, 0, in + 1),
+                    helper(dp, prices, 1, in + 1));
+        } else {
+            profit = Math.max(prices[in] + helper(dp, prices, 1, in + 1),
+                    helper(dp, prices, 0, in + 1));
+        }
+
+        dp[in][buy] = profit;
+
+        return profit;
     }
 }
